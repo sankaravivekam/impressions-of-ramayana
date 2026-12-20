@@ -1,0 +1,1244 @@
+[
+ {
+  "number": 1,
+  "title": "Questions of Valmiki Maharshi, answers from Narada",
+  "poster": {
+   "depicts": "Valmiki (hands folded) and Narada (with veena) seated facing each other by the river at sunrise; hut, deer, sacred fire.",
+   "refs": []
+  },
+  "pictures": []
+ },
+ {
+  "number": 2,
+  "title": "Poetic expression at the sight of a terrible happening",
+  "poster": {
+   "depicts": "Valmiki at the river bank with a disciple, arm raised; a krauncha bird flies up, its mate fallen; the hunter far off.",
+   "refs": []
+  },
+  "pictures": []
+ },
+ {
+  "number": 3,
+  "title": "Composing Ramayana in 24000 slokas",
+  "poster": {
+   "depicts": null,
+   "refs": []
+  },
+  "pictures": []
+ },
+ {
+  "number": 4,
+  "title": "Yagna culminates in receiving the pudding, birth of Rama",
+  "poster": {
+   "depicts": null,
+   "refs": []
+  },
+  "pictures": []
+ },
+ {
+  "number": 5,
+  "title": "Initial training, Yoga Vasishta",
+  "poster": {
+   "depicts": null,
+   "refs": []
+  },
+  "pictures": []
+ },
+ {
+  "number": 6,
+  "title": "Vishwamitra taking Rama and Lakshmana to Mithila, narrating stories on the way",
+  "poster": {
+   "depicts": null,
+   "refs": []
+  },
+  "pictures": [
+   {
+    "id": "bhagiratha_01",
+    "file": "booklet6_bhagiratha_01.jpg",
+    "title": "Sixty thousand sons of Sagara, burnt to ashes. Anshuman finds them, and the sacrificial horse grazing nearby.",
+    "refs": [
+     "Bala 41.12-14"
+    ],
+    "beat": "the problem is set: a grief that four generations will carry.",
+    "verse": [
+     "Anshuman reaches the place where his uncles lie as heaps of ashes (41.12). He weeps in great grief (41.13). He sees the sacrificial horse grazing nearby (41.14). The underground setting comes from the sons digging down through the earth in the preceding sargas (context, Bala 40; addition here). Anshuman's appearance is an addition. If crowded, drop first: the extent of the mounds (keep a few in the foreground)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_02",
+    "file": "booklet6_bhagiratha_02.jpg",
+    "title": "Garuda: \"Ordinary water will not do. Only Ganga, from heaven, can free them.\"",
+    "refs": [
+     "Bala 41.17-20"
+    ],
+    "beat": "the remedy is named, and it is impossibly far away, in heaven.",
+    "verse": [
+     "Garuda tells Anshuman not to grieve (41.17). Kapila has burnt the uncles, so ordinary water will not do (41.18). The rites must be done with water of Ganga, Himavat's eldest daughter (41.19). Ganga's waters flooding the ashes will take all sixty thousand to heaven (41.20). The distant river in the clouds is a visual addition, showing where Ganga is. Garuda's exact form (eagle-like, regal) is traditional iconography (addition). If crowded, drop first: the distant heavenly river."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_03",
+    "file": "booklet6_bhagiratha_03.jpg",
+    "title": "Sagara completes his sacrifice, but finds no way to bring Ganga down.",
+    "refs": [
+     "Bala 41.24-26"
+    ],
+    "beat": "the first generation spends a lifetime and finds no way.",
+    "verse": [
+     "Sagara hears Anshuman's news and completes the sacrifice as the scriptures prescribe (41.24). He returns to his capital but can devise no means of bringing Ganga to earth (41.25). He rules thirty thousand years without finding one, and goes to heaven (41.26). The palace interior, the window and the altar are additions. If crowded, drop first: the altar and ladle."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_04",
+    "file": "booklet6_bhagiratha_04.jpg",
+    "title": "Anshuman gives up his kingdom for penance on the Himalaya. Thirty-two thousand years, and no success.",
+    "refs": [
+     "Bala 42.1-4"
+    ],
+    "beat": "the second generation gives up the kingdom for penance, and still fails.",
+    "verse": [
+     "Anshuman becomes king after Sagara (42.1) and has a famous son, Dilipa (42.2). He gives the kingdom to Dilipa and does rigid penance on a sacred Himalayan peak (42.3). He lives thirty-two thousand years in the penance grove and goes to heaven without achieving his aim (42.4). The empty sky and the palace vignette are visual additions. If crowded, drop first: the palace vignette."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_05",
+    "file": "booklet6_bhagiratha_05.jpg",
+    "title": "Dilipa too broods and finds no way. Meanwhile, Bhagiratha is born.",
+    "refs": [
+     "Bala 42.5-7"
+    ],
+    "beat": "the third generation is still searching, and a new hope arrives unnoticed.",
+    "verse": [
+     "Dilipa grieves for his ancestors but can reach no conclusion (42.5). He keeps thinking how to bring Ganga down, how to do the rites, how to free them (42.6). While he reflects, a virtuous son, Bhagiratha, is born to him (42.7). The queen, the terrace and the doorway are additions. If crowded, drop first: the queen (show the infant in a cradle instead)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_06",
+    "file": "booklet6_bhagiratha_06.jpg",
+    "title": "Dilipa crowns Bhagiratha. The burden of four generations passes to him.",
+    "refs": [
+     "Bala 42.8-10"
+    ],
+    "beat": "the burden passes to Bhagiratha.",
+    "verse": [
+     "Dilipa rules thirty thousand years, performing many sacrifices (42.8). He cannot find a way to save his ancestors, falls ill and dies (42.9). He crowns his son Bhagiratha and goes to Indra's world (42.10). The priests, the water vessel and the cushions are additions; Bhagiratha's appearance is a continuity addition. If crowded, drop first: the priests."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_07",
+    "file": "booklet6_bhagiratha_07.jpg",
+    "title": "Bhagiratha leaves his kingdom to his ministers and does penance at Gokarna for a thousand years.",
+    "refs": [
+     "Bala 42.11-13"
+    ],
+    "beat": "effort: Bhagiratha gives up the throne for penance.",
+    "verse": [
+     "Bhagiratha is a righteous royal sage but childless (42.11). Determined to bring Ganga down, he hands the kingdom to his ministers, goes to Gokarna, and with arms uplifted, surrounded by four fires, eating once a month, senses controlled, performs the five-fire penance (42.12). He continues for a thousand years, and Brahma is pleased (42.13). The sun as the fifth fire is the usual meaning of pañcatapa (addition). The crown on the stone is a visual addition. If crowded, drop first: the crown on the stone."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_08",
+    "file": "booklet6_bhagiratha_08.jpg",
+    "title": "Brahma appears: \"Ask for a boon.\"",
+    "refs": [
+     "Bala 42.15-16"
+    ],
+    "beat": "achievement: the penance bears fruit.",
+    "verse": [
+     "Brahma arrives with the gods and speaks to Bhagiratha in his penance (42.15): \"I am pleased with your austerities. Ask for a boon\" (42.16). Brahma's four faces and lotus are traditional iconography (addition). The fires sinking to embers is a visual addition. If crowded, drop first: the individual gods (keep a suggestion of a host)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_09",
+    "file": "booklet6_bhagiratha_09.jpg",
+    "title": "Bhagiratha asks for Ganga, to free his ancestors, and for a son to continue the line.",
+    "refs": [
+     "Bala 42.18-20"
+    ],
+    "beat": "achievement: he asks for what four generations have sought.",
+    "verse": [
+     "He asks that the sons of Sagara receive their rites with Ganga's water from him (42.18), so that their ashes, washed by Ganga, go to heaven (42.19). As a second boon, that the Ikshvaku line should not end with him (42.20). The memory-images are a visual addition. If crowded, drop first: the empty cradle."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_10",
+    "file": "booklet6_bhagiratha_10.jpg",
+    "title": "Granted. But the earth cannot bear Ganga's fall. Only Shiva can.",
+    "refs": [
+     "Bala 42.22-24"
+    ],
+    "beat": "new obstacle: the boon is granted, and in the same breath a new impossibility appears.",
+    "verse": [
+     "Brahma grants his wish and blesses him (42.22). Ganga, Himavat's eldest daughter, can be held only by Shiva, so Shiva must be entreated (42.23). The earth cannot bear Ganga's descent; there is no one but the wielder of the trident (42.24). The cracked earth and the pointing gesture are visual additions. If crowded, drop first: the cracked earth."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_11",
+    "file": "booklet6_bhagiratha_11.jpg",
+    "title": "A year of penance standing on the tip of his toe. Shiva agrees.",
+    "refs": [
+     "Bala 43.1-3"
+    ],
+    "beat": "effort, then achievement.",
+    "verse": [
+     "After Brahma leaves, Bhagiratha does penance for one year standing on the tip of his big toe, pressing the earth (43.1). At the end of the year, Shiva speaks to him (43.2): \"I am pleased with your devotion. I will hold Ganga on my head\" (43.3). Shiva's three eyes (43.6), locks (43.7) and trident (42.24) are from the verses. The mist is an addition. If crowded, drop first: the mountain mist."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_12",
+    "file": "booklet6_bhagiratha_12.jpg",
+    "title": "Ganga falls with all her force, to sweep Shiva away. She vanishes into his locks.",
+    "refs": [
+     "Bala 43.4-8"
+    ],
+    "beat": "new obstacle: the river finally falls, and vanishes into Shiva's hair.",
+    "verse": [
+     "Ganga takes the form of a mighty river and falls from the sky with unbearable speed onto Shiva's head (43.4). She means to sweep Shiva away with her and enter the lower regions (43.5). Three-eyed Shiva sees her pride and resolves to hide her (43.6). She falls into the depths of his locks, which are like the Himalaya (43.7), and cannot come out or reach the earth (43.8). Ganga's face in the water and Bhagiratha's presence in this scene are additions. If crowded, drop first: Bhagiratha (keep the dry ground)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_13",
+    "file": "booklet6_bhagiratha_13.jpg",
+    "title": "For years she wanders in the locks. Bhagiratha does penance again, and Shiva releases her.",
+    "refs": [
+     "Bala 43.9-10"
+    ],
+    "beat": "effort again, then achievement.",
+    "verse": [
+     "Golden Ganga wanders in Shiva's locks for many years; Bhagiratha, not finding her, again performs great penance (43.9). Pleased, Shiva releases Ganga, forming Bindusara (43.10). \"Drop by drop\" follows the dataset's explanation (bindu = drop). The split composition is a visual addition. If crowded, drop first: the split. Show only the release, with a small Bhagiratha in penance at the edge."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_14",
+    "file": "booklet6_bhagiratha_14.jpg",
+    "title": "Ganga divides into seven streams. One follows Bhagiratha's chariot.",
+    "refs": [
+     "Bala 43.11-14"
+    ],
+    "beat": "achievement: Ganga finally follows him.",
+    "verse": [
+     "Released, she splits into seven streams; Hladini, Pavani and Nalini flow east (43.11). Suchakshu, Sita and the great Sindhu flow west (43.13). The seventh follows Bhagiratha, who mounts a divine chariot and races ahead with Ganga following (43.14). The aerial viewpoint and Bhagiratha's crown are additions. If crowded, drop first: the separate shapes of the six side streams (suggest them with lines)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_15",
+    "file": "booklet6_bhagiratha_15.jpg",
+    "title": "Gods, sages and all beings watch and rejoice as she comes.",
+    "refs": [
+     "Bala 43.17-29"
+    ],
+    "beat": "achievement: the whole world rejoices.",
+    "verse": [
+     "Devarshis, gandharvas, yakshas and siddhas watch in astonishment (43.17). Gods in aerial chariots like cities, on horses and elephants (43.18–19). The sky is lit as if by a hundred suns (43.20). Sea creatures and fish glitter like lightning (43.21). Foam like autumn clouds or swans (43.22). The flow is rapid, slow, wide, winding, low, high (43.23); waves strike waves (43.24). The water falls from Shiva's head, pure (43.25); beings touch it reverently (43.26). Those fallen from heaven are freed and rise again (43.27–28). People bathe, rejoice and lose their fatigue (43.29). If crowded, drop first: the elephants and horses in the sky (keep the chariots)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_16",
+    "file": "booklet6_bhagiratha_16.jpg",
+    "title": "She floods the sage Jahnu's sacrifice, and he drinks her up. The gods plead, and he releases her.",
+    "refs": [
+     "Bala 43.34-38"
+    ],
+    "beat": "new obstacle: the river is swallowed whole, and the gods must plead again.",
+    "verse": [
+     "Ganga floods the sacrificial ground of the great sage Jahnu (43.34). Angered by her pride, he drinks up all her waters (43.35). Gods, sages and gandharvas, amazed, worship him and ask him to treat Ganga as his daughter (43.36). Pleased, he releases her through his ears; hence Jahnavi (43.38). Bhagiratha's presence and the dry riverbed are additions; the dataset's explanation does not name who pleaded beyond the gods, sages and gandharvas. If crowded, drop first: the release inset (it can be a separate plate)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_17",
+    "file": "booklet6_bhagiratha_17.jpg",
+    "title": "Still she follows Bhagiratha, to the ocean and down into the depths.",
+    "refs": [
+     "Bala 43.39"
+    ],
+    "beat": "effort: still following him, now down into the depths.",
+    "verse": [
+     "Ganga, following Bhagiratha's chariot, reaches the ocean and enters the nether regions to fulfil his mission (43.39). The cut-away view and Bhagiratha leaving the chariot are additions (44.1 says he reached the lower regions followed by Ganga). If crowded, drop first: the ocean waves (keep the shore line)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_18",
+    "file": "booklet6_bhagiratha_18.jpg",
+    "title": "Her waters touch the ashes. The sixty thousand are freed.",
+    "refs": [
+     "Bala 43.41",
+     "Bala 44.1-3"
+    ],
+    "beat": "achievement: the goal of four generations is fulfilled.",
+    "verse": [
+     "Ganga's holy waters flood the heaps of ashes; Sagara's sons, purified, reach heaven (43.41). The king, followed by Ganga, reaches the lower regions where the ashes lie (44.1). When the ashes are flooded, Brahma appears (44.2) and says the sixty thousand have been freed and gone to heaven like gods (44.3). The rising lights and forms and Bhagiratha's tears are visual additions; the mirroring of plate 1 is a design choice. If crowded, drop first: the individual rising forms (keep them as points of light)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_19",
+    "file": "booklet6_bhagiratha_19.jpg",
+    "title": "Brahma names her Bhāgīrathī, after the man who brought her.",
+    "refs": [
+     "Bala 44.2-7"
+    ],
+    "beat": "achievement: the river takes his name.",
+    "verse": [
+     "Brahma appears (44.2) and says the sons have gone to heaven (44.3), where they will live as long as the ocean's waters exist (44.4). Ganga will be Bhagiratha's eldest daughter and will be known by his name (44.5); she will be called Tripathaga and Bhagirathi, since she flows through three worlds (44.6). He may now offer her waters to all his ancestors (44.7). The three-band background visualises \"Tripathaga\" (addition). If crowded, drop first: the three-band background (keep just the river)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_20",
+    "file": "booklet6_bhagiratha_20.jpg",
+    "title": "Brahma: \"Sagara could not, Anshuman could not, Dilipa could not.\" Four generations, and one man who would not stop.",
+    "refs": [
+     "Bala 44.8-10"
+    ],
+    "beat": "looking back: four generations and one man who would not stop.",
+    "verse": [
+     "Brahma says that even the illustrious Sagara could not fulfil this desire (44.8); nor could Anshuman, despite his prowess and his vow (44.9); nor Dilipa, a royal sage equal to a great sage in splendour and to Brahma in austerity (44.10). The memory-images in the sky are a visual addition echoing plates 3–5. If crowded, drop first: the background details of each memory (keep just the three figures)."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_21",
+    "file": "booklet6_bhagiratha_21.jpg",
+    "title": "Bhagiratha offers the water to his ancestors, and returns home in peace.",
+    "refs": [
+     "Bala 44.17-19"
+    ],
+    "beat": "rest: the purpose is achieved.",
+    "verse": [
+     "Bhagiratha offers Ganga's water to the sons of Sagara in due order and tradition; purified, he enters his city; his wish fulfilled, he rules on (44.17). The world rejoices in him as king; his purpose achieved, he is free of sorrow and lives happily (44.19). The ghats and crowd are additions. If crowded, drop first: the crowd on the ghats."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "bhagiratha_22",
+    "file": "booklet6_bhagiratha_22.jpg",
+    "title": "At dusk, Vishwamitra ends the story. Rama and Lakshmana have listened.",
+    "refs": [
+     "Bala 44.20-22"
+    ],
+    "beat": "frame: back on the road, at dusk, with the listeners.",
+    "verse": [
+     "\"Rama, I have told you the story of Ganga in full. Evening is passing\" (44.20). Hearing or reciting it brings fame, long life, progeny and heaven (44.21). Whoever listens with a steady mind attains their desires and is freed of sins (44.22). The setting on the bank of the Ganga, with sages present, follows the travel narrative in Bala 35 and 36.5 (context, not checked verse by verse here; addition). The princes' ages and appearance are additions. If crowded, drop first: the ascetics in the background."
+    ],
+    "added": [],
+    "passage": "p3",
+    "heading": "Bhagiratha brings down Ganga",
+    "context": "Brahma himself says that Sagara, Anshuman and Dilipa all failed at this. Four generations, and one man who would not stop. The river is called Bhāgīrathī after him."
+   },
+   {
+    "id": "vasishta_staff",
+    "file": "booklet6_vasishta_staff.jpg",
+    "title": "Second clash: Vishwamitra's weapons, led by the Brahmastra, stream into Vasishta's staff; flames rise from Vasishta; sages watch with joined palms.",
+    "refs": [
+     "Bala 56.1-22"
+    ],
+    "beat": "all the might of a king meets a sage who only stands and receives.",
+    "verse": [
+     "Vishwamitra releases the Agneya weapon and Vasishta raises the Brahmadanda (56.1–2). Vasishta says \"here I stand\" (56.3). The staff puts down the Agneya weapon as water puts out fire (56.5). Varuna, Raudra, Aindra, Pashupata and a long list of other weapons follow (56.6–12), and Vasishta swallows all of them with his staff (56.13). Then the Brahmastra; the three worlds are distressed (56.14–15), and the staff swallows it entirely (56.16). Flames with smoke come from every pore of Vasishta's body (56.18). The sages beg him to restrain his energy, and he becomes quiet (56.20–22). Holding the staff like a shield rather than a weapon, the clearing setting, the watching sages' poses and both figures' looks are additions. If crowded, drop first: the watching sages; then reduce the variety of weapons, but keep the great Brahmastra arrow."
+    ],
+    "added": [],
+    "passage": "p5",
+    "heading": "How Vishwamitra became Vishwamitra",
+    "context": "He did penance and won divine weapons from Shiva, and came back to fight. Vasishta stood alone, holding only his staff. Weapon after weapon, and finally the Brahmastra, went into that staff and vanished. This time Vasishta did not strike back. He only absorbed. Dhig balaṃ …"
+   }
+  ]
+ },
+ {
+  "number": 7,
+  "title": "Lifting and Stringing Shiva's Bow, Wedding Ceremonies",
+  "poster": {
+   "depicts": "Rama at full draw stringing the bow, a crack of light at the grip; Vishwamitra behind him; Janaka enthroned; kings watching.",
+   "refs": []
+  },
+  "pictures": []
+ },
+ {
+  "number": 8,
+  "title": "Sita, Rama and Lakshmana exiled to the forest",
+  "poster": {
+   "depicts": null,
+   "refs": []
+  },
+  "pictures": [
+   {
+    "id": "manthara_terrace",
+    "file": "booklet8_manthara_terrace.jpg",
+    "title": "Manthara on the white palace terrace asks the joyful nurse; decorated Ayodhya below.",
+    "refs": [
+     "Ayodhya 7.1-11"
+    ],
+    "beat": null,
+    "verse": [
+     "Manthara, Kaikeyi's maid since Kaikeyi's birth, climbs by chance (yadṛcchayā) to a palace gleaming white like the moon (7.1).",
+     "Hunchbacked: kubjā (7.10, 7.12).",
+     "From the terrace she sees the city: streets sprinkled with water and strewn with flowers, banners and pennants, people freshly bathed, temples ringing with chants (7.2–6).",
+     "The nurse (dhātrī) stands not far off, in white silk, her eyes wide with joy (7.7).",
+     "Manthara asks why Rama's mother is giving away wealth, and why the people are so happy (7.8–9). The gift-giving shown at another palace is a visual addition standing for Kausalya's gifts.",
+     "The nurse answers that Rama will be made heir apparent tomorrow under Pushya (7.10–11)."
+    ],
+    "added": [
+     "placing the nurse on the same terrace (the verse says only \"not far\");",
+     "the women's ages and clothing details, apart from the white silk;",
+     "Manthara's facial expression (the verse says she becomes furious after hearing, 7.12);",
+     "daylight."
+    ],
+    "passage": "p2",
+    "heading": "By chance",
+    "context": "From there she sees the whole of Ayodhya decorated: streets sprinkled with water and strewn with flowers, costly banners and pennants, people freshly bathed, temples ringing with chants. Not far from her stands a nurse of the household, dressed in white silk, her eyes wide with …"
+   }
+  ]
+ },
+ {
+  "number": 9,
+  "title": "Sita converses with Anasuya",
+  "poster": {
+   "depicts": null,
+   "refs": []
+  },
+  "pictures": [
+   {
+    "id": "winter_godavari",
+    "file": "booklet9_winter_godavari.jpg",
+    "title": "Winter on the Godavari",
+    "refs": [
+     "Aranya 16"
+    ],
+    "beat": null,
+    "verse": [
+     "Winter has come; before dawn Rama goes to the Godavari to bathe; Sita goes with him; Lakshmana follows, bending a little, water pot in hand, and speaks of the season Rama loves (16.1–4). In 16.3 kalaśahastaḥ is masculine and goes with Lakshmana, though the dataset's explanation gives the pot to Sita.",
+     "Lotus ponds no longer shine: only stalks remain, the lotuses withered by frost (16.26).",
+     "The world is stiff with frost; water is not pleasant to touch; fire is welcome (16.5).",
+     "The sun rising far off, veiled in mist, looks like the moon (16.18).",
+     "Rivers are known only by the cries of cranes and by their wet sandy banks, hidden in mist (16.24).",
+     "A wild elephant, very thirsty, touches the cold water with his trunk and draws it back (16.21).",
+     "Water birds sit on the bank and will not plunge in, like timid soldiers who will not enter battle (16.22).",
+     "They bathe, offer water to the ancestors and gods, and praise the rising sun (16.41–42).",
+     "Not shown: the closing simile, Rama shining like Rudra with Parvati and Nandi (16.43). It is a comparison, not a scene."
+    ],
+    "added": [
+     "Visible breath, drooping leaves. The verses describe grass wet with frost and flowerless forests 'as if asleep' in the mist (16.20, 16.23), so these are in keeping, but the particular details are mine.",
+     "The stone steps.",
+     "Rama standing knee-deep, offering water from cupped hands. The verse says they offered water and praised the sun, but not how.",
+     "Lakshmana's raised hand; Sita's joined hands.",
+     "Sita's single plait."
+    ],
+    "passage": "p10",
+    "heading": "Winter on the Godavari",
+    "context": "In that cold, Rama, Sita and Lakshmana go into the Godavari and bathe. They offer water to their ancestors and the gods, and, collected, praise the rising sun. Fresh from the river, Rama shines with Sita and Lakshmana beside him, like Shiva with Parvati and Nandi."
+   }
+  ]
+ },
+ {
+  "number": 10,
+  "title": "Rama and Sugriva become friends",
+  "poster": {
+   "depicts": null,
+   "refs": []
+  },
+  "pictures": [
+   {
+    "id": "anklets",
+    "file": "booklet10_anklets.jpg",
+    "title": "Lakshmana knows the anklets",
+    "refs": [
+     "Kishkindha 6"
+    ],
+    "beat": null,
+    "verse": [
+     "Sugriva saw a woman carried through the sky by a rakshasa, crying \"Rama, Lakshmana\" (6.9).",
+     "She saw the five of them sitting on the hill and dropped her ornaments tied in her upper cloth; they kept them (6.11–12).",
+     "Rama takes the cloth and ornaments; his eyes fill with tears like the moon in mist; he cries \"ha priyā\" and sinks to the ground; he presses them to his heart again and again (6.15–18).",
+     "He asks Lakshmana to look at what Sita dropped (6.19–20).",
+     "Lakshmana: \"I do not know the armlets (keyūra), I do not know the earrings (kuṇḍala); but the anklets (nūpura) I know, from bowing at her feet every day\" (6.22)."
+    ],
+    "added": [
+     "the design of the ornaments (the verses name the three kinds, but do not describe them). The cloth itself is from the verses: a silk upper cloth 'shining like gold' (Aranya 54.2), and she was dressed in yellow silk with gold ornaments when carried off (Aranya 52.14);",
+     "Lakshmana kneeling with one anklet in his palm and his hand on Rama's shoulder;",
+     "Hanuman's folded hands and the other vanaras (Hanuman is one of the five on the hill, but his pose is mine);",
+     "Rama's bow laid down beside him."
+    ],
+    "passage": "p15",
+    "heading": "The ornaments",
+    "context": "He brings the bundle. Rama holds the cloth and the ornaments, and his eyes fill with tears, like the moon veiled in mist. \"Ha, my love,\" he cries, and sinks to the ground. He presses the ornaments to his heart again and again. Through his tears, he turns to Lakshmana: \"Look …"
+   },
+   {
+    "id": "seven_sal_trees",
+    "file": "booklet10_seven_sal_trees.jpg",
+    "title": "One arrow through seven sal trees",
+    "refs": [
+     "Kishkindha 11-12"
+    ],
+    "beat": null,
+    "verse": [
+     "Seven great sal trees, which Vali could pierce one by one; the skeleton of Dundubhi (a buffalo-shaped demon), flung by Vali (Kishkindha 11.66–67, 11.70).",
+     "Rama flicks the dry skeleton far away with his toe; Sugriva says it was fresh when Vali threw it (11.82–89).",
+     "Rama takes up the bow \"to create faith\", fills the directions with the twang, aims at the sal trees, and releases one arrow (12.1–2).",
+     "The arrow, adorned with gold, splits the seven sal trees, pierces the mountain slope and enters the earth; in a moment it comes back to his quiver (12.3–4).",
+     "Sugriva is wonder-struck, then prostrates with folded hands, his ornaments hanging down (12.5–6). \"Who could stand against you? Today my grief is gone\" (12.9–10).",
+     "Not shown: the arrow's return to the quiver (12.4). One image shows one moment; this one shows the arrow in flight."
+    ],
+    "added": [
+     "the trees standing in a straight line (the verses say seven, and one arrow through all of them; \"in a row\" follows from that, but the arrangement is not described);",
+     "Rama's posture and faint smile (he smiles before the test, at 11.82, not during the shot);",
+     "Lakshmana's place in the scene, Hanuman's folded hands, the reacting vanaras;",
+     "the golden streak and the bursting rock;",
+     "the skeleton's position on the hillside."
+    ],
+    "passage": "p17",
+    "heading": "Seven sal trees",
+    "context": "So Rama takes up his bow, and fills the directions with its twang. One arrow, bright with gold, goes through all seven sal trees, through the mountainside, into the earth, and comes back to his quiver."
+   }
+  ]
+ },
+ {
+  "number": 11,
+  "title": "Hanuman searching for Sita",
+  "poster": {
+   "depicts": "Hanuman hidden in the tree above Sita in the Ashoka grove at night, moon, Lanka's palaces beyond, rakshasi guards asleep (new image, 2026-12-12).",
+   "refs": []
+  },
+  "pictures": [
+   {
+    "id": "vanara_armies",
+    "file": "booklet11_vanara_armies.jpg",
+    "title": "Innumerable vanaras and bears arrive at Kishkindha; dust veils the sun; Sugriva presents them to Rama and Lakshmana.",
+    "refs": [
+     "Kishkindha 39.8-44"
+    ],
+    "beat": null,
+    "verse": [
+     "The dust raised by the vanaras veils the heat and the radiance of the sun; the quarters cannot be seen; the earth, mountains and forests shake (39.8–9).",
+     "In a moment the land is crowded with innumerable vanaras, huge as mountains, led by chiefs with hundreds of crores of followers (39.10).",
+     "Chiefs who arrive with their hosts: Shatabali, Tara's father, Ruma's father, Kesari, Gavaksha with the langurs (golāṅgula), Dhumra with bears, Panasa, Nila (dark like collyrium), Gavaya, Darimukha, Mainda and Dvivida, Gaja, Jambavan king of the bears, Rumanvan, Gandhamadana, Angada, Tara, Indrajanu, Rambha, Durmukha, Hanuman (with vanaras like the peaks of Kailasa), Nala, Dadhimukha, Sharabha, Kumuda, Vahni (39.14–38).",
+     "They come leaping, jumping and roaring, and surround Sugriva like clouds round the sun; the leaders bow their heads with folded hands (39.40–42).",
+     "Sugriva presents the chiefs to Rama with folded hands (39.43)."
+    ],
+    "added": [
+     "the choice of five chiefs to show, and their appearance (only Nila's dark colour and Kesari's, not shown, are described);",
+     "Hanuman's golden-tawny colour (traditional depiction; the verse compares his followers to Kailasa's peaks);",
+     "Jambavan's white muzzle (age; Jambavan is elderly elsewhere in Valmiki);",
+     "the uprooted trees and boulders (vanara weapons elsewhere in Valmiki, not in this sarga);",
+     "Rama and Lakshmana in bark garments with matted hair (their exile dress; consistent with Ayodhya 52.69)."
+    ],
+    "passage": "p4",
+    "heading": "Sugriva's map of the world",
+    "context": "When the armies are gathered, Sugriva divides the search into the four directions, and sends a host to each, with its leaders."
+   },
+   {
+    "id": "hanuman_purpose",
+    "file": "booklet11_hanuman_purpose.jpg",
+    "title": "Hanuman holds to the purpose",
+    "refs": [
+     "Kishkindha 53-54"
+    ],
+    "beat": null,
+    "verse": [
+     "Svayamprabha brings them out of the cave: \"This is the Vindhya mountain… this is the great ocean\" (53.12–13). They see the boundless ocean roaring with terrible waves (53.14).",
+     "They sit on a hill near the Vindhya, trees in full bloom; seeing the spring flowers, they realise the time Sugriva gave them is past, and fall to the ground (53.16–18).",
+     "Angada: the month is gone; Sugriva will not forgive; he will fast to death on the shore of the ocean (53.19–32).",
+     "Tara (a vanara chief) proposes going back into the cave and living there, with its trees, water and food, safe even from Indra; all agree, Angada too (53.37–39).",
+     "Hanuman speaks to Angada: the vanaras will leave you for their wives and children; the cave is nothing to Lakshmana's arrows; go humbly to Sugriva (54.6–22). He also works skilfully on the vanaras' loyalties (bheda, 54.6)."
+    ],
+    "added": [
+     "the cave's inner garden glimpsed through the mouth. What is inside is Valmiki's: a forest shining like fire, golden trees with flowers and fruit, a clear pool with lotuses and golden fish, golden mansions, honey and drink (Kishkindha 50.24–36, 51.4–8). But it could not be seen from outside;",
+     "the vanaras' poses, Tara's gesture, Hanuman's hand on Angada's shoulder and his arm pointing north;",
+     "Hanuman's colour (traditional depiction);",
+     "the cave in the same picture as the shore (in Valmiki they are already outside and the cave's location is not stated against the shore)."
+    ],
+    "passage": "p7",
+    "heading": "The pull of the cave",
+    "context": "Only Hanuman sees what is happening. They came for a purpose; now they would trade it for comfort, and hide. He speaks to Angada plainly: \"These vanaras will not stay with you. They will remember their wives and children and leave you. And that cave is nothing to Lakshmana's …"
+   },
+   {
+    "id": "leap_ocean",
+    "file": "booklet11_leap_ocean.jpg",
+    "title": "Hanuman flies over the ocean; the sea torn open; creatures of the deep laid bare.",
+    "refs": [
+     "Sundara 1.67-80"
+    ],
+    "beat": null,
+    "verse": [
+     "waves raised like Meru and Mandara (1.72); the sea turned into a trough by his speed (1.79); whales, crocodiles, fish and turtles laid bare \"like the limbs of a body when its clothes are pulled away\" (1.74); his shadow on the sea like a ship (1.67); clouds drawn along (1.80–81)."
+    ],
+    "added": [
+     "the composition, the creatures' expressions. ### H1. Mainaka offers rest (Sundara 1.101–135)"
+    ],
+    "passage": "p10",
+    "heading": "Across the ocean",
+    "context": "He flies so fast that the sea below is torn open. Its waves rise like mountains, and the creatures of the deep, the whales, crocodiles, fish and turtles, that are never seen, lie bare to the sky:"
+   },
+   {
+    "id": "mainaka",
+    "file": "booklet11_mainaka.jpg",
+    "title": "Golden Mainaka rises from the sea; its spirit offers rest; Hanuman touches the peak in thanks and flies on.",
+    "refs": [
+     "Sundara 1.87-135"
+    ],
+    "beat": null,
+    "verse": [
+     "the ocean asks the golden mountain Mainaka, hidden under the sea, to rise and offer rest (1.87–101); it rises, its golden peaks glittering like a thousand suns, covered with trees and creepers (1.101–106); the mountain takes human form and stands on its own summit (1.110); \"rest on my peak, eat sweet fruits and roots, and go on\" (1.112–117); Hanuman: \"I have made a promise, the time is short, I will not halt midway\" (1.132); he touches the mountain gently with his hand and rises, smiling (1.133)."
+    ],
+    "added": [
+     "the elder's appearance; Hanuman's expression beyond \"smiling\". ### H2. Surasa's test (Sundara 1.145–171)"
+    ],
+    "passage": "p10",
+    "heading": "Across the ocean",
+    "context": "First, a kindness. The ocean, remembering that Rama's ancestor Sagara made it great, asks the golden mountain Mainaka to rise from the water and offer Hanuman a place to rest. \"Rest on my peak a while, eat, and go on.\" Hanuman is grateful. He touches the mountain gently with his …"
+   },
+   {
+    "id": "surasa",
+    "file": "booklet11_surasa.jpg",
+    "title": "Surasa, sent by the gods, with mouth wide open; Hanuman, thumb-sized, darts out.",
+    "refs": [
+     "Sundara 1.145-171"
+    ],
+    "beat": null,
+    "verse": [
+     "the gods, gandharvas, siddhas and sages ask Surasa, mother of the nagas, to block him in a hideous, mountain-sized form, \"to assess his strength and intelligence\" (1.145–148); she stands in the ocean (1.149); she has a boon that none may pass without entering her mouth (1.157); they grow in turn, he to ninety yojanas, her mouth to a hundred (1.161–166); he shrinks to a thumb's size, goes in and comes out (1.167–168); she takes her true form and blesses him (1.170–171)."
+    ],
+    "added": [
+     "her serpent features; the ghostly outlines; the watchers' placement. ### H3. Simhika the shadow-catcher (Sundara 1.182–196)"
+    ],
+    "passage": "p10",
+    "heading": "Across the ocean",
+    "context": "Then a trial, sent by the gods, who want to see his strength and his wisdom once more. Surasa, mother of the nagas, rises from the sea in a terrible form: by a boon, no one may pass without entering her mouth. Hanuman grows to ten yojanas; she opens her mouth to twenty. He grows …"
+   },
+   {
+    "id": "simhika",
+    "file": "booklet11_simhika.jpg",
+    "title": "Simhika drags Hanuman by his shadow toward her open mouth; Hanuman calm, studying her.",
+    "refs": [
+     "Sundara 1.182-191"
+    ],
+    "beat": null,
+    "verse": [
+     "Simhika, a rakshasi who can take any form, sees him flying and grows huge (1.182); she drags him by his shadow (1.184); he recognises the shadow-catcher Sugriva had told of (1.187); she opens her mouth wide as the underworld and roars (1.189–190); he notes her mouth and her vital parts (1.191). (He then shrinks, enters, tears her from within and comes out; she falls dead into the sea, 1.192–196; not shown, to keep the moment of danger and calm.)"
+    ],
+    "added": [
+     "her appearance; the visual \"rope\" from the shadow."
+    ],
+    "passage": "p10",
+    "heading": "Across the ocean",
+    "context": "Then a danger. Simhika, a rakshasi who catches creatures by their shadows, seizes his shadow on the water and drags him down toward her open mouth. Hanuman knows her. Again he makes himself small, enters her mouth, tears her from within, and is out before her jaws close. She …"
+   },
+   {
+    "id": "hanuman_despair",
+    "file": "booklet11_hanuman_despair.jpg",
+    "title": "Hanuman rises out of despair",
+    "refs": [
+     "Sundara 13.47-58"
+    ],
+    "beat": null,
+    "verse": [
+     "He leaps from the Pushpaka onto the boundary wall and goes round Ravana's palace without finding Sita (Sundara 13.1–2).",
+     "He has searched everywhere; she may be dead; he will not go back without her; he weighs ending his life (13.3–46).",
+     "anirvedaḥ śriyo mūlam (12.10); \"in death are many wrongs; the living see good things; I will live\" (13.47).",
+     "He holds his head a long while, unable to reach the end of his grief (13.48).",
+     "\"Here is the Ashoka grove with huge trees; I have not searched it\" (13.55). He regains his senses and rises (13.58)."
+    ],
+    "added": [
+     "the full moon (Valmiki describes the moon rising over Lanka as Hanuman enters, Sundara 2 and 5, but not at this moment);",
+     "his small size (he made himself small to enter, Sundara 2, and says \"I have turned my body small for Rama's cause\", 13.63);",
+     "his sitting on the wall at this moment (he jumped onto the wall at 13.1; where he sits while grieving is not stated);",
+     "the grove seen from the wall, and its faint lights;",
+     "the exact pose of lifting his head from his hands (13.48 has him holding his head; 13.58 has him rise)."
+    ],
+    "passage": "p13",
+    "heading": "Namo 'stu rāmāya",
+    "context": "He sits with his head in his hands. Then, his strength returning, he looks up, and sees what he had not seen before: \"Here is the Ashoka grove, with its great trees. I have not searched it.\""
+   },
+   {
+    "id": "namostu_ramaya",
+    "file": "booklet11_namostu_ramaya.jpg",
+    "title": "Namo 'stu rāmāya: Hanuman bows",
+    "refs": [
+     "Sundara 13.59-64"
+    ],
+    "beat": null,
+    "verse": [
+     "He regains his senses and rises (13.58).",
+     "namo 'stu rāmāya salakṣmaṇāya devyai ca tasyai janakātmajāyai, then salutations to Rudra, Indra, Yama, Vayu, the sun, the moon and the Maruts (13.59).",
+     "He salutes all the gods and Sugriva, looks at all the quarters, and goes to the Ashoka grove (13.60).",
+     "He prays that the sages, gods, Brahma, Vayu, Indra, Yama, Varuna, Shiva, the sun, the moon, the Ashvins and the Maruts give him success (13.64)."
+    ],
+    "added": [
+     "the faint figures of Rama, Lakshmana and Sita in the sky. Valmiki has only the salutation; nothing appears. The figures picture whom he bows to, and they carry Srini's impression that Sita, as devī, must let herself be found. Leave them out if you want the picture to stay with the verse alone;",
+     "Sita's raised hand in blessing;",
+     "his eyes closed, the light from above, the path of moonlight into the grove;",
+     "his small size and place on the wall (as in H2)."
+    ],
+    "passage": "p13",
+    "heading": "Namo 'stu rāmāya",
+    "context": "He folds his hands and bows:"
+   },
+   {
+    "id": "ring_to_sita",
+    "file": "booklet11_ring_to_sita.jpg",
+    "title": "Hanuman, small and kneeling, gives Rama's ring to Sita under the shimshupa tree; she gazes at it, joy breaking through grief.",
+    "refs": [
+     "Sundara 36.2-5"
+    ],
+    "beat": null,
+    "verse": [
+     "Hanuman climbs down the shimshupa tree and comes close to Sita, humbly, with folded hands (33.1); he prostrates before her (34.12); clad in white (32.1); his small form (he shows his huge form only later, 37).",
+     "\"See this ring with Rama's name inscribed on it… given by Rama to make you trust me. Your sorrows are over\" (36.2–3).",
+     "\"She received the ornament that adorned her husband's hand, gazed at it, and was delighted as though her husband had come\" (36.4); her face shone like the moon freed from Rahu (36.5).",
+     "Sita: single soiled yellow garment, single braid, thin from fasting, tear-stained, \"like a flame hidden in smoke\" (15.18–25, 15.32); she sank to the ground from the branch (34.11).",
+     "Ashoka trees in bloom, shimshupa tree (15.1–10)."
+    ],
+    "added": [
+     "the kneeling posture, the sleeping guards (Hanuman waits for them to sleep, 30.16, but Valmiki does not describe them asleep at this moment), the lighting, the name on the ring not shown (no text in the image)."
+    ],
+    "passage": "p18",
+    "heading": "Trust, step by step",
+    "context": "The ring was the strongest proof he carried. It was not the first thing he showed. He brought it out last, when her heart was ready, bringing in complete trust in Hanuman."
+   }
+  ]
+ },
+ {
+  "number": 12,
+  "title": "Building the bridge and crossing the ocean",
+  "poster": {
+   "depicts": "The bridge being built and crossed, Lanka on a mountain, Rama on Hanuman's shoulder and Lakshmana on Angada's; gods overhead.",
+   "refs": []
+  },
+  "pictures": [
+   {
+    "id": "cudamani",
+    "file": "booklet12_cudamani.jpg",
+    "title": "Hanuman walks around Sita with the cūḍāmaṇi",
+    "refs": [
+     "Sundara 38.69-72"
+    ],
+    "beat": null,
+    "verse": [
+     "The Ashoka grove, fragrant and well tended like Indra's Nandana garden; Hanuman watches from the shimshupa tree (Sundara 15.1–8).",
+     "Sita: emaciated from fasting, pale, sighing, in soiled clothes (15.18–19); a single soiled yellow garment, no ornaments (15.21); one braid of unkempt hair (19.20).",
+     "She unties the cūḍāmaṇi from her garment and gives it to him for Rama (38.69). \"Rama knows this jewel; seeing it, he will recall my mother, me and King Dasaratha\" (39.1–2).",
+     "He puts it on his finger, as it does not fit his arm (38.70).",
+     "He walks around her (pradakṣiṇa), bows, and stands beside her (38.71). In body he is with her, gazing at her in joy; in mind he is with Rama (38.72)."
+    ],
+    "added": [
+     "the jewel's appearance (Valmiki calls it exquisite and auspicious, but does not describe it);",
+     "Hanuman's size here (he showed his huge form earlier in Sundara 37 and then took a small form again; \"no taller than a child\" is my choice);",
+     "Sita's expression and hand near the knot;",
+     "the trail of petals;",
+     "the sleeping rakshasis (they guard her throughout, but whether they were asleep at this moment is not stated)."
+    ],
+    "passage": "p1",
+    "heading": "The crow and the jewel",
+    "context": "Then from the end of her garment she unties the cūḍāmaṇi, the jewel she wore in her hair. \"Rama knows this jewel well. When he sees it, he will remember three of us: my mother, who gave it to me at my wedding, me, and King Dasaratha.\" Hanuman takes it, too small for his arm, and …"
+   },
+   {
+    "id": "anger",
+    "file": "booklet12_anger.jpg",
+    "title": "Anger, and Sita's truth",
+    "refs": [
+     "Sundara 55"
+    ],
+    "beat": null,
+    "verse": [
+     "Having burnt Lanka, he puts out the fire on his tail in the ocean; he sees the burning city, the destroyed gardens and the panicking rakshasas (Sundara 55.1).",
+     "Great fear and self-reproach: \"Lanka is burnt; what a terrible thing I have done\" (55.2). \"Blessed are those who put out their anger as one puts out fire with water\" (55.3).",
+     "yaḥ samutpatitaṃ krodhaṃ kṣamayaiva nirasyati / yathoragas tvacaṃ jīrṇāṃ: he who casts off rising anger by patience, as a snake casts off its old skin (55.6).",
+     "Good omens appear; \"fire has not burnt my tail, by Rama's power and Sita's merit; how will it burn her?\" (55.21–28).",
+     "The charanas: the women, children and old people running, the city wailing; \"the city with its markets, ramparts and gateways is burnt, but Janaki is not; a wonder\" (55.29–32)."
+    ],
+    "added": [
+     "the snake shedding its skin. In the verse it is only a simile. In the picture it is a symbol of the verse, not part of the scene;",
+     "the unburnt green grove. Valmiki says Sita is not burnt (55.32), but does not describe the Ashoka grove as standing; the green patch shows her safety;",
+     "the time of day, the falling ash and embers, the steam from his tail;",
+     "Hanuman's pose and expression."
+    ],
+    "passage": "p7",
+    "heading": "Anger, and Sita's truth",
+    "context": "Looking back at Lanka in ashes, Hanuman is struck with fear."
+   },
+   {
+    "id": "trust_me_rama",
+    "file": "booklet12_trust_me_rama.jpg",
+    "title": "\"Trust me, Rama. They have seen her.\"",
+    "refs": [
+     "Sundara 62.37-39",
+     "Sundara 63",
+     "Sundara 64.24-31"
+    ],
+    "beat": null,
+    "verse": [
+     "Dadhimukha, after the vanaras beat him in Madhuvana, flies to Sugriva, sees Rama, Lakshmana and Sugriva from the sky, lands, and bows his forehead at Sugriva's feet (Sundara 62.30–39).",
+     "He complains that the grove, forbidden even in Vali's time, has been laid waste; the guards were beaten and dragged (63.4–10).",
+     "Lakshmana asks what is the matter (63.11–12). Sugriva: they would not have done this had they failed; \"Hanuman alone among them might have seen Sita; he alone has the ability\" (63.15–18, 63.22–23).",
+     "Rama and Lakshmana rejoice to hear it (63.24). Sugriva feels a thrill in his limbs (63.29).",
+     "To grief-stricken Rama: \"Trust me, Rama. The vanaras have seen the divine lady. There is no doubt… Hanuman is the one who has done it. Who else can?\" (64.24–31)."
+    ],
+    "added": [
+     "the terrace setting (Valmiki only says the place where Sugriva was with Rama and Lakshmana);",
+     "the poses: Sugriva's hand on his chest and arm to the south, Rama half rising, Rama's tears;",
+     "Dadhimukha's bruises, twigs and bewildered glance;",
+     "the distant host on the horizon. The vanaras arrive shortly after (Sundara 64), but they are not yet in sight when Sugriva speaks. This is a hint of what is coming; drop it if you want only the moment itself.",
+     "Telescoping: Valmiki has Sugriva's first inference spoken to Lakshmana (63.13–23) and the \"Trust me, Rama\" a little later (64.24–31). The picture combines them into one moment."
+    ],
+    "passage": "p10",
+    "heading": "Madhuvana",
+    "context": "Dadhimukha flies to Kishkindha and falls at Sugriva's feet: \"Your honey grove is laid waste!\" Sugriva hears it, and is glad. \"They would not dare to do this if they had failed. They have found her. And it must be Hanuman who found her; who else could?\" He turns to Rama: \"Trust …"
+   }
+  ]
+ },
+ {
+  "number": 13,
+  "title": "First day of war",
+  "poster": {
+   "depicts": "Garuda healing the fallen brothers on the bed of arrows, serpents fleeing into the sea, vanaras grieving; Vibhishana and Sugriva beside them.",
+   "refs": [
+    "Yuddha 50.33-41"
+   ]
+  },
+  "pictures": [
+   {
+    "id": "vanaras_rise",
+    "file": "booklet13_vanaras_rise.jpg",
+    "title": "The vanaras surge back to the gates",
+    "refs": [
+     "Yuddha 50.59-65"
+    ],
+    "beat": null,
+    "verse": [
+     "Garuda embraces Rama, goes round him in reverence, and soars into the sky (Yuddha 50.59).",
+     "Seeing the Raghavas freed, the vanaras roar like lions and lash their tails (50.60).",
+     "They beat drums (bherī) and mridangams, blow conches, and leap and jump as before (50.61).",
+     "They uproot and brandish trees, crack their fingers, and stand roaring in hundreds and thousands (50.62).",
+     "Roaring, they reach the gates of Lanka, frightening the night-rangers, eager for war (50.63).",
+     "A thundering sound arises like heavy clouds (50.64). Ravana hears it \"like thunder from the clouds\", enough to stir the ocean, and sends rakshasas to look from the wall (51.1–10).",
+     "Garuda's touch: the brothers' wounds close, their bodies shine like gold, their strength returns greater than before (50.38–40)."
+    ],
+    "added": [
+     "Night. The fight with Indrajit's arrows and Garuda's coming are told without a clear hour here; 50.64 compares the noise to destruction at midnight, which may be only a simile. Change to dusk or day if you prefer;",
+     "the torches and storm clouds;",
+     "the sentries already on the wall (Ravana sends them to look only after he hears the roar, 51.10–11);",
+     "Garuda's appearance (Valmiki says he blazes like fire, 50.36; the half-human face is traditional);",
+     "Sugriva and Vibhishana in the picture and Sugriva's raised arm (both are present, 50.13–22; the pose is mine);",
+     "the golden glow on Rama and Lakshmana (from 50.39, carried forward to this moment)."
+    ],
+    "passage": "p6",
+    "heading": "The wind of wings",
+    "context": "The vanaras roar like lions, lash their tails, beat the drums and blow the conches, and pour back to the gates of Lanka, ready to fight."
+   }
+  ]
+ },
+ {
+  "number": 14,
+  "title": "Battle with Kumbhakarna",
+  "poster": {
+   "depicts": "Rama facing the giant Kumbhakarna (ears and nose torn off), vanaras climbing him.",
+   "refs": [
+    "Yuddha 67.87",
+    "Yuddha 67.130-133"
+   ]
+  },
+  "pictures": [
+   {
+    "id": "go_rest",
+    "file": "booklet14_go_rest.jpg",
+    "title": "\"Go, rest, and come back\"",
+    "refs": [
+     "Yuddha 59.133-144"
+    ],
+    "beat": null,
+    "verse": [
+     "Lakshmana falls, struck by Ravana's javelin; Hanuman carries him away (Yuddha 59.110–119).",
+     "Hanuman: \"As Vishnu rides Garuda, ride on my back\" (59.124–126).",
+     "Ravana wounds Hanuman; Rama is angered; he shatters the chariot, wheels, horses, standard, umbrella and charioteer (59.133–134).",
+     "Rama's arrow strikes Ravana in the chest; Ravana lets his bow fall (59.136–137). With a crescent-headed arrow Rama breaks his crown to pieces (59.139–140).",
+     "Ravana, crown broken, \"like a serpent rid of its poison, like the sun without brightness\" (59.141).",
+     "kṛtaṃ tvayā karma mahat subhīmaṃ… gacchānujānāmi…: \"You are exhausted; I will not send you to death. Go to Lanka, rest, and come out again with chariot and bow\" (59.142–143).",
+     "Ravana, his pride crushed, enters Lanka in haste (59.144)."
+    ],
+    "added": [
+     "Ravana shown with ten heads (Valmiki calls him daśagrīva, ten-necked, throughout; the depiction is traditional);",
+     "Rama's open-palm gesture, lowered bow and compassionate look; the open gate;",
+     "Ravana standing among the wreckage (Valmiki does not say where he stood);",
+     "the time of day, dust and smoke;",
+     "Lakshmana in the background (he had been carried to Rama, 59.119; where he lay is not stated)."
+    ],
+    "passage": "p1",
+    "heading": "Go, rest, and come back",
+    "context": "Ravana stands before him without crown or bow, like a serpent with its venom drawn, like the sun without its light. And Rama says:"
+   },
+   {
+    "id": "rejoice",
+    "file": "booklet14_rejoice.jpg",
+    "title": "The vanaras rejoice",
+    "refs": [
+     "Yuddha 67.170-178"
+    ],
+    "beat": null,
+    "verse": [
+     "Rama's arrow cuts off Kumbhakarna's head, huge as a mountain peak (Yuddha 67.170).",
+     "The head smashes the walls, houses and building tops of Lanka (67.172). The body falls into the ocean, crushing crocodiles, fish and serpents (67.173).",
+     "The earth, the mountains and the gods rejoice (67.174); the sages, serpents, gods, Yakshas and Gandharvas rejoice at Rama's valour (67.175).",
+     "Ravana's kin, pained, cry out in fear of Rama (67.176).",
+     "Rama shines like the sun freed from the mouth of Rahu, dispelling darkness (67.177).",
+     "The vanaras, faces like full-blown lotuses, laugh with joy and worship Rama (67.178)."
+    ],
+    "added": [
+     "the light fanning out behind Rama (a picture of the Rahu simile, 67.177);",
+     "the poses: hugging, leaping, kneeling; Hanuman, Sugriva and Lakshmana named in the crowd (they are in the battle, but the verse names only \"the vanaras\");",
+     "the gods shown in the sky (the verse says they rejoice, not where);",
+     "the dust and the parting clouds;",
+     "the body \"like a mountain range\" in the sea, and the breach in the wall shown after the head has passed (the verse says the head demolished walls and houses; the head itself is not shown)."
+    ],
+    "passage": "p5",
+    "heading": "I stand here, bow in hand",
+    "context": "The earth and the mountains rejoice; the gods, the sages and the gandharvas rejoice at Rama's valour. Ravana's kin, watching from Lanka, cry out in fear. And Rama shines like the sun freed from the mouth of Rahu."
+   }
+  ]
+ },
+ {
+  "number": 15,
+  "title": "Lakshmana's battle with Indrajit",
+  "poster": {
+   "depicts": "Lakshmana on Hanuman's shoulder at full draw releasing the Indra missile; Indrajit in his chariot; banyan at left; Vibhishana, vanaras, gods watching.",
+   "refs": [
+    "Yuddha 91.70-72",
+    "Yuddha 87.3-6",
+    "Yuddha 88.5"
+   ]
+  },
+  "pictures": [
+   {
+    "id": "herb_mountain",
+    "file": "booklet15_herb_mountain.jpg",
+    "title": "Hanuman returns with the mountain of herbs",
+    "refs": [
+     "Yuddha 74.62-74"
+    ],
+    "beat": null,
+    "verse": [
+     "On the Himalaya he sees the mountain of herbs, the herbs blazing like fire (Yuddha 74.61–62).",
+     "The herbs hide when they see someone come for them; Hanuman, angry, addresses the king of mountains (74.64–66).",
+     "He seizes the peak with its trees, elephants, gold and thousands of minerals, uproots it, and rises into the sky at Garuda's speed (74.67–68).",
+     "Carrying the peak, close to the sun, he is like another sun (74.69); sitting on the crag he shines like Vishnu with his flaming discus (74.70).",
+     "The vanaras see him and shout with joy; the rakshasas in Lanka hear and roar in fear (74.71).",
+     "He comes down among the army, bows, and embraces Vibhishana (74.72). At the fragrance of the herbs, Rama, Lakshmana and all the vanaras rise healed (74.73–74)."
+    ],
+    "added": [
+     "holding the peak above him on one arm (the traditional image; 74.70 actually seats him on the crag. If you want Valmiki's picture, change \"holds high above him\" to \"rides on top of the flying peak\");",
+     "the time (\"just before dawn\"; the search was at night, 74.7; the hour of return is not given);",
+     "Jambavan and Vibhishana looking up, Rama and Lakshmana in the light's path;",
+     "the waterfalls, trailing roots and torn clouds."
+    ],
+    "passage": "p1",
+    "heading": "Is Hanuman alive?",
+    "context": "Hanuman grows, presses down on the mountain till it shakes, roars, and leaps. He flies along the path of the sun, over rivers, cities, forests, and reaches the Himalaya. But the herbs, seeing someone come for them, hide themselves. Hanuman's anger blazes. \"King of mountains …"
+   },
+   {
+    "id": "is_hanuman_alive",
+    "file": "booklet15_is_hanuman_alive.jpg",
+    "title": "\"Is Hanuman alive?\"",
+    "refs": [
+     "Yuddha 74.1-25"
+    ],
+    "beat": null,
+    "verse": [
+     "Rama and Lakshmana unconscious; Sugriva, Nila, Angada and Jambavan do not know what to do (Yuddha 74.1).",
+     "Vibhishana and Hanuman, Vibhishana with a torch in hand, search the battlefield (74.7).",
+     "The ground covered with fallen vanaras like mountains, tails cut off, limbs broken, necks severed, bleeding, with glowing weapons (74.8–9); sixty-seven crores struck down (74.12).",
+     "Seeing the ocean of vanaras and the glowing arrows on them, they look for Jambavan (74.13).",
+     "Jambavan, old, pierced by hundreds of arrows, like a fire dying down (74.14).",
+     "\"I know you by your voice; pierced with arrows, I cannot see you… is Hanuman alive?\" (74.16–17).",
+     "Vibhishana: why ask after Hanuman, not Sugriva, Angada or Rama? (74.18–19). tasmiñ jīvati vīre tu… (74.22).",
+     "Hanuman comes close and clasps the old one's feet in greeting; Jambavan feels born again (74.24–25)."
+    ],
+    "added": [
+     "Jambavan propped against a rock, his lifted paw;",
+     "his white fur (age; Valmiki calls him aged, 74.14);",
+     "Vibhishana kneeling and Hanuman stepping in from the dark: the picture holds the question and Hanuman's arrival in one moment (in the verses Vibhishana's question and Jambavan's answer come in between);",
+     "the starless sky and the silhouette of Lanka;",
+     "arrow wounds on Hanuman (he was struck, 73.62, but how is not described)."
+    ],
+    "passage": "p1",
+    "heading": "Is Hanuman alive?",
+    "context": "They find the old one pierced by hundreds of arrows, like a fire dying down. Vibhishana asks, \"Noble one, are you still alive?\" Jambavan answers with difficulty: \"I know you by your voice, Vibhishana; I cannot see you for the arrows. Tell me: is Hanuman alive?\""
+   },
+   {
+    "id": "lajjamana",
+    "file": "booklet15_lajjamana.jpg",
+    "title": "Rama draws Lakshmana onto his lap",
+    "refs": [
+     "Yuddha 92.4-12"
+    ],
+    "beat": null,
+    "verse": [
+     "Lakshmana, his body covered in blood, returns with Jambavan, Hanuman, Vibhishana and the vanaras to Sugriva and Rama (Yuddha 92.1–3).",
+     "He bows to Rama and stands beside him; in a shaking, tired voice says \"Indrajit is killed\"; Vibhishana tells Rama that Lakshmana cut off his head (92.4–6).",
+     "\"Well done, Lakshmana! A difficult deed has been done\" (92.8).",
+     "sa taṃ śirasy upāghrāya lakṣmaṇaṃ kīrtivardhanam / lajjamānaṃ balāt snehād aṅkam āropya vīryavān: Rama smells his head, and draws the embarrassed Lakshmana by force, out of love, onto his lap; he looks at him and his wounded body again and again (92.9–10).",
+     "Lakshmana, tormented by arrows, in pain, breathing heavily; Rama strokes him and reassures him (92.11–12).",
+     "Rama calls Sushena to heal Lakshmana, Vibhishana and the vanaras (92.19–25)."
+    ],
+    "added": [
+     "the setting: the tree, the low rock, the late light;",
+     "Lakshmana's half-smile and turned-away face (the verse gives lajjamāna, embarrassed or shy; the expression is mine);",
+     "the watching companions' expressions and placement; vanaras wiping their eyes;",
+     "Sushena approaching with herbs (he is called after Rama speaks, 92.19);",
+     "the bow at Rama's feet."
+    ],
+    "passage": "p5",
+    "heading": "Embarrassed",
+    "context": "\"Well done, Lakshmana! A thing hard to do has been done.\" And Rama,"
+   }
+  ]
+ },
+ {
+  "number": 16,
+  "title": "Rama–Ravana Battle",
+  "poster": {
+   "depicts": "The two chariots facing each other, both armies frozen, Agastya and the rising sun between them.",
+   "refs": [
+    "Yuddha 109.2-5",
+    "Yuddha 110.7",
+    "Yuddha 107"
+   ]
+  },
+  "pictures": [
+   {
+    "id": "javelin_and_herb",
+    "file": "booklet16_javelin_and_herb.jpg",
+    "title": "The javelin drawn out; Lakshmana restored",
+    "refs": [
+     "Yuddha 101.40-45",
+     "Yuddha 102.18-38"
+    ],
+    "beat": null,
+    "verse": [
+     "Lakshmana, pierced by the javelin, bathed in blood, \"like a mountain pierced by a serpent\" (Yuddha 101.40). The javelin, made by Maya, hung with eight bells (101.30), goes through his body and enters the earth (101.43).",
+     "The vanara chiefs cannot pull it out despite great effort (101.41–42).",
+     "Rama takes the javelin in both hands, bends it, and pulls it out (101.43), while Ravana strikes him all over with arrows (101.44). Not minding the arrows, he embraces Lakshmana and speaks to Hanuman and Sugriva (101.45).",
+     "Sushena: he is not dead (102.18–21); sends Hanuman to the mountain (102.22–23).",
+     "Hanuman, not knowing the herbs, shakes the peak three times and brings it with its flowering plants (102.26–34).",
+     "Sushena crushes the herb and holds it to Lakshmana's nose; Lakshmana breathes it in and rises, free of the wound and the pain (102.35–38)."
+    ],
+    "added": [
+     "the diptych layout (Srini's request);",
+     "Rama kneeling astride Lakshmana; the vanaras standing back helpless;",
+     "Lakshmana's head in Rama's lap in the right panel (Valmiki has Rama in grief beside him, 102.4–17, and the embrace after he rises, 102.39);",
+     "the glowing plants on the peak (the first mountain's herbs glowed, 74.62; this time the verses say only \"flowering plants\");",
+     "the light and the setting of the right panel;",
+     "the bells' placement along the shaft."
+    ],
+    "passage": "p1",
+    "heading": "Keep your vow",
+    "context": "The vanaras cannot draw it out. Rama takes it in both hands, bends it, and pulls it out of his brother's body, while Ravana's arrows strike him all over, and he does not heed them. He holds Lakshmana, and says to Hanuman and Sugriva: \"Guard him. The time I have waited for, as …"
+   },
+   {
+    "id": "aditya_hridayam",
+    "file": "booklet16_aditya_hridayam.jpg",
+    "title": "Agastya teaches the Āditya Hṛdayam",
+    "refs": [
+     "Yuddha 107"
+    ],
+    "beat": null,
+    "verse": [
+     "tato yuddhapariśrāntaṃ samare cintayā sthitam / rāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam: Rama, tired from battle, standing deep in thought, Ravana before him ready to fight (Yuddha 107.1).",
+     "Agastya, who had come with the gods to watch the battle, approaches Rama (107.2).",
+     "rāma rāma mahābāho śṛṇu guhyaṃ sanātanam: \"listen to this eternal secret, my child, by which you will conquer all your enemies\" (107.3); the Āditya Hṛdayam (107.4–26).",
+     "Agastya leaves as he came; Rama's worry falls away; he looks at the Sun, sips water three times, chants, takes up his bow, and advances to destroy Ravana (107.27–30).",
+     "Matali and Indra's chariot have been with Rama since Yuddha 103."
+    ],
+    "added": [
+     "Agastya's appearance: beard, ochre cloth, rudraksha, water pot, and his short stature (from tradition, not this sarga);",
+     "his raised finger pointing to the Sun;",
+     "the bow resting on the ground; Rama's brightening face;",
+     "the Sun blazing at this moment (Rama looks at the Sun only after the teaching, 107.30);",
+     "Matali's bow to the sage;",
+     "Ravana shown with ten heads (traditional; Valmiki's epithet daśagrīva)."
+    ],
+    "passage": "p3",
+    "heading": "The charioteer's duty, and the Āditya Hṛdayam",
+    "context": "And the sage Agastya, who had come with the gods to watch, goes up to him."
+   },
+   {
+    "id": "arrow_returns",
+    "file": "booklet16_arrow_returns.jpg",
+    "title": "The arrow returns to the quiver",
+    "refs": [
+     "Yuddha 111.17-32"
+    ],
+    "beat": null,
+    "verse": [
+     "Indra's chariot: golden wheels, bells, green horses; Matali its charioteer (Yuddha 103.6–16).",
+     "sa vajra iva durdharṣo vajribāhuvisarjitaḥ / kṛtānta iva cāvāryo nyapatad rāvaṇorasi: like a thunderbolt from Indra's hand, irresistible as death, the arrow falls on Ravana's chest (111.17). It splits his heart, takes his life, and enters the earth (111.18–19).",
+     "Its work done, it returns, red with blood, and enters Rama's quiver again (111.20).",
+     "The bow and arrow fall from Ravana's hand as his life leaves; he falls like Vritra struck by the thunderbolt (111.21–22).",
+     "The rakshasas flee weeping to Lanka; the vanaras, trees in hand, roar with victory (111.23–26).",
+     "The gods' drums sound; a cool, fragrant breeze; flowers rain on Rama's chariot; \"well done\" from the sky; the sky clears, the earth is steady, the sun bright (111.27–32)."
+    ],
+    "added": [
+     "the arrow and Ravana's fall shown in one moment (in the verse the arrow goes into the earth first, then returns; the fall is told after);",
+     "Ravana shown with ten heads (traditional; daśagrīva);",
+     "Rama's still face, Matali turning in awe, the rearing horses;",
+     "the gods drawn faintly with drums (the verse gives the drums' sound, not the gods' figures)."
+    ],
+    "passage": "p4",
+    "heading": "The arrow returns to the quiver",
+    "context": "Like a thunderbolt from Indra's hand, irresistible, unstoppable as death, it falls on Ravana's chest. It splits his heart, takes his life, and goes on into the earth. Then, its work done, it comes back, red with blood, and quietly enters Rama's quiver again."
+   }
+  ]
+ },
+ {
+  "number": 17,
+  "title": "Bharata waiting for Rama to come back",
+  "poster": {
+   "depicts": "Bharata at Nandigrama with the sandals under a royal parasol, the empty road to Ayodhya.",
+   "refs": [
+    "Ayodhya 115.2-3",
+    "Ayodhya 115.12-27"
+   ]
+  },
+  "pictures": [
+   {
+    "id": "bharata_salutes",
+    "file": "booklet17_bharata_salutes.jpg",
+    "title": "Bharata salutes Rama in the Pushpaka",
+    "refs": [
+     "Yuddha 130.18-36"
+    ],
+    "beat": null,
+    "verse": [
+     "The road levelled, sprinkled, strewn with grain and flowers; flags; garlands (Yuddha 130.5–9).",
+     "The city goes out on elephants, horses and chariots; the queens in palanquins, Kausalya and Sumitra in front, Kaikeyi with them; brahmins with garlands and sweets; bards; conches and drums (130.10–20).",
+     "Bharata, thin from fasting, in bark and deerskin, with white garlands, carries Rama's sandals on his head; a yellow umbrella adorned with gold and white whisks are carried with him (130.18–20).",
+     "\"I do not see Rama.\" Hanuman: the vanaras shouting, the dust over the sal grove, the Pushpaka seen far off like the moon (130.22–29). It shines like the rising sun (130.30). Rama is in it with Lakshmana, Sita, Sugriva and Vibhishana (130.31).",
+     "\"Rama is here!\" The cry of women, young and old reaches heaven; people come down from chariots, elephants and horses to look (130.32–33).",
+     "Bharata salutes Rama with joined palms, as one salutes the sun on Mount Meru (130.34–36). The Pushpaka bears pictures of swans (130.37)."
+    ],
+    "added": [
+     "the sandals still on his head as he salutes (the verse has them on his head when he sets out, 130.18; that they stay there at this moment is my reading);",
+     "Hanuman pointing; the queens standing before their palanquins and their faces;",
+     "the morning light; the figures on the Pushpaka's balconies;",
+     "Sita placed beside Rama and the vanaras on the balconies."
+    ],
+    "passage": "p2",
+    "heading": "The sandals return",
+    "context": "\"Rama has come!\" The cry of the women, the young and the old, goes up to the sky. The people climb down from their chariots and elephants to look. Bharata, standing, joins his palms to Rama on the Pushpaka, as one salutes the sun on Mount Meru."
+   },
+   {
+    "id": "hanuman_tells_bharata",
+    "file": "booklet17_hanuman_tells_bharata.jpg",
+    "title": "Hanuman tells Bharata the story",
+    "refs": [
+     "Yuddha 128.29-34",
+     "Yuddha 129.1-4"
+    ],
+    "beat": null,
+    "verse": [
+     "Hanuman goes to Ayodhya in human form (128.19).",
+     "At Nandigrama, two miles from Ayodhya, he finds Bharata: in bark and deerskin, matted hair, thin, unwashed, grieving, living on roots and fruits, ruling with the sandals before him (128.29–34).",
+     "Bharata, after his joy and the embrace, sits on kusa grass and asks to hear everything that happened in the forest (129.4). Hanuman tells the whole story (129.5–51)."
+    ],
+    "added": [
+     "the hut's appearance; the sandals on a raised seat under a white umbrella with lamp and flowers (Valmiki says he ruled placing the sandals before him; the umbrella is carried for them at 130.18, not described in the hut);",
+     "Shatrughna, the ministers and brahmins present (Shatrughna is with Bharata at 130.1, after the story);",
+     "Hanuman's look in human form, and the hint of a glow;",
+     "the morning light."
+    ],
+    "passage": "p2",
+    "heading": "The sandals return",
+    "context": "Hanuman tells Bharata the whole story, from the forest to the fall of Ravana. Then Bharata turns to Shatrughna: \"Let the gods in every temple be worshipped. Let the bards and musicians, the ministers and the army, the merchants and the people, all come out to see Rama's …"
+   }
+  ]
+ },
+ {
+  "number": 18,
+  "title": "Sri Rama Pattabhishekam",
+  "poster": {
+   "depicts": "The consecration: Vasishta pours the waters, seven more sages with pots, Shatrughna's parasol, Sugriva and Vibhishana with whisks, Hanuman receiving the pearl chain, gods scattering flowers.",
+   "refs": [
+    "Yuddha 131.58-61",
+    "Yuddha 131.68-69",
+    "Yuddha 131.78-83"
+   ]
+  },
+  "pictures": []
+ }
+]
