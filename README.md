@@ -7,6 +7,8 @@ Eighteen booklets, one for each panel of the poster, in English and Telugu. Not 
 
 Illustrations: ChatGPT · Drafting and verse checks: Claude (Anthropic) · Verses: [Valmiki Ramayan Dataset](https://github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset)
 
+Feedback and comments are welcome: sankaravivekam@gmail.com
+
 [Sankaravivekam](https://sankaravivekam.github.io) · Intelligence of Wellbeing
 
 This repository holds the built website only, served by GitHub Pages.
