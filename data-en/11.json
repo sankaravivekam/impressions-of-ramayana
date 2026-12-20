@@ -1,0 +1,834 @@
+{
+ "number": 11,
+ "title": "Hanuman searching for Sita",
+ "draft": false,
+ "poster": {
+  "depicts": "Hanuman hidden in the tree above Sita in the Ashoka grove at night, moon, Lanka's palaces beyond, rakshasi guards asleep (new image, 2026-12-12).",
+  "refs": []
+ },
+ "passages": [
+  {
+   "id": "p1",
+   "heading": "Waiting out the rains",
+   "body": [
+    {
+     "type": "p",
+     "text": "Rama keeps his word. Vali is killed. Tara, Vali's wife, comes weeping to his body. Hanuman goes to her gently: \"You are the mother of Angada, who lives. Think of him now. Let the rites be done for the king, and let Angada be consecrated; you will find peace in seeing your son on the throne.\" Sugriva is crowned king of the vanaras in Kishkindha, and later, at Rama's word, Angada is made heir apparent."
+    },
+    {
+     "type": "p",
+     "text": "It is the month of Shravana, and the rains have begun. \"This is no time to set out,\" Rama tells Sugriva. \"The rains will last four months. Go into your city and rule. When Kartika comes, begin the work of finding Ravana.\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman, on Sugriva's behalf, invites Rama into the city, to be honoured with garlands and gems. Rama declines: \"For fourteen years, by my father's command, I may not enter a village or a city.\" He and Lakshmana stay in a cave on the mountain, in the forest, through the rains."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p2",
+   "heading": "Buddhimatāṃ variṣṭham",
+   "body": [
+    {
+     "type": "p",
+     "text": "The rains pass. The sky clears; the moonlight is bright. But Sugriva, his kingdom regained, his wife back, is lost in the pleasures of the palace, and has forgotten the work."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman sees it, and goes to him. \"You have your kingdom and your fame. One thing remains: to keep faith with your friend. A king who knows the right time, and does right by his friends, prospers. One who lets a friend's work slip past its time gains nothing, however hard he tries later. Rama is too gracious to remind you. He did what you needed, at the risk of his own life. Now do his. Give the order.\""
+    },
+    {
+     "type": "p",
+     "text": "Sugriva listens. He sends for Nila: \"Gather the whole army, every leader, from every direction. Whoever is not here within fifteen days pays with his life.\""
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p3",
+   "heading": "Lakshmana at the gate",
+   "body": [
+    {
+     "type": "p",
+     "text": "On the mountain, Rama sees the clear autumn sky and grieves: the season has come, and no word from Sugriva. Lakshmana takes up his bow and strides to Kishkindha in anger, snapping the branches of the trees on his way. The vanara guards scatter in fear."
+    },
+    {
+     "type": "p",
+     "text": "Sugriva, still in his pleasures, does not heed the warnings. It is Tara who comes out to Lakshmana, and calms him. \"Do not be angry with your own. He is your friend, and he wants to do your work. He has been lost in pleasure; even sages are sometimes overcome. But he has already begun. He has sent for the vanaras from every mountain, and they are arriving in their thousands.\""
+    },
+    {
+     "type": "p",
+     "text": "Lakshmana's anger cools. Sugriva comes to him, tears off his garland, and says: \"All I have, I have by Rama's grace. How can I ever repay him? I will go with him, with my whole army.\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman's one timely word, and the order given then, have saved the friendship."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p4",
+   "heading": "Sugriva's map of the world",
+   "body": [
+    {
+     "type": "p",
+     "text": "When the armies are gathered, Sugriva divides the search into the four directions, and sends a host to each, with its leaders."
+    },
+    {
+     "type": "p",
+     "text": "To the east, under Vinata: along the Ganga, the Sarayu, the Yamuna, across the milky ocean, to the mountain behind which the sun rises. \"Beyond that there is no sun or moon; only darkness. We do not know what lies beyond. Go that far, and no further.\""
+    },
+    {
+     "type": "p",
+     "text": "To the south, under Angada, with Hanuman, Jambavan and Nila: across the Vindhya and the Narmada, to the Godavari, the Krishna, through Vidarbha and Kalinga, to the Malaya mountain where the sage Agastya lives, over the river Tamraparni, to the shore of the ocean, and beyond. \"Past that lies the city of Yama, in darkness. Go no further.\""
+    },
+    {
+     "type": "p",
+     "text": "To the west, under Sushena, his own father-in-law, whom he asks the others to obey as their teacher: to where the Sindhu meets the sea, to Meru, to the mountain behind which the sun sets. \"Beyond that, the sun's rays do not reach.\""
+    },
+    {
+     "type": "p",
+     "text": "To the north, under Shatabali: through the lands of the Kurus, Kambojas and Yavanas, past the Himalaya and Kailasa, to Uttara Kuru and the mountain Soma. \"No living being goes beyond. Return as soon as you see it.\""
+    },
+    {
+     "type": "p",
+     "text": "To each, the same charge: search everywhere, even in the places I have not named. Come back within a month."
+    },
+    {
+     "type": "p",
+     "text": "When they have gone, Rama asks him: \"How do you know the whole earth so well?\" Sugriva smiles: when Vali chased him, he fled across all of it, east, south, west and north, and saw it all."
+    }
+   ],
+   "verse_refs": [],
+   "images": [
+    {
+     "id": "vanara_armies",
+     "file": "booklet11_vanara_armies.jpg",
+     "title": "Innumerable vanaras and bears arrive at Kishkindha; dust veils the sun; Sugriva presents them to Rama and Lakshmana.",
+     "refs": [
+      "Kishkindha 39.8-44"
+     ],
+     "after": 0,
+     "beat": null,
+     "verse": [
+      "The dust raised by the vanaras veils the heat and the radiance of the sun; the quarters cannot be seen; the earth, mountains and forests shake (39.8–9).",
+      "In a moment the land is crowded with innumerable vanaras, huge as mountains, led by chiefs with hundreds of crores of followers (39.10).",
+      "Chiefs who arrive with their hosts: Shatabali, Tara's father, Ruma's father, Kesari, Gavaksha with the langurs (golāṅgula), Dhumra with bears, Panasa, Nila (dark like collyrium), Gavaya, Darimukha, Mainda and Dvivida, Gaja, Jambavan king of the bears, Rumanvan, Gandhamadana, Angada, Tara, Indrajanu, Rambha, Durmukha, Hanuman (with vanaras like the peaks of Kailasa), Nala, Dadhimukha, Sharabha, Kumuda, Vahni (39.14–38).",
+      "They come leaping, jumping and roaring, and surround Sugriva like clouds round the sun; the leaders bow their heads with folded hands (39.40–42).",
+      "Sugriva presents the chiefs to Rama with folded hands (39.43)."
+     ],
+     "added": [
+      "the choice of five chiefs to show, and their appearance (only Nila's dark colour and Kesari's, not shown, are described);",
+      "Hanuman's golden-tawny colour (traditional depiction; the verse compares his followers to Kailasa's peaks);",
+      "Jambavan's white muzzle (age; Jambavan is elderly elsewhere in Valmiki);",
+      "the uprooted trees and boulders (vanara weapons elsewhere in Valmiki, not in this sarga);",
+      "Rama and Lakshmana in bark garments with matted hair (their exile dress; consistent with Ayodhya 52.69)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "heading": "The ring",
+   "body": [
+    {
+     "type": "p",
+     "text": "The southern host is led by Angada, the young prince, and with him go Hanuman, Jambavan, Nila and many other great vanaras."
+    },
+    {
+     "type": "p",
+     "text": "Sugriva speaks to Hanuman apart from the rest: \"Nowhere, on earth, in the sky or in the waters, do I know anyone as swift as you. You know all the worlds. In you alone are strength, wisdom, courage, and a sense of the right time and place.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama sees how certain Sugriva is of Hanuman, and sees Hanuman himself, and feels as if the work were already done. He takes off his ring, engraved with his own name, and gives it to Hanuman. \"With this sign, Janaka's daughter will know you come from me, and will receive you without fear.\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman takes the ring, places it on his head, folds his hands, bows at Rama's feet, and goes."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p6",
+   "heading": "Svayamprabha's cave",
+   "body": [
+    {
+     "type": "p",
+     "text": "The southern party searches the Vindhya, its caves and forests, and finds nothing. Hungry and desperately thirsty, they see water birds flying out of a cave mouth hidden in creepers, their wings dripping. \"There must be water inside,\" says Hanuman. Holding one another's hands, they go into the darkness."
+    },
+    {
+     "type": "p",
+     "text": "A yojana in, they come out into light: a forest of golden trees, lotus pools, palaces of gold and silver, couches and jewels, food and drink of every kind. An ascetic woman, Svayamprabha, the keeper of this place, made by the demon Maya, welcomes them, and feeds them."
+    },
+    {
+     "type": "p",
+     "text": "Refreshed, they remember why they came. \"While we wandered in your cave, we have overrun the time our king gave us,\" Hanuman tells her. \"We have a great task waiting. Help us out.\" She answers: \"Whoever enters here hardly leaves alive. But by my penance I will bring you out. Close your eyes.\" They cover their eyes with their hands, and in a moment they are standing outside, by the roaring ocean."
+    },
+    {
+     "type": "p",
+     "text": "The trees around them are in flower. It is spring. The month is long gone."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p7",
+   "heading": "The pull of the cave",
+   "body": [
+    {
+     "type": "p",
+     "text": "Angada, their leader, despairs. \"The month is gone. Sugriva is harsh; he will not forgive us. Better to fast to death here, by the sea.\" The others agree, weeping."
+    },
+    {
+     "type": "p",
+     "text": "Then Tara, one of the vanara chiefs, has another idea: \"Why grieve? Let us go back into the cave and live there. It has trees, water, food and drink. No one can reach us there, not even Indra.\" And all of them agree. Even Angada."
+    },
+    {
+     "type": "p",
+     "text": "Only Hanuman sees what is happening. They came for a purpose; now they would trade it for comfort, and hide. He speaks to Angada plainly: \"These vanaras will not stay with you. They will remember their wives and children and leave you. And that cave is nothing to Lakshmana's arrows. Come with us to Sugriva humbly; he is your father's brother, and he will not harm you.\""
+    },
+    {
+     "type": "p",
+     "text": "The cave is given up. But Angada will not return to face Sugriva. He spreads darbha grass on the shore and lies down to fast until death, and the others sit around him. Facing death, they talk of the whole story that brought them here: Rama's exile, Dasaratha's death, the rakshasas killed at Janasthana, Jatayu, Sita carried off, Vali."
+    }
+   ],
+   "verse_refs": [],
+   "images": [
+    {
+     "id": "hanuman_purpose",
+     "file": "booklet11_hanuman_purpose.jpg",
+     "title": "Hanuman holds to the purpose",
+     "refs": [
+      "Kishkindha 53-54"
+     ],
+     "after": 2,
+     "beat": null,
+     "verse": [
+      "Svayamprabha brings them out of the cave: \"This is the Vindhya mountain… this is the great ocean\" (53.12–13). They see the boundless ocean roaring with terrible waves (53.14).",
+      "They sit on a hill near the Vindhya, trees in full bloom; seeing the spring flowers, they realise the time Sugriva gave them is past, and fall to the ground (53.16–18).",
+      "Angada: the month is gone; Sugriva will not forgive; he will fast to death on the shore of the ocean (53.19–32).",
+      "Tara (a vanara chief) proposes going back into the cave and living there, with its trees, water and food, safe even from Indra; all agree, Angada too (53.37–39).",
+      "Hanuman speaks to Angada: the vanaras will leave you for their wives and children; the cave is nothing to Lakshmana's arrows; go humbly to Sugriva (54.6–22). He also works skilfully on the vanaras' loyalties (bheda, 54.6)."
+     ],
+     "added": [
+      "the cave's inner garden glimpsed through the mouth. What is inside is Valmiki's: a forest shining like fire, golden trees with flowers and fruit, a clear pool with lotuses and golden fish, golden mansions, honey and drink (Kishkindha 50.24–36, 51.4–8). But it could not be seen from outside;",
+      "the vanaras' poses, Tara's gesture, Hanuman's hand on Angada's shoulder and his arm pointing north;",
+      "Hanuman's colour (traditional depiction);",
+      "the cave in the same picture as the shore (in Valmiki they are already outside and the cave's location is not stated against the shore)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "heading": "Sampati",
+   "body": [
+    {
+     "type": "p",
+     "text": "From a cave higher up the mountain, an old vulture without wings hears them, and is shaken by one name. \"Who speaks of the death of my brother Jatayu? I have not heard his name in so long.\" He is Sampati, Jatayu's elder brother."
+    },
+    {
+     "type": "p",
+     "text": "He tells them his story. Long ago, the two brothers, proud of their strength, raced each other up into the sky, following the sun. Higher and higher they flew, until the earth below looked like a green lawn, and the mountains like elephants in a pond. Then the heat became unbearable. Jatayu began to faint."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "tam ahaṃ bhrātaraṃ dṛṣṭvā sūryaraśmibhir arditam |",
+      "pakṣābhyāṃ chādayāmāsa snehāt paramavihvalaḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Seeing my brother tormented by the sun's rays, overwhelmed with love, I covered him with both my wings.\" His own wings burned, and he fell onto the Vindhya. There, at the hermitage of the sage Nishakara, he learned what lay ahead: one day the messengers of Rama would come searching for Sita, and when he helped them, his wings would grow again. For more than a hundred years he has waited for this day."
+    },
+    {
+     "type": "p",
+     "text": "\"I have no wings and no strength; I can help Rama only with words. But we vultures see far. Lanka lies a hundred yojanas across this sea. From here I can see Ravana, and I can see Janaki. Find a way across the ocean. You will see her, and return.\""
+    },
+    {
+     "type": "p",
+     "text": "As he speaks, his wings begin to grow, red-feathered, before their eyes. \"This is a sign,\" he says. \"You will succeed.\" And he flies up into the sky. The vanaras rise, sure now that they will find her."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "tam ahaṃ bhrātaraṃ dṛṣṭvā",
+     "ref": "Kishkindha 58.6"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p9",
+   "heading": "\"Why do you not know your own strength?\"",
+   "body": [
+    {
+     "type": "p",
+     "text": "Sampati has shown them where Sita is. But Lanka is a hundred yojanas across the sea. Who can cross it? One by one, the vanara chiefs say how far they can leap: ten yojanas, twenty, thirty, fifty, ninety. Old Jambavan was mighty in his youth; now he can leap ninety. Angada can reach Lanka, but is not sure he can return."
+    },
+    {
+     "type": "p",
+     "text": "All this while, Hanuman sits apart, silent."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman had great strength from birth. But as a child he had used it to trouble the sages, and they had cursed him: he would not know his strength, until someone reminded him of it, and of who he is. It lies hidden, waiting for the moment it is needed."
+    },
+    {
+     "type": "p",
+     "text": "Now Jambavan turns to him. \"Hanuman, why do you sit silent? You are equal to Sugriva, to Rama and Lakshmana, in strength and brilliance. In speed you are the equal of Garuda. Why do you not know your own strength? You are the son of the Wind. As a child you saw the rising sun, took it for a fruit, and leapt three hundred yojanas toward it. Rise, and cross this ocean.\""
+    },
+    {
+     "type": "p",
+     "text": "And Hanuman remembers. He begins to grow, his tail lashing, filling with light, as a lion stretches in its mountain cave. The vanaras look at him in wonder, and praise him."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p10",
+   "heading": "Across the ocean",
+   "body": [
+    {
+     "type": "p",
+     "text": "From the top of the mountain Mahendra, Hanuman leaps."
+    },
+    {
+     "type": "p",
+     "text": "He flies so fast that the sea below is torn open. Its waves rise like mountains, and the creatures of the deep, the whales, crocodiles, fish and turtles, that are never seen, lie bare to the sky:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "timinakrajhaṣāḥ kūrmā dṛśyante vivṛtās tadā |",
+      "vastrāpakarṣaṇeneva śarīrāṇi śarīriṇām ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Whales, crocodiles, fish and turtles were seen laid bare, like the limbs of a body when its clothes are pulled away.\""
+    },
+    {
+     "type": "p",
+     "text": "Three tests meet him on the way."
+    },
+    {
+     "type": "p",
+     "text": "First, a kindness. The ocean, remembering that Rama's ancestor Sagara made it great, asks the golden mountain Mainaka to rise from the water and offer Hanuman a place to rest. \"Rest on my peak a while, eat, and go on.\" Hanuman is grateful. He touches the mountain gently with his hand. \"I have made a promise, and the time is short. I will not stop in the middle of my work.\" And he flies on."
+    },
+    {
+     "type": "p",
+     "text": "Then a trial, sent by the gods, who want to see his strength and his wisdom once more. Surasa, mother of the nagas, rises from the sea in a terrible form: by a boon, no one may pass without entering her mouth. Hanuman grows to ten yojanas; she opens her mouth to twenty. He grows larger, and she wider, until her mouth is a hundred yojanas wide. Then, in an instant, Hanuman becomes as small as a thumb, darts into her mouth and out again. \"Your boon is kept. Now let me go.\" Surasa takes her own form and blesses him."
+    },
+    {
+     "type": "p",
+     "text": "Then a danger. Simhika, a rakshasi who catches creatures by their shadows, seizes his shadow on the water and drags him down toward her open mouth. Hanuman knows her. Again he makes himself small, enters her mouth, tears her from within, and is out before her jaws close. She sinks into the sea."
+    },
+    {
+     "type": "p",
+     "text": "The gods and sages shower flowers on him. The sun does not burn him; the wind blows cool for him. He flies on toward Lanka."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "timinakrajhaṣāḥ kūrmā",
+     "ref": "Sundara 1.74"
+    }
+   ],
+   "images": [
+    {
+     "id": "leap_ocean",
+     "file": "booklet11_leap_ocean.jpg",
+     "title": "Hanuman flies over the ocean; the sea torn open; creatures of the deep laid bare.",
+     "refs": [
+      "Sundara 1.67-80"
+     ],
+     "after": 1,
+     "beat": null,
+     "verse": [
+      "waves raised like Meru and Mandara (1.72); the sea turned into a trough by his speed (1.79); whales, crocodiles, fish and turtles laid bare \"like the limbs of a body when its clothes are pulled away\" (1.74); his shadow on the sea like a ship (1.67); clouds drawn along (1.80–81)."
+     ],
+     "added": [
+      "the composition, the creatures' expressions. ### H1. Mainaka offers rest (Sundara 1.101–135)"
+     ]
+    },
+    {
+     "id": "mainaka",
+     "file": "booklet11_mainaka.jpg",
+     "title": "Golden Mainaka rises from the sea; its spirit offers rest; Hanuman touches the peak in thanks and flies on.",
+     "refs": [
+      "Sundara 1.87-135"
+     ],
+     "after": 5,
+     "beat": null,
+     "verse": [
+      "the ocean asks the golden mountain Mainaka, hidden under the sea, to rise and offer rest (1.87–101); it rises, its golden peaks glittering like a thousand suns, covered with trees and creepers (1.101–106); the mountain takes human form and stands on its own summit (1.110); \"rest on my peak, eat sweet fruits and roots, and go on\" (1.112–117); Hanuman: \"I have made a promise, the time is short, I will not halt midway\" (1.132); he touches the mountain gently with his hand and rises, smiling (1.133)."
+     ],
+     "added": [
+      "the elder's appearance; Hanuman's expression beyond \"smiling\". ### H2. Surasa's test (Sundara 1.145–171)"
+     ]
+    },
+    {
+     "id": "surasa",
+     "file": "booklet11_surasa.jpg",
+     "title": "Surasa, sent by the gods, with mouth wide open; Hanuman, thumb-sized, darts out.",
+     "refs": [
+      "Sundara 1.145-171"
+     ],
+     "after": 6,
+     "beat": null,
+     "verse": [
+      "the gods, gandharvas, siddhas and sages ask Surasa, mother of the nagas, to block him in a hideous, mountain-sized form, \"to assess his strength and intelligence\" (1.145–148); she stands in the ocean (1.149); she has a boon that none may pass without entering her mouth (1.157); they grow in turn, he to ninety yojanas, her mouth to a hundred (1.161–166); he shrinks to a thumb's size, goes in and comes out (1.167–168); she takes her true form and blesses him (1.170–171)."
+     ],
+     "added": [
+      "her serpent features; the ghostly outlines; the watchers' placement. ### H3. Simhika the shadow-catcher (Sundara 1.182–196)"
+     ]
+    },
+    {
+     "id": "simhika",
+     "file": "booklet11_simhika.jpg",
+     "title": "Simhika drags Hanuman by his shadow toward her open mouth; Hanuman calm, studying her.",
+     "refs": [
+      "Sundara 1.182-191"
+     ],
+     "after": 7,
+     "beat": null,
+     "verse": [
+      "Simhika, a rakshasi who can take any form, sees him flying and grows huge (1.182); she drags him by his shadow (1.184); he recognises the shadow-catcher Sugriva had told of (1.187); she opens her mouth wide as the underworld and roars (1.189–190); he notes her mouth and her vital parts (1.191). (He then shrinks, enters, tears her from within and comes out; she falls dead into the sea, 1.192–196; not shown, to keep the moment of danger and calm.)"
+     ],
+     "added": [
+      "her appearance; the visual \"rope\" from the shadow."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "heading": "The guardian of Lanka",
+   "body": [
+    {
+     "type": "p",
+     "text": "Hanuman lands on a peak above Lanka, and does not rush in. He looks at the golden city, its walls, its guards, and thinks: \"Messengers who think themselves clever ruin the work. If the rakshasas see me, Rama's purpose is lost. Even the wind could not pass here unnoticed.\" So he waits for the sun to set, and at nightfall makes himself small, the size of a cat."
+    },
+    {
+     "type": "p",
+     "text": "At the gate, the city itself rises up before him: Lanka, the guardian spirit of the island, in a fearsome form. \"Who are you, forest creature? No one enters here.\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman keeps it light. \"I have heard so much about Lanka. I only want to see its markets and gateways, its gardens and fine houses. I will have a look, and go.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Not without defeating me,\" she says, and strikes him hard with the flat of her hand."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman roars. He clenches his left fist and strikes her once, holding back, because she is a woman. She falls to the ground, shattered. He spares her."
+    },
+    {
+     "type": "p",
+     "text": "And Lanka says: \"Long ago Brahma told me: 'When a vanara overcomes you by his strength, know that the rakshasas' time of fear has come.' That day is today. Because of Sita, Ravana and all the rakshasas will fall. Go in. Search for Janaka's daughter wherever you wish.\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman goes in."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p12",
+   "heading": "Lanka by night",
+   "body": [
+    {
+     "type": "p",
+     "text": "Lanka by moonlight is dazzling: mansions of seven and eight storeys with pillars of gold and silver, windows of crystal, gardens, music. Hanuman wonders: \"Is this heaven? Is this Indra's city?\" A place like this could make anyone forget why he came. Hanuman does not forget. He goes from house to house, searching."
+    },
+    {
+     "type": "p",
+     "text": "In Ravana's palace, near the great flying chariot Pushpaka, a fragrance of food and drink comes to him, so rich that the air seems to have taken form. It draws him on, like a relative saying \"come this way\", to where Ravana sleeps."
+    },
+    {
+     "type": "p",
+     "text": "Ravana lies on a golden couch, huge as a dark cloud, his arms scarred by the tusks of Indra's elephant. Around him, his wives sleep where they fell, after wine and dancing, their lutes and drums still in their arms."
+    },
+    {
+     "type": "p",
+     "text": "On a couch apart lies a woman of golden beauty, shining with jewels. Hanuman thinks: \"This is Sita!\" And for a moment he is all vanara: he claps his hands, kisses his tail, runs up the pillars and jumps down again, for joy."
+    },
+    {
+     "type": "p",
+     "text": "Then he stops, and thinks."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "na rāmeṇa viyuktā sā svaptum arhati bhāminī |",
+      "na bhoktuṃ vāpy alaṅkartuṃ na pānam upasevitum ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Parted from Rama, she would not sleep, nor eat, nor adorn herself, nor drink. She would not go near another man, not even the king of the gods.\" This is someone else. It is Mandodari, Ravana's queen. Hanuman goes on searching."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "na rāmeṇa viyuktā sā",
+     "ref": "Sundara 11.2"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p13",
+   "heading": "Namo 'stu rāmāya",
+   "body": [
+    {
+     "type": "p",
+     "text": "He searches again: the halls, the bowers, the picture galleries, the cellars, opening and closing doors. Not a space of four fingers is left unsearched. He sees the women of the gandharvas and the nagas whom Ravana carried off, but not Sita."
+    },
+    {
+     "type": "p",
+     "text": "And despair comes. \"Perhaps she fell into the sea. Perhaps she is dead. If I go back without news, Rama will not live; then Lakshmana, Bharata, Shatrughna, the mothers, Sugriva, Angada, all the vanaras will die. I will not go back without her. Better to end my life here.\""
+    },
+    {
+     "type": "p",
+     "text": "Then he catches himself:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "anirvedaḥ śriyo mūlam anirvedaḥ paraṃ sukham |",
+      "\"Not giving in to despair is the root of all good fortune; it is the highest happiness.\" And: \"In death there are many wrongs; the one who lives sees good things come. I will live.\""
+     ]
+    },
+    {
+     "type": "p",
+     "text": "He sits with his head in his hands. Then, his strength returning, he looks up, and sees what he had not seen before: \"Here is the Ashoka grove, with its great trees. I have not searched it.\""
+    },
+    {
+     "type": "p",
+     "text": "He folds his hands and bows:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "namo 'stu rāmāya salakṣmaṇāya devyai ca tasyai janakātmajāyai |",
+      "\"Salutations to Rama and Lakshmana, and to the goddess, Janaka's daughter.\" And he prays to all the gods for success."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Until now, it was Hanuman searching, with all his strength and all his cleverness. Here something turns inward. He bows to Sita herself, the goddess, and asks for help. It is not he who will find her; she must let herself be found. And now the grove he had passed again and again stands before him."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "anirvedaḥ śriyo mūlam",
+     "ref": "Sundara 12.10"
+    },
+    {
+     "start": "namo 'stu rāmāya salakṣmaṇāya devyai ca ",
+     "ref": "Sundara 13.59"
+    }
+   ],
+   "images": [
+    {
+     "id": "hanuman_despair",
+     "file": "booklet11_hanuman_despair.jpg",
+     "title": "Hanuman rises out of despair",
+     "refs": [
+      "Sundara 13.47-58"
+     ],
+     "after": 4,
+     "beat": null,
+     "verse": [
+      "He leaps from the Pushpaka onto the boundary wall and goes round Ravana's palace without finding Sita (Sundara 13.1–2).",
+      "He has searched everywhere; she may be dead; he will not go back without her; he weighs ending his life (13.3–46).",
+      "anirvedaḥ śriyo mūlam (12.10); \"in death are many wrongs; the living see good things; I will live\" (13.47).",
+      "He holds his head a long while, unable to reach the end of his grief (13.48).",
+      "\"Here is the Ashoka grove with huge trees; I have not searched it\" (13.55). He regains his senses and rises (13.58)."
+     ],
+     "added": [
+      "the full moon (Valmiki describes the moon rising over Lanka as Hanuman enters, Sundara 2 and 5, but not at this moment);",
+      "his small size (he made himself small to enter, Sundara 2, and says \"I have turned my body small for Rama's cause\", 13.63);",
+      "his sitting on the wall at this moment (he jumped onto the wall at 13.1; where he sits while grieving is not stated);",
+      "the grove seen from the wall, and its faint lights;",
+      "the exact pose of lifting his head from his hands (13.48 has him holding his head; 13.58 has him rise)."
+     ]
+    },
+    {
+     "id": "namostu_ramaya",
+     "file": "booklet11_namostu_ramaya.jpg",
+     "title": "Namo 'stu rāmāya: Hanuman bows",
+     "refs": [
+      "Sundara 13.59-64"
+     ],
+     "after": 5,
+     "beat": null,
+     "verse": [
+      "He regains his senses and rises (13.58).",
+      "namo 'stu rāmāya salakṣmaṇāya devyai ca tasyai janakātmajāyai, then salutations to Rudra, Indra, Yama, Vayu, the sun, the moon and the Maruts (13.59).",
+      "He salutes all the gods and Sugriva, looks at all the quarters, and goes to the Ashoka grove (13.60).",
+      "He prays that the sages, gods, Brahma, Vayu, Indra, Yama, Varuna, Shiva, the sun, the moon, the Ashvins and the Maruts give him success (13.64)."
+     ],
+     "added": [
+      "the faint figures of Rama, Lakshmana and Sita in the sky. Valmiki has only the salutation; nothing appears. The figures picture whom he bows to, and they carry Srini's impression that Sita, as devī, must let herself be found. Leave them out if you want the picture to stay with the verse alone;",
+      "Sita's raised hand in blessing;",
+      "his eyes closed, the light from above, the path of moonlight into the grove;",
+      "his small size and place on the wall (as in H2)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "heading": "\"This is Sita\"",
+   "body": [
+    {
+     "type": "p",
+     "text": "Hidden among the leaves of a shimshupa tree, Hanuman looks down into the grove. Under the trees sits a woman surrounded by rakshasis: thin from fasting, in one soiled yellow garment, her hair in a single braid, sighing, her face wet with tears, like a flame hidden in smoke."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman looks at her again and again, the way one slowly recognises a text learned long ago and half forgotten. Her form is the one the vanaras saw being carried through the sky. The ornaments she wears are the ones Rama described to him; the ones missing are the ones she threw down to the vanaras. Her yellow garment matches the upper cloth they found."
+    },
+    {
+     "type": "p",
+     "text": "\"This is Sita. Her mind is fixed on Rama, and his on her; that is how both of them are still alive.\" Hanuman's eyes fill with tears."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p15",
+   "heading": "A blade of grass",
+   "body": [
+    {
+     "type": "p",
+     "text": "Before dawn the grove fills with the sound of Vedic chanting, and Ravana wakes, thinking of Sita. He comes into the grove with a hundred of his wives around him, carrying golden lamps, fans, water jars, a white umbrella. Hanuman, in the tree, presses himself among the leaves."
+    },
+    {
+     "type": "p",
+     "text": "Seeing him, Sita curls up and hides herself with her arms."
+    },
+    {
+     "type": "p",
+     "text": "Ravana speaks sweetly. \"Why waste yourself in soiled clothes, sleeping on the ground? Be my chief queen. All my wives will serve you. Rama has lost his kingdom; he wanders in bark clothes, sleeping on the ground. Will he even find you? He cannot take you from me. He is not my equal, in penance or strength or wealth or fame.\""
+    },
+    {
+     "type": "p",
+     "text": "Sita places a blade of grass between them, and answers to the grass, not to him:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "tṛṇam antarataḥ kṛtvā pratyuvāca śucismitā |"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Turn your mind to your own wives. I am another man's wife. Give me back to Rama and make him your friend; he is kind to whoever seeks his shelter. Otherwise, you will hear the twang of his bow like Indra's thunder. His arrows will rain on Lanka. You took me from an empty hut, when the brothers were away. You could not have stood before them, like a dog before two tigers.\""
+    },
+    {
+     "type": "p",
+     "text": "Ravana's eyes roll with rage. \"I gave you twelve months. Two remain. If after that you do not agree, my cooks will cut you up for my breakfast.\""
+    },
+    {
+     "type": "p",
+     "text": "Sita does not bend. \"You belittle Rama behind his back; you have never stood before him. You are a rabbit against an elephant."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "asandeśāt tu rāmasya tapasaś cānupālanāt |",
+      "na tvāṃ kurmi daśagrīva bhasma bhasmārha tejasā ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Ravana, you deserve to be burnt to ashes, and I could do it by the power of my chastity. I do not, only because Rama has not told me to, and to keep my austerity.\""
+    },
+    {
+     "type": "p",
+     "text": "Ravana orders the rakshasis to bend her to his will, by kindness or by threats. Then one of his wives, Dhanyamalini, puts her arms around him: \"Why trouble yourself over this pale human woman? Come with me. Love forced is only torment.\" Ravana laughs, turns away, and goes back to his palace, his wives following."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "tṛṇam antarataḥ kṛtvā: a blade of grass ",
+     "ref": "Sundara 21.2"
+    },
+    {
+     "start": "asandeśāt tu rāmasya: could burn him, bu",
+     "ref": "Sundara 22.20"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p16",
+   "heading": "Trijata's dream",
+   "body": [
+    {
+     "type": "p",
+     "text": "When Ravana has gone, the rakshasis close in on Sita. \"Today we will eat your flesh.\""
+    },
+    {
+     "type": "p",
+     "text": "Not all who guard her are cruel. Vibhishana's own family is near her: his eldest daughter, sent by her mother, comes to Sita in secret with news. And an old rakshasi, Trijata, wakes from her sleep and stops the others: \"Eat yourselves, if you must. Do not touch Janaka's daughter. Last night I dreamt a terrible dream: the rakshasas destroyed, and her husband victorious. I saw Rama in white, with Lakshmana, in a chariot drawn by swans, and Sita in white on a white mountain in the ocean, united with Rama, as light with the sun. I saw Ravana with his head shaven, smeared with oil, drunk, fallen from the Pushpaka, driven to the south in a chariot drawn by donkeys. And only Vibhishana stood under a white umbrella. Stop threatening her. Ask her forgiveness. She is the one who can protect you.\""
+    },
+    {
+     "type": "p",
+     "text": "The rakshasis grow quiet. But Sita has heard only Ravana's words: two months, and then the knife. \"Two months is too long to wait in this grief. I am like a thief waiting through the night for his execution at dawn. Perhaps Rama and Lakshmana are dead. My vows, my faith, have all been in vain.\" There is no poison here, no weapon. She takes hold of her long braid, and goes to the shimshupa tree, to end her life."
+    },
+    {
+     "type": "p",
+     "text": "The tree she has come to is the one in which Hanuman is hiding."
+    },
+    {
+     "type": "p",
+     "text": "Then good omens come to her: her left eye throbs, her left arm, her left thigh. Something in her heart lifts, though she does not know why."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p17",
+   "heading": "Rama's story, from the tree",
+   "body": [
+    {
+     "type": "p",
+     "text": "Hanuman has heard everything: the threats, Trijata's dream, Sita's despair. He must speak to her now, before the night ends, or she will give up her life. But how? If a vanara suddenly speaks to her, she will think it is Ravana in disguise and scream. The rakshasis will come running. He will have to fight, and may never get back across the sea; then no one will bring Rama the news. \"Messengers who think themselves clever destroy the work.\""
+    },
+    {
+     "type": "p",
+     "text": "He waits for the rakshasis to fall asleep. And he decides: only Rama can save this moment. \"I will speak of Rama, whom she loves, whose name holds her mind. Then she will not be afraid.\""
+    },
+    {
+     "type": "p",
+     "text": "So, hidden in the leaves, softly, he begins Rama's story. \"There was a king named Dasaratha, of the Ikshvaku line, truthful, compassionate. His eldest son, Rama, with a face like the full moon, is foremost among bowmen, a protector of dharma. To keep his father's word, he went to the forest with his wife and brother. He killed the rakshasas at Janasthana. Ravana, in revenge, tricked him with a deer and carried off his wife. Searching for her, Rama made friends with Sugriva, killed Vali, and gave Sugriva the kingdom. Sugriva sent thousands of vanaras to search in every direction. And I, on Sampati's word, have crossed a hundred yojanas of sea. And here I see a lady just as Rama described her.\""
+    },
+    {
+     "type": "p",
+     "text": "Sita is astonished. She looks up, and among the leaves she sees him: a vanara, bright as a cluster of ashoka flowers, with eyes like molten gold. She is frightened. \"Rama! Lakshmana!\" Is this a dream? But she has not slept since she lost Rama. Is it her longing, taking shape? \"May the gods let these words be true.\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman climbs down, comes close, and folds his hands above his head. \"Who are you, lady with lotus eyes, standing here in faded silk, holding this branch, with tears flowing? Are you a goddess? Rohini, parted from the moon? Arundhati? But you weep, and your feet touch the earth; you are no goddess. You are a king's daughter, a king's wife. If you are Sita, whom Ravana carried away from Janasthana, tell me.\""
+    },
+    {
+     "type": "p",
+     "text": "Sita, happy to have heard Rama praised, tells him. \"I am the daughter-in-law of King Dasaratha, the daughter of Janaka of Videha. My name is Sita, the wife of Rama. For twelve years I lived happily in his home. In the thirteenth, the king prepared to crown him, and Kaikeyi asked for her boons. Rama gave up the kingdom without a harsh word, and went to the forest. I went ahead of him; I did not want even heaven without him. Lakshmana followed. And in the Dandaka forest, Ravana carried me away. He has given me two months more to live.\""
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p18",
+   "heading": "Trust, step by step",
+   "body": [
+    {
+     "type": "p",
+     "text": "Trust, in a place like this, is fragile. Sita has been deceived before: Ravana came to her hut as a holy mendicant. Every kind word in Lanka may be a trap."
+    },
+    {
+     "type": "p",
+     "text": "So Hanuman goes step by step."
+    },
+    {
+     "type": "p",
+     "text": "First, Rama's glory and Rama's story, sung softly from the tree, so that she is not afraid. Then he asks who she is, and lets her tell her own story. Then, Rama's message: \"I come as Rama's messenger. He is well, and asks after you. Lakshmana, grieving for you, bows to you.\""
+    },
+    {
+     "type": "p",
+     "text": "At this, joy runs through her. \"It is true, what people say: joy comes to the living, even after a hundred years.\""
+    },
+    {
+     "type": "p",
+     "text": "But as Hanuman moves closer, fear returns. She lets go of the branch and sinks to the ground. \"Shame on me, I have told him everything. This is Ravana in disguise, as he came to Janasthana as a mendicant.\" Hanuman bows to the ground before her. She will not look at him. And yet: \"My heart feels glad in your presence. If you really are Rama's messenger, tell me about Rama. I love to hear his story.\""
+    },
+    {
+     "type": "p",
+     "text": "So he speaks of Rama: bright as the sun, gentle as the moon, truthful, sweet of speech; \"very soon you will see him, with Lakshmana and Sugriva, and crores of vanaras.\""
+    },
+    {
+     "type": "p",
+     "text": "Then she tests him. \"Where did you meet Rama? How do you know Lakshmana? How did men and vanaras come together? Tell me what Rama looks like. His arms, his build. Tell me again, so that grief does not enter my mind.\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman answers everything. He describes Rama: broad shoulders, long strong arms, a voice deep as a drum, dark and shining, eyes like lotus petals, in strength like the sun, in patience like the earth; and Lakshmana, his very image in love and virtue. He tells how they met on Rishyamuka; how Rama wept over her ornaments, holding them in his lap again and again; how Rama burns with grief for her; Vali, the search, the despair in the Vindhya, Sampati, the leap. Last he tells her who he is: Hanuman, son of the Wind, Sugriva's minister. \"I have told you all this so that you can trust me.\""
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "evaṃ viśvāsitā sītā hetubhiḥ śokakarśitā |",
+      "upapannair abhijñānair dūtaṃ tam avagacchati ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Valmiki says that only then, by his reasons and the signs he gave, does Sita trust him, and her face shines like the moon freed from an eclipse."
+    },
+    {
+     "type": "p",
+     "text": "Only now does he bring out the ring. \"See, this ring, engraved with Rama's name. He gave it to me so that you would trust me. Your sorrows are over.\""
+    },
+    {
+     "type": "p",
+     "text": "She takes the ornament that had been on her husband's hand, gazes at it, and is as happy as if Rama himself had come."
+    },
+    {
+     "type": "p",
+     "text": "The ring was the strongest proof he carried. It was not the first thing he showed. He brought it out last, when her heart was ready, bringing in complete trust in Hanuman."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "evaṃ viśvāsitā sītā hetubhiḥ",
+     "ref": "Sundara 35.84"
+    }
+   ],
+   "images": [
+    {
+     "id": "ring_to_sita",
+     "file": "booklet11_ring_to_sita.jpg",
+     "title": "Hanuman, small and kneeling, gives Rama's ring to Sita under the shimshupa tree; she gazes at it, joy breaking through grief.",
+     "refs": [
+      "Sundara 36.2-5"
+     ],
+     "after": 12,
+     "beat": null,
+     "verse": [
+      "Hanuman climbs down the shimshupa tree and comes close to Sita, humbly, with folded hands (33.1); he prostrates before her (34.12); clad in white (32.1); his small form (he shows his huge form only later, 37).",
+      "\"See this ring with Rama's name inscribed on it… given by Rama to make you trust me. Your sorrows are over\" (36.2–3).",
+      "\"She received the ornament that adorned her husband's hand, gazed at it, and was delighted as though her husband had come\" (36.4); her face shone like the moon freed from Rahu (36.5).",
+      "Sita: single soiled yellow garment, single braid, thin from fasting, tear-stained, \"like a flame hidden in smoke\" (15.18–25, 15.32); she sank to the ground from the branch (34.11).",
+      "Ashoka trees in bloom, shimshupa tree (15.1–10)."
+     ],
+     "added": [
+      "the kneeling posture, the sleeping guards (Hanuman waits for them to sleep, 30.16, but Valmiki does not describe them asleep at this moment), the lighting, the name on the ring not shown (no text in the image)."
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,742 @@
+{
+ "title": "Impressions of Ramayana",
+ "brand": "Sankaravivekam · Intelligence of Wellbeing",
+ "booklets": [
+  {
+   "number": 1,
+   "title": "Questions of Valmiki Maharshi, answers from Narada",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "The meeting of the sages"
+    },
+    {
+     "id": "p2",
+     "heading": "Introduction of the sages"
+    },
+    {
+     "id": "p3",
+     "heading": "The question Valmiki asks"
+    },
+    {
+     "id": "p4",
+     "heading": "The answer Narada gives"
+    },
+    {
+     "id": "p5",
+     "heading": "To the river"
+    }
+   ],
+   "images": 0
+  },
+  {
+   "number": 2,
+   "title": "Poetic expression at the sight of a terrible happening",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Delight"
+    },
+    {
+     "id": "p2",
+     "heading": "In a moment"
+    },
+    {
+     "id": "p3",
+     "heading": "The verse"
+    },
+    {
+     "id": "p4",
+     "heading": "Compassion"
+    },
+    {
+     "id": "p5",
+     "heading": "Bhakta Ramadasu"
+    },
+    {
+     "id": "p6",
+     "heading": "What the Ramayana does"
+    },
+    {
+     "id": "p7",
+     "heading": "Brahma's visit and the resolve"
+    }
+   ],
+   "images": 0
+  },
+  {
+   "number": 3,
+   "title": "Composing Ramayana in 24000 slokas",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Sītāyāś caritaṃ mahat"
+    },
+    {
+     "id": "p2",
+     "heading": "The story within"
+    },
+    {
+     "id": "p3",
+     "heading": "Choosing, in sequence"
+    },
+    {
+     "id": "p4",
+     "heading": "To be recited, to be sung"
+    },
+    {
+     "id": "p5",
+     "heading": "Similes"
+    },
+    {
+     "id": "p6",
+     "heading": "Pictures from the verses"
+    },
+    {
+     "id": "p7",
+     "heading": "The impression it leaves"
+    },
+    {
+     "id": "p8",
+     "heading": "Rama listens"
+    }
+   ],
+   "images": 0
+  },
+  {
+   "number": 4,
+   "title": "Yagna culminates in receiving the pudding, birth of Rama",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "The boon"
+    },
+    {
+     "id": "p2",
+     "heading": "The cry for help"
+    },
+    {
+     "id": "p3",
+     "heading": "The plan"
+    },
+    {
+     "id": "p4",
+     "heading": "Threads that meet"
+    },
+    {
+     "id": "p5",
+     "heading": "The pāyasa and the birth"
+    },
+    {
+     "id": "p6",
+     "heading": "The task ahead"
+    }
+   ],
+   "images": 0
+  },
+  {
+   "number": 5,
+   "title": "Initial training, Yoga Vasishta",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Three trainings"
+    },
+    {
+     "id": "p2",
+     "heading": "Phase one: growing up in Ayodhya"
+    },
+    {
+     "id": "p3",
+     "heading": "Phase two: the request, and the Yoga Vasishta"
+    },
+    {
+     "id": "p4",
+     "heading": "Phase three: on the road with Vishwamitra"
+    },
+    {
+     "id": "p5",
+     "heading": "Ready to do what is needed"
+    }
+   ],
+   "images": 0
+  },
+  {
+   "number": 6,
+   "title": "Vishwamitra taking Rama and Lakshmana to Mithila, narrating stories on the way",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Stories on the road"
+    },
+    {
+     "id": "p2",
+     "heading": "The birth of Shanmukha"
+    },
+    {
+     "id": "p3",
+     "heading": "Bhagiratha brings down Ganga"
+    },
+    {
+     "id": "p4",
+     "heading": "Ahalya"
+    },
+    {
+     "id": "p5",
+     "heading": "How Vishwamitra became Vishwamitra"
+    }
+   ],
+   "images": 23
+  },
+  {
+   "number": 7,
+   "title": "Lifting and Stringing Shiva's Bow, Wedding Ceremonies",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Janaka tells the story of the bow"
+    },
+    {
+     "id": "p2",
+     "heading": "The stringing of the bow"
+    },
+    {
+     "id": "p3",
+     "heading": "Each asks the one above"
+    },
+    {
+     "id": "p4",
+     "heading": "The four weddings"
+    },
+    {
+     "id": "p5",
+     "heading": "Parashurama"
+    },
+    {
+     "id": "p6",
+     "heading": "How Rama is with people"
+    },
+    {
+     "id": "p7",
+     "heading": "Two hearts"
+    }
+   ],
+   "images": 0
+  },
+  {
+   "number": 8,
+   "title": "Sita, Rama and Lakshmana exiled to the forest",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "\"My mind is hurrying me\""
+    },
+    {
+     "id": "p2",
+     "heading": "By chance"
+    },
+    {
+     "id": "p3",
+     "heading": "Kaikeyi's joy, and how it is turned"
+    },
+    {
+     "id": "p4",
+     "heading": "Prepared for every offer"
+    },
+    {
+     "id": "p5",
+     "heading": "Rama is called"
+    },
+    {
+     "id": "p6",
+     "heading": "What moves Rama"
+    },
+    {
+     "id": "p7",
+     "heading": "Sita will not stay"
+    },
+    {
+     "id": "p8",
+     "heading": "Lakshmana will serve"
+    },
+    {
+     "id": "p9",
+     "heading": "\"Imprison me, and be king\""
+    },
+    {
+     "id": "p10",
+     "heading": "\"Go on\""
+    },
+    {
+     "id": "p11",
+     "heading": "Into the forest"
+    },
+    {
+     "id": "p12",
+     "heading": "A home in the forest"
+    }
+   ],
+   "images": 1
+  },
+  {
+   "number": 9,
+   "title": "Sita converses with Anasuya",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Bharata comes home"
+    },
+    {
+     "id": "p2",
+     "heading": "Manthara is spared"
+    },
+    {
+     "id": "p3",
+     "heading": "\"I will bring him back\""
+    },
+    {
+     "id": "p4",
+     "heading": "Two brothers, two dharmas"
+    },
+    {
+     "id": "p5",
+     "heading": "The sandals"
+    },
+    {
+     "id": "p6",
+     "heading": "The uneasy ascetics"
+    },
+    {
+     "id": "p7",
+     "heading": "Sita tells her story"
+    },
+    {
+     "id": "p8",
+     "heading": "Agastya"
+    },
+    {
+     "id": "p9",
+     "heading": "Panchavati"
+    },
+    {
+     "id": "p10",
+     "heading": "Winter on the Godavari"
+    }
+   ],
+   "images": 1
+  },
+  {
+   "number": 10,
+   "title": "Rama and Sugriva become friends",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Shurpanakha"
+    },
+    {
+     "id": "p2",
+     "heading": "Fourteen thousand"
+    },
+    {
+     "id": "p3",
+     "heading": "What Sita saw"
+    },
+    {
+     "id": "p4",
+     "heading": "A different story"
+    },
+    {
+     "id": "p5",
+     "heading": "Maricha"
+    },
+    {
+     "id": "p6",
+     "heading": "The golden deer"
+    },
+    {
+     "id": "p7",
+     "heading": "\"Ha Sita! Ha Lakshmana!\""
+    },
+    {
+     "id": "p8",
+     "heading": "The empty hut"
+    },
+    {
+     "id": "p9",
+     "heading": "One person's wrong"
+    },
+    {
+     "id": "p10",
+     "heading": "Jatayu"
+    },
+    {
+     "id": "p11",
+     "heading": "Kabandha"
+    },
+    {
+     "id": "p12",
+     "heading": "Shabari"
+    },
+    {
+     "id": "p13",
+     "heading": "Sugriva is afraid"
+    },
+    {
+     "id": "p14",
+     "heading": "Friends, with fire as witness"
+    },
+    {
+     "id": "p15",
+     "heading": "The ornaments"
+    },
+    {
+     "id": "p16",
+     "heading": "Sugriva's story"
+    },
+    {
+     "id": "p17",
+     "heading": "Seven sal trees"
+    }
+   ],
+   "images": 2
+  },
+  {
+   "number": 11,
+   "title": "Hanuman searching for Sita",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Waiting out the rains"
+    },
+    {
+     "id": "p2",
+     "heading": "Buddhimatāṃ variṣṭham"
+    },
+    {
+     "id": "p3",
+     "heading": "Lakshmana at the gate"
+    },
+    {
+     "id": "p4",
+     "heading": "Sugriva's map of the world"
+    },
+    {
+     "id": "p5",
+     "heading": "The ring"
+    },
+    {
+     "id": "p6",
+     "heading": "Svayamprabha's cave"
+    },
+    {
+     "id": "p7",
+     "heading": "The pull of the cave"
+    },
+    {
+     "id": "p8",
+     "heading": "Sampati"
+    },
+    {
+     "id": "p9",
+     "heading": "\"Why do you not know your own strength?\""
+    },
+    {
+     "id": "p10",
+     "heading": "Across the ocean"
+    },
+    {
+     "id": "p11",
+     "heading": "The guardian of Lanka"
+    },
+    {
+     "id": "p12",
+     "heading": "Lanka by night"
+    },
+    {
+     "id": "p13",
+     "heading": "Namo 'stu rāmāya"
+    },
+    {
+     "id": "p14",
+     "heading": "\"This is Sita\""
+    },
+    {
+     "id": "p15",
+     "heading": "A blade of grass"
+    },
+    {
+     "id": "p16",
+     "heading": "Trijata's dream"
+    },
+    {
+     "id": "p17",
+     "heading": "Rama's story, from the tree"
+    },
+    {
+     "id": "p18",
+     "heading": "Trust, step by step"
+    }
+   ],
+   "images": 9
+  },
+  {
+   "number": 12,
+   "title": "Building the bridge and crossing the ocean",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "The crow and the jewel"
+    },
+    {
+     "id": "p2",
+     "heading": "More than the task"
+    },
+    {
+     "id": "p3",
+     "heading": "Victory to Rama"
+    },
+    {
+     "id": "p4",
+     "heading": "Bound by choice"
+    },
+    {
+     "id": "p5",
+     "heading": "A vanara in Ravana's court"
+    },
+    {
+     "id": "p6",
+     "heading": "The burning tail"
+    },
+    {
+     "id": "p7",
+     "heading": "Anger, and Sita's truth"
+    },
+    {
+     "id": "p8",
+     "heading": "\"Seen: Sita\""
+    },
+    {
+     "id": "p9",
+     "heading": "As Rama has in mind"
+    },
+    {
+     "id": "p10",
+     "heading": "Madhuvana"
+    },
+    {
+     "id": "p11",
+     "heading": "Words like nectar"
+    },
+    {
+     "id": "p12",
+     "heading": "Unpleasant but good"
+    },
+    {
+     "id": "p13",
+     "heading": "Sakṛd eva prapannāya"
+    },
+    {
+     "id": "p14",
+     "heading": "The ocean yields"
+    }
+   ],
+   "images": 3
+  },
+  {
+   "number": 13,
+   "title": "First day of war",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Without consulting me"
+    },
+    {
+     "id": "p2",
+     "heading": "The unseen enemy"
+    },
+    {
+     "id": "p3",
+     "heading": "Go back, Sugriva"
+    },
+    {
+     "id": "p4",
+     "heading": "All that was planned"
+    },
+    {
+     "id": "p5",
+     "heading": "Seen from the Pushpaka"
+    },
+    {
+     "id": "p6",
+     "heading": "The wind of wings"
+    }
+   ],
+   "images": 1
+  },
+  {
+   "number": 14,
+   "title": "Battle with Kumbhakarna",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Go, rest, and come back"
+    },
+    {
+     "id": "p2",
+     "heading": "False friends"
+    },
+    {
+     "id": "p3",
+     "heading": "Only a machine"
+    },
+    {
+     "id": "p4",
+     "heading": "Hanuman waits"
+    },
+    {
+     "id": "p5",
+     "heading": "I stand here, bow in hand"
+    }
+   ],
+   "images": 2
+  },
+  {
+   "number": 15,
+   "title": "Lakshmana's battle with Indrajit",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Is Hanuman alive?"
+    },
+    {
+     "id": "p2",
+     "heading": "Not for the sake of one"
+    },
+    {
+     "id": "p3",
+     "heading": "I know Ravana's mind"
+    },
+    {
+     "id": "p4",
+     "heading": "If Rama is righteous"
+    },
+    {
+     "id": "p5",
+     "heading": "Embarrassed"
+    }
+   ],
+   "images": 3
+  },
+  {
+   "number": 16,
+   "title": "Rama–Ravana Battle",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Keep your vow"
+    },
+    {
+     "id": "p2",
+     "heading": "The sky is like the sky"
+    },
+    {
+     "id": "p3",
+     "heading": "The charioteer's duty, and the Āditya Hṛdayam"
+    },
+    {
+     "id": "p4",
+     "heading": "The arrow returns to the quiver"
+    },
+    {
+     "id": "p5",
+     "heading": "Enmity ends with death"
+    }
+   ],
+   "images": 3
+  },
+  {
+   "number": 17,
+   "title": "Bharata waiting for Rama to come back",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Watch his face"
+    },
+    {
+     "id": "p2",
+     "heading": "The sandals return"
+    }
+   ],
+   "images": 2
+  },
+  {
+   "number": 18,
+   "title": "Sri Rama Pattabhishekam",
+   "available": true,
+   "passages": [
+    {
+     "id": "p1",
+     "heading": "Each brother takes his part"
+    },
+    {
+     "id": "p2",
+     "heading": "Rama rajyam"
+    }
+   ],
+   "images": 0
+  }
+ ],
+ "introduction": {
+  "heading": "Introduction",
+  "paragraphs": [
+   "Valmiki heard Rama's story from Narada. It was imprinted so deeply in him that even in grief he uttered a melodious song. May the Ramayana be imprinted in your mind and heart, so that whatever happens around you, you too turn it sweet.",
+   "These eighteen booklets follow the eighteen panels of the poster, from Valmiki's questions to Narada to the coronation of Rama. They are not a retelling of the whole Ramayana. In each booklet we stop at a few moments and stay with them, so that they can leave their impression.",
+   "We have tried to say only what Valmiki says. The Sanskrit verses quoted are from Valmiki's Ramayana, each with its kanda, sarga and verse number. The numbering follows the Valmiki Ramayan Dataset and in places differs from printed editions. Where a well-loved detail comes from later tradition rather than from Valmiki, we have left it out, or said so.",
+   "Most of these impressions came from listening to the pravachanam of Sri Chaganti Koteswara Rao garu (see the [Acknowledgements](#/acknowledgements)). You can listen to it here: [Sri Chaganti Koteswara Rao garu's pravachanam on YouTube](https://www.youtube.com/playlist?list=PLaNH46I5tdbl3t4c3pbcxVdhjkB1HpAdv).",
+   "Each picture is drawn for a moment in the text and placed beside it. Click a picture to see which verses it draws on, and what was added for the picture.",
+   "In every poster, a lotus leaf holds a drop of water in the lower right corner. Rama fully takes part in all that happens, in joy and in grief, and yet is not touched by it, as a drop of water rests on a lotus leaf.",
+   "A quiet mind receives an impression deeply. When the mind is busy, what we read passes over it; when it settles and clears, what we read can go in and stay. So before you begin a booklet, we encourage you to sit for the 7-minute meditation of [Miracle of Mind](https://isha.sadhguru.org/in/en/miracle-of-mind), and then begin. The app is available on [Google Play](https://play.google.com/store/apps/details?id=org.sadhguru.miracleofmind) and the [App Store](https://apps.apple.com/app/id6737795677).",
+   "We only request you to allow the deep impression to happen."
+  ]
+ },
+ "acknowledgements": {
+  "heading": "Acknowledgements",
+  "paragraphs": [
+   "To Maharshi Valmiki, the first poet, whose Ramayana is the source of every verse here.",
+   "I had bought the Valmiki Ramayana printed by the Gita Press, Gorakhpur, but I was unable to read through its verses and understand them. It was the pravachanam of Sri Chaganti Koteswara Rao garu, which I listened through, that imprinted most of these impressions in me. It was possible for me to receive such deep impressions only because of it.",
+   "The Sundarakanda was also imprinted through the rendition of Sundaradasu Sri M. S. Rama Rao garu. You can listen to it here: [Sundara Kanda by M. S. Rama Rao](https://www.youtube.com/watch?v=kVk0eeLPme4).",
+   "Verses: the Valmiki Ramayan Dataset (github.com/Ashutosh-Vijay/Valmiki_Ramayan_Dataset), for the Sanskrit text, its word-by-word meanings and its translation.",
+   "Yoga Vasishta (booklet 5): the four-volume edition of the Ramakrishna Math.",
+   "Illustrations: ChatGPT. Each picture was made from a description written for its scene, checked against the verses.",
+   "Drafting and verse checks: Claude (Anthropic).",
+   "Sankaravivekam · Intelligence of Wellbeing"
+  ]
+ },
+ "notes": {
+  "lotus": "The lotus leaf with a drop of water, lower right, is in every poster: Rama fully takes part in all that happens, in joy and in grief, and yet is not touched by it.",
+  "cover": "The verse on the cover is a traditional invocation to Valmiki, the cuckoo who sings \"Rama, Rama\" from the branch of poetry. It is not part of the epic.",
+  "cover_title": "Valmiki, the cuckoo of poetry"
+ },
+ "lotus_refs": [
+  "Ayodhya 19.33",
+  "Ayodhya 19.36"
+ ],
+ "cover_verse": "kūjantaṃ rāma rāmeti madhuraṃ madhurākṣaram | āruhya kavitā-śākhāṃ vande vālmīki-kokilam ||"
+}

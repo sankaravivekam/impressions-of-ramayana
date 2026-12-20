@@ -1,0 +1,350 @@
+{
+ "number": 8,
+ "title": "Sita, Rama and Lakshmana exiled to the forest",
+ "draft": false,
+ "poster": {
+  "depicts": null,
+  "refs": []
+ },
+ "passages": [
+  {
+   "id": "p1",
+   "heading": "\"My mind is hurrying me\"",
+   "body": [
+    {
+     "type": "p",
+     "text": "Dasaratha decides that Rama will be made heir apparent the very next day, under the star Pushya. He is in a hurry, and he says so: \"My mind is hurrying me.\" The astrologers have warned him that the Sun, Mars and Rahu afflict his birth star, signs that bring a king death or calamity. \"Before my mind is clouded,\" he tells Rama, \"let this be done. A man's mind is unsteady.\""
+    },
+    {
+     "type": "p",
+     "text": "Bharata and Shatrughna are far away, in Kekaya, at the home of Bharata's maternal uncle. Dasaratha does not wait for them. He has not even invited the king of Kekaya or Janaka; they will hear the good news later. \"While Bharata is away from the city,\" he tells Rama, \"this is the right time.\" Bharata is righteous and follows his elder brother, he adds, \"yet the minds of men, even good men, can change.\""
+    },
+    {
+     "type": "p",
+     "text": "He tells Rama to fast that night with Sita and sleep on darbha grass, and to have his friends guard him on every side, \"for many obstacles arise in undertakings like this.\" Then he asks Vasishta to go to Rama himself and see that he and Sita keep the fast. Vasishta goes, and tells Rama: \"Your father will make you heir apparent at dawn.\""
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p2",
+   "heading": "By chance",
+   "body": [
+    {
+     "type": "p",
+     "text": "Kaikeyi's maid Manthara, who has been with Kaikeyi since Kaikeyi was born, happens to climb up to the terrace of the palace, which gleams white like the moon. She climbs up by chance."
+    },
+    {
+     "type": "p",
+     "text": "From there she sees the whole of Ayodhya decorated: streets sprinkled with water and strewn with flowers, costly banners and pennants, people freshly bathed, temples ringing with chants. Not far from her stands a nurse of the household, dressed in white silk, her eyes wide with joy. Manthara asks her: \"Why is Rama's mother, who usually holds on to her wealth, giving it away so happily? Why are the people so delighted? What is the king about to do?\""
+    },
+    {
+     "type": "p",
+     "text": "The nurse, bursting with joy, tells her: \"Tomorrow, under Pushya, King Dasaratha will make Rama heir apparent.\""
+    },
+    {
+     "type": "p",
+     "text": "Manthara hurries down, burning with anger."
+    }
+   ],
+   "verse_refs": [],
+   "images": [
+    {
+     "id": "manthara_terrace",
+     "file": "booklet8_manthara_terrace.jpg",
+     "title": "Manthara on the white palace terrace asks the joyful nurse; decorated Ayodhya below.",
+     "refs": [
+      "Ayodhya 7.1-11"
+     ],
+     "after": 1,
+     "beat": null,
+     "verse": [
+      "Manthara, Kaikeyi's maid since Kaikeyi's birth, climbs by chance (yadṛcchayā) to a palace gleaming white like the moon (7.1).",
+      "Hunchbacked: kubjā (7.10, 7.12).",
+      "From the terrace she sees the city: streets sprinkled with water and strewn with flowers, banners and pennants, people freshly bathed, temples ringing with chants (7.2–6).",
+      "The nurse (dhātrī) stands not far off, in white silk, her eyes wide with joy (7.7).",
+      "Manthara asks why Rama's mother is giving away wealth, and why the people are so happy (7.8–9). The gift-giving shown at another palace is a visual addition standing for Kausalya's gifts.",
+      "The nurse answers that Rama will be made heir apparent tomorrow under Pushya (7.10–11)."
+     ],
+     "added": [
+      "placing the nurse on the same terrace (the verse says only \"not far\");",
+      "the women's ages and clothing details, apart from the white silk;",
+      "Manthara's facial expression (the verse says she becomes furious after hearing, 7.12);",
+      "daylight."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "heading": "Kaikeyi's joy, and how it is turned",
+   "body": [
+    {
+     "type": "p",
+     "text": "Manthara finds Kaikeyi lying on her couch. \"Get up, foolish one (mūḍhe)! Why are you lying here? Danger is upon you,\" she says, and tells her the news: Rama is to be made heir apparent."
+    },
+    {
+     "type": "p",
+     "text": "Kaikeyi rises, full of joy, like the crescent moon in autumn. Delighted and amazed, she gives Manthara a beautiful ornament: \"This is a reward for bringing good news. I see no difference between Rama and Bharata. I am happy that Rama is to be crowned. Ask, and I will give you more.\""
+    },
+    {
+     "type": "p",
+     "text": "Manthara throws the ornament away. \"Why this happiness, out of place, you child (bāliśe)? You do not see that you are in the middle of an ocean of sorrow.\" Kaikeyi still defends Rama: \"He knows dharma. He is truthful, the eldest son, and he will protect his brothers like a father. He serves me even more than he serves Kausalya. If the kingdom is Rama's, it is Bharata's too.\""
+    },
+    {
+     "type": "p",
+     "text": "But Manthara keeps at her. Bharata will be shut out of the succession for ever, she says, and will be forced to serve Rama, or worse, while Kausalya takes her revenge. Slowly Kaikeyi's joy turns to anger, and her face burns: \"I will send Rama to the forest today, and have Bharata crowned.\""
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "Manthara throws it away; 'why this mispl",
+     "ref": "Ayodhya 8.1-2"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p4",
+   "heading": "Prepared for every offer",
+   "body": [
+    {
+     "type": "p",
+     "text": "Then Manthara reminds Kaikeyi of something Kaikeyi herself had once told her. Long ago, in the war between the gods and the asuras, Dasaratha was wounded, and twice Kaikeyi carried him from the battlefield and saved his life. In gratitude he granted her two boons, and she said she would ask for them whenever she wished."
+    },
+    {
+     "type": "p",
+     "text": "\"Ask for them now,\" says Manthara. \"Bharata to be crowned, and Rama to go to the forest for fourteen years. In fourteen years Bharata will take root among the people.\""
+    },
+    {
+     "type": "p",
+     "text": "And she prepares Kaikeyi for everything Dasaratha will do. \"Go to the chamber of anger. Put on soiled clothes and lie on the bare floor. When he comes, weep; do not look at him, do not speak to him. He cannot bear your anger, and would even walk into fire for you. He will offer you gems, pearls, gold, precious stones of every kind. Pay them no attention. When he lifts you from the floor himself and asks what you want, make him remember the two boons, and do not let go of your aim.\""
+    },
+    {
+     "type": "p",
+     "text": "Kaikeyi, who could see far ahead, takes the wrong path like a young girl. She praises Manthara's wisdom, and promises her gold."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p5",
+   "heading": "Rama is called",
+   "body": [
+    {
+     "type": "p",
+     "text": "At dawn everything is ready for the coronation. Vasishta sends the minister Sumantra to hurry the king. Sumantra enters, praising the king as he does every morning. Dasaratha, broken, says only: \"Your words are tearing my heart,\" and can say no more. Kaikeyi answers for him: \"The king was so excited about Rama's coronation that he did not sleep all night. He is tired. Go quickly and bring Rama.\" Sumantra goes, delighted, sure that Rama is being called to be crowned."
+    },
+    {
+     "type": "p",
+     "text": "Rama comes, not knowing what is in store. He bows to his father, then to Kaikeyi. Dasaratha manages to say \"Rama…\", and nothing more; his eyes fill with tears. Rama has never seen his father like this, and fear grips him as if he had stepped on a snake. \"Have I done something wrong without knowing it? Has anything happened to Bharata, to Shatrughna, to my mothers?\""
+    },
+    {
+     "type": "p",
+     "text": "Kaikeyi makes him promise first: \"If you will do what the king says, pleasant or unpleasant, I will tell you.\" Rāmo dvir nābhibhāṣate, Rama answers: \"Rama does not speak twice. Tell me.\" Then she tells him: Bharata will be crowned, and Rama must go to the Dandaka forest for fourteen years, wearing matted hair and deerskin."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p6",
+   "heading": "What moves Rama",
+   "body": [
+    {
+     "type": "p",
+     "text": "Rama hears words as painful as death, and is not distressed. \"So be it. I will go to the forest. Do not be troubled, mother. Be happy.\" He walks around the vessels gathered for his coronation, and leaves. The loss of the kingdom does not dim him, as the night does not dim the moon. No one can see any change in his mind, or in his face. He keeps his usual cheerfulness, and speaks gently to everyone he meets. The kingdom lost, and fourteen years in the forest: neither of these moves him."
+    },
+    {
+     "type": "p",
+     "text": "He goes first to his mother Kausalya, who is offering oblations for his coronation. She offers him a seat. \"What is this seat for?\" he says gently. \"The time has come for me to sit on kusha grass.\" When she weeps and begs him to stay, he bows his head:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "nāsti śaktiḥ pitur vākyaṃ samatikramituṃ mama |",
+      "prasādaye tvāṃ śirasā gantum icchāmy ahaṃ vanam ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"I do not have it in me to go against my father's word. With my head bowed, I ask your blessing: I wish to go to the forest.\""
+    },
+    {
+     "type": "p",
+     "text": "Then he comes home. Sita has been waiting happily, her worship done. He enters with his head bowed. Seeing her, sorrow comes over him, and it shows. His face is pale; he is sweating. Trembling, she asks: \"My lord, what is this?\""
+    },
+    {
+     "type": "p",
+     "text": "He tells her. \"I have come to see you before I leave for the lonely forest.\" And then, how she must live without him: rise early and worship; bow to his father; honour his grieving mother, and all his mothers equally; treat Bharata as a brother and Shatrughna as a son; never displease Bharata, who is now king. And at last: \"I am going to the great forest, my love. You must stay here.\""
+    },
+    {
+     "type": "p",
+     "text": "This is Rama's grief: not the crown, not the forest, but leaving Sita behind."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "nāsti śaktiḥ pitur vākyaṃ samatikramituṃ",
+     "ref": "Ayodhya 21.29"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p7",
+   "heading": "Sita will not stay",
+   "body": [
+    {
+     "type": "p",
+     "text": "Rama tries to keep Sita from the forest. He tells her of its hardships: wild animals, thorns, hunger, sleeping on the bare ground."
+    },
+    {
+     "type": "p",
+     "text": "Sita will not hear of it. A wife shares her husband's fortune, she says. The thorns will feel like cotton to her, the dust like sandal paste, and whatever fruits he gathers will taste like nectar. Out of love, and hurt pride, she even rebukes him: \"Did my father take as his son-in-law a woman in the form of a man?\" And then:"
+    },
+    {
+     "type": "p",
+     "text": "yas tvayā saha sa svargo nirayo yas tvayā vinā"
+    },
+    {
+     "type": "p",
+     "text": "\"Where I am with you is heaven. Without you, it is hell.\" She holds him and weeps."
+    },
+    {
+     "type": "p",
+     "text": "Rama holds her, and gives in. \"Sita, my judgment fails me about taking you to the forest. But you are determined to follow me.\" He did not know her whole mind, he says; now he does. \"Come with me, and share my dharma. Without you, even heaven would not please me now.\""
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "yas tvayā saha sa svargo",
+     "ref": "Ayodhya 30.18"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p8",
+   "heading": "Lakshmana will serve",
+   "body": [
+    {
+     "type": "p",
+     "text": "Lakshmana has heard everything. With tears in his eyes he holds his brother's feet: \"If you go to the forest, I will go ahead of you, bow in hand.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama tries to keep him back too: \"Who will look after Kausalya and Sumitra?\" Lakshmana has his answer ready. Bharata will honour the mothers, he says; Kausalya has a thousand villages for her support, and can care for herself and many more. \"Make me your follower. I will walk ahead with my bow and show you the way. I will gather roots and fruits. I will do everything for you, whether you are awake or asleep.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama is pleased. Lakshmana wants only to be with him, and to serve him through the exile. \"Go,\" says Rama, \"take leave of your friends, and bring the weapons.\""
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p9",
+   "heading": "\"Imprison me, and be king\"",
+   "body": [
+    {
+     "type": "p",
+     "text": "Rama comes with Sita and Lakshmana to take leave of his father. \"You are lord of us all. I am leaving for the Dandaka forest. Give me leave, with a cheerful heart.\""
+    },
+    {
+     "type": "p",
+     "text": "Dasaratha, seeing his son calm and waiting, offers him a way out:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "ahaṃ rāghava kaikeyyā varadānena mohitaḥ |",
+      "ayodhyāyās tvam evādya bhava rājā nigṛhya mām ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Rama, Kaikeyi has deluded me into granting these boons. Imprison me, and be king of Ayodhya yourself, today.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama folds his hands. \"You will be lord of this earth for a thousand years. I will live in the forest. Do not turn from the truth for my sake. When the fourteen years are over, I will come back and touch your feet again.\""
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "ahaṃ rāghava kaikeyyā",
+     "ref": "Ayodhya 34.26"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p10",
+   "heading": "\"Go on\"",
+   "body": [
+    {
+     "type": "p",
+     "text": "Rama, Sita and Lakshmana leave Ayodhya in a chariot driven by Sumantra. The whole city follows, weeping. Looking back, Rama sees his father and mother coming after him on foot along the royal road. He cannot bear to see them so, and tells Sumantra to drive faster. Kausalya runs after the chariot, crying \"Rama! Sita! Lakshmana!\", like a cow running to its tethered calf."
+    },
+    {
+     "type": "p",
+     "text": "The king cries, \"Stop! Stop!\" Rama says, \"Go on! Go on!\" Sumantra is caught between them, like a man between two wheels."
+    },
+    {
+     "type": "p",
+     "text": "Rama tells him: \"When the king reproaches you, say you did not hear. To drag out pain is the worst thing.\" Sumantra drives on."
+    },
+    {
+     "type": "p",
+     "text": "Rama does not turn back."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p11",
+   "heading": "Into the forest",
+   "body": [
+    {
+     "type": "p",
+     "text": "At the border of Kosala, Rama turns to face Ayodhya and folds his hands: \"Best of cities, I take leave of you. When my father's word is fulfilled, I will see you again.\""
+    },
+    {
+     "type": "p",
+     "text": "On the bank of the Ganga, Guha, king of the Nishadas, receives them as a friend. That night Lakshmana stays awake to guard his brother; Guha offers him a bed, and he will not take it. At dawn Rama sends Sumantra back to Ayodhya: \"When Kaikeyi sees you return, she will know I have truly gone.\" With sap that Guha brings, Rama and Lakshmana mat their hair like ascetics. Guha's boatmen row them across, and in midstream Sita prays to the Ganga for their safe return."
+    },
+    {
+     "type": "p",
+     "text": "At Prayaga the sage Bharadvaja offers them a home by the meeting of the rivers. Rama declines: people from the towns nearby would keep coming, and he asks for a quieter place, where Sita can be happy. The sage sends them to Chitrakuta."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p12",
+   "heading": "A home in the forest",
+   "body": [
+    {
+     "type": "p",
+     "text": "At Chitrakuta the trees are in flower and the forest is full of birdsong. Rama shows Sita the blossoming trees and the honeycombs. \"We can live here,\" he says. They visit the sage Valmiki, who lives on that mountain, and he welcomes them."
+    },
+    {
+     "type": "p",
+     "text": "Then Rama says: \"Lakshmana, build a hut of strong timber. My heart tells me to stay here.\" Lakshmana brings logs and builds a hut, with walls of woven mats and a roof thatched with leaves. Rama performs the rites for the new dwelling, and the three of them step inside, as the gods enter their hall."
+    },
+    {
+     "type": "p",
+     "text": "At Chitrakuta, by the river Malyavati, among its birds and animals and holy places, Rama sets aside the sorrow of leaving Ayodhya and is happy. Their life in the forest begins."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  }
+ ]
+}

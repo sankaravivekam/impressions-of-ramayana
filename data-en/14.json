@@ -1,0 +1,339 @@
+{
+ "number": 14,
+ "title": "Battle with Kumbhakarna",
+ "draft": false,
+ "poster": {
+  "depicts": "Rama facing the giant Kumbhakarna (ears and nose torn off), vanaras climbing him.",
+  "refs": [
+   "Yuddha 67.87",
+   "Yuddha 67.130-133"
+  ]
+ },
+ "passages": [
+  {
+   "id": "p1",
+   "heading": "Go, rest, and come back",
+   "body": [
+    {
+     "type": "p",
+     "text": "One by one, Ravana sends out his generals: Dhumraksha, Vajradamshtra, Akampana, and at last his commander, Prahasta. One by one they fall. When Ravana hears that Prahasta has been killed by Nila, he says, \"This enemy is not to be taken lightly. I will go myself.\""
+    },
+    {
+     "type": "p",
+     "text": "He rides out in a chariot shining like fire, with conches and drums and the chanting of his praise. Rama sees him, and before any anger, he sees his splendour: \"Even among gods and danavas there is no such radiance. He blazes like the sun; one can hardly look at him.\" Then: \"By good fortune this sinner has come into my sight. Today I will let loose the anger born of Sita's taking.\""
+    },
+    {
+     "type": "p",
+     "text": "Ravana cuts into the vanara army like a great fish into the sea. Sugriva hurls a mountain peak at him and falls to a single arrow. The vanara chiefs fall one after another."
+    },
+    {
+     "type": "p",
+     "text": "Lakshmana asks, with folded hands, to go. Rama lets him: \"Go, but be careful. Ravana is a great warrior; no one in the three worlds can withstand him in his anger. Watch his arrows, guard yourself, and answer each one.\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman reaches Ravana first, and they trade blows. Struck by Hanuman's palm, Ravana shakes like a mountain in an earthquake, and, catching his breath, he says: \"Well done, vanara. You are a worthy enemy.\" Hanuman answers: \"Shame on my strength, that you still live.\" Nila leaps onto the tip of Ravana's bow, then onto his crown, so small and quick that Ravana cannot aim at him, until a fire-weapon brings him down."
+    },
+    {
+     "type": "p",
+     "text": "Then Lakshmana. Arrow meets arrow. Lakshmana breaks Ravana's bow. Ravana hurls the javelin Brahma gave him; it strikes Lakshmana in the chest, and he falls. Ravana seizes him to carry him off, and cannot lift him: the one who could lift the Himalaya, Mandara and Meru cannot move Lakshmana. Hanuman strikes Ravana with his fist, and Ravana sinks down in his chariot, bleeding. Then Hanuman picks up Lakshmana in his arms. He, whom the enemy could not lift, is light for Hanuman, by friendship and devotion."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman says to Rama: \"As Vishnu rides Garuda, ride on my back, and subdue Ravana.\" Rama mounts him and faces Ravana. When Ravana's arrows wound Hanuman, Rama's anger rises. He shatters the chariot, the horses, the charioteer, the banner, the umbrella. His arrow strikes Ravana in the chest, and Ravana lets his bow fall. With a crescent-headed arrow, Rama cuts the crown from his head."
+    },
+    {
+     "type": "p",
+     "text": "Ravana stands before him without crown or bow, like a serpent with its venom drawn, like the sun without its light. And Rama says:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "kṛtaṃ tvayā karma mahat subhīmaṃ hatapravīraś ca kṛtas tvayāham |",
+      "tasmāt pariśrānta iti vyavasya na tvāṃ śarair mṛtyuvaśaṃ nayāmi ||",
+      "gacchānujānāmi raṇārditas tvaṃ praviśya rātriṃcararāja laṅkām |",
+      "āśvasya niryāhi rathī ca dhanvī tadā balaṃ prekṣyasi me rathasthaḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"You have done a great and terrible deed today; you have killed my best warriors. But seeing you are exhausted, I will not send you to death with my arrows. Go. I give you leave. You are worn out by battle, king of the rakshasas: go into Lanka and rest. Then come out again, in your chariot, with your bow, and you will see my strength.\""
+    },
+    {
+     "type": "p",
+     "text": "Ravana, his pride broken, enters Lanka in haste. On his golden throne, he keeps seeing Rama's arrows, flashing like lightning. He had come out to burn the vanara army, and he had been sent home to rest."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "kṛtaṃ tvayā karma",
+     "ref": "Yuddha 59.142-143"
+    }
+   ],
+   "images": [
+    {
+     "id": "go_rest",
+     "file": "booklet14_go_rest.jpg",
+     "title": "\"Go, rest, and come back\"",
+     "refs": [
+      "Yuddha 59.133-144"
+     ],
+     "after": 7,
+     "beat": null,
+     "verse": [
+      "Lakshmana falls, struck by Ravana's javelin; Hanuman carries him away (Yuddha 59.110–119).",
+      "Hanuman: \"As Vishnu rides Garuda, ride on my back\" (59.124–126).",
+      "Ravana wounds Hanuman; Rama is angered; he shatters the chariot, wheels, horses, standard, umbrella and charioteer (59.133–134).",
+      "Rama's arrow strikes Ravana in the chest; Ravana lets his bow fall (59.136–137). With a crescent-headed arrow Rama breaks his crown to pieces (59.139–140).",
+      "Ravana, crown broken, \"like a serpent rid of its poison, like the sun without brightness\" (59.141).",
+      "kṛtaṃ tvayā karma mahat subhīmaṃ… gacchānujānāmi…: \"You are exhausted; I will not send you to death. Go to Lanka, rest, and come out again with chariot and bow\" (59.142–143).",
+      "Ravana, his pride crushed, enters Lanka in haste (59.144)."
+     ],
+     "added": [
+      "Ravana shown with ten heads (Valmiki calls him daśagrīva, ten-necked, throughout; the depiction is traditional);",
+      "Rama's open-palm gesture, lowered bow and compassionate look; the open gate;",
+      "Ravana standing among the wreckage (Valmiki does not say where he stood);",
+      "the time of day, dust and smoke;",
+      "Lakshmana in the background (he had been carried to Rama, 59.119; where he lay is not stated)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "heading": "False friends",
+   "body": [
+    {
+     "type": "p",
+     "text": "Back on his throne, Ravana remembers. Brahma had warned him of danger from men; he had asked protection from gods, danavas, gandharvas and serpents, but not from men. \"All my penance has come to nothing.\" And he orders: \"Wake Kumbhakarna.\""
+    },
+    {
+     "type": "p",
+     "text": "Kumbhakarna sleeps under Brahma's curse, six months at a time. The rakshasas pile food before him like Mount Meru, blow conches, beat a thousand drums, strike him with maces and rocks, pull his hair, pour water into his ears. They drive a thousand elephants over his body. At last, tormented by hunger, he wakes, yawning like the mouth of the underworld, and eats."
+    },
+    {
+     "type": "p",
+     "text": "\"Why have you woken me? Is the king well? Is there some danger?\" The minister Yupaksha tells him: a man has done this. A single vanara burned Lanka. And Ravana himself was spared from death by Rama, a thing no daitya or danava ever did to him."
+    },
+    {
+     "type": "p",
+     "text": "Kumbhakarna goes to his brother's palace, the earth shaking under his steps. Ravana rises, embraces him, and pours out his fear: \"Rama has crossed the ocean. Our chiefs are killed, and I have not seen one vanara die. All my resources are spent. Only children and old men are left in Lanka. I have never asked you for anything. Do this for me.\""
+    },
+    {
+     "type": "p",
+     "text": "Kumbhakarna laughs. \"This is the disaster I foresaw when we deliberated, and you would not trust those who wished you well. A king who decides with his ministers, at the right time and place, prospers. But there are ministers with no more understanding than beasts, who speak out of impudence. There are some who join with the enemy to ruin their king, and appear as friends. A king must know them by how they speak in council. The advice your brother Vibhishana gave you was the only good advice. Now do as you wish.\""
+    },
+    {
+     "type": "p",
+     "text": "Ravana frowns. \"Why do you instruct me like a father or a teacher? What is done is done; it is useless to speak of it. If you have any love for me, tell me what to do now.\" Kumbhakarna sees how shaken he is, and softens. He holds his brother and says gently: \"Put away your grief. While I live, do not despair. Rama will have to kill me before he can kill you.\""
+    },
+    {
+     "type": "p",
+     "text": "Then Mahodara, the commander, speaks. He tells Kumbhakarna he has no sense, and that going out alone against Rama is folly. And he offers Ravana a plan. \"Let five of us go out. If we win, well. If not, we come back covered in blood, wounded by arrows marked with Rama's name, fall at your feet and say, 'We have devoured Rama and Lakshmana.' Have it proclaimed through the city from elephants' backs. Give gifts, garlands and wine, and drink yourself, in celebration. When the news has spread, go to Sita alone and console her. Her husband gone, with nowhere else to turn, she will yield to you. Why fight at all? A king who wins without war earns great fame.\""
+    },
+    {
+     "type": "p",
+     "text": "Kumbhakarna turns on him. \"Your words are a coward's. You are always afraid of battle, and always telling the king what pleases him. It is people like you, false friends standing around him, who have brought him to this: alone in Lanka, his treasury drained, his army destroyed. I go to the battle to set right the mistakes all of you have made.\""
+    },
+    {
+     "type": "p",
+     "text": "Ravana laughs. \"Mahodara is afraid of Rama; he does not want to fight. There is no one like you, Kumbhakarna, in strength or in love for me. Go, and win.\" He adorns him with garlands, jewels and a crown, and embraces him. And Kumbhakarna sets out, ignoring every omen, an eagle settling on his spear, a meteor falling, the sun losing its light."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p3",
+   "heading": "Only a machine",
+   "body": [
+    {
+     "type": "p",
+     "text": "The vanaras had already seen him once, while he walked down the royal road to Ravana's palace, so tall his crown seemed to touch the sun. Some fell down in panic; some ran to Rama for shelter."
+    },
+    {
+     "type": "p",
+     "text": "Rama, bow in hand, had asked Vibhishana: \"Who is that, like a mountain, like a rain cloud lit by lightning? I have never seen such a being.\" Vibhishana told him: Kumbhakarna, who defeated Yama and Indra; born hungry, devouring thousands; cursed by Brahma to sleep, waking one day in six months. And he advised:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "ucyantāṃ vānarāḥ sarve yantram etat samucchritam |",
+      "iti vijñāya harayo bhaviṣyantīha nirbhayāḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Let all the vanaras be told: this towering thing is only a machine. Knowing that, they will be without fear.\" Rama sent Nila to set the army at the gates, the roads and the bridges of Lanka, on hilltops and in trees, with rocks in hand."
+    },
+    {
+     "type": "p",
+     "text": "Now Kumbhakarna steps over the city wall and roars, like mountains breaking, like the ocean booming. The vanaras run. Rocks and trees break on his body and he does not even sway. He moves through them like a forest fire. They leap away without looking back: some into the sea, some into the sky; many run back along the very path across the ocean by which they had come. Some hide in caves, some climb the hills; some sit down, not knowing what to do; some lie on the ground as if dead."
+    },
+    {
+     "type": "p",
+     "text": "Angada stands in their way. \"Stay! Come back! Where will you go? Go round the whole earth, you will find no refuge. You are born of noble families. In the assembly you praised yourselves loudly; where has that gone? If we fall, we reach the world of Brahma; if we win, fame. Like moths to a flame, he cannot survive once he faces Rama.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Our life is dear to us,\" they answer, and scatter again at the sight of him. But Angada keeps calling them back, with good words and examples, one by one, until they return and wait for his command. Hanuman, Nila, Rishabha, Sharabha, Mainda, Dvivida and the rest march forward again."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "ucyantāṃ vānarāḥ sarve yantram etat",
+     "ref": "Yuddha 61.33"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p4",
+   "heading": "Hanuman waits",
+   "body": [
+    {
+     "type": "p",
+     "text": "Hanuman, from the sky, rains peaks and trees on Kumbhakarna's head, and strikes him till he bleeds. Kumbhakarna drives his spear into Hanuman's chest, and Hanuman reels. The vanara chiefs fall one by one: Nila, Rishabha, Sharabha, Gavaksha. Kumbhakarna scoops vanaras into his mouth; they escape through his nostrils and his ears."
+    },
+    {
+     "type": "p",
+     "text": "Then Sugriva comes at him with a mountain peak. \"Leave the vanaras alone. Take this one blow of mine.\" The peak breaks on Kumbhakarna's chest. Kumbhakarna whirls his great spear and hurls it at Sugriva, and Hanuman leaps up, seizes it in both hands and breaks it. The vanaras roar."
+    },
+    {
+     "type": "p",
+     "text": "Enraged, Kumbhakarna tears up a rock and strikes Sugriva down. Sugriva falls unconscious, and Kumbhakarna lifts him and carries him off towards Lanka, like the wind carrying a cloud. And he thinks: if Sugriva is killed, the whole army is killed, Rama with it."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman sees the army scattering, and Sugriva carried away, and he thinks it through."
+    },
+    {
+     "type": "p",
+     "text": "\"Sugriva is taken. What is my duty? I could grow to the size of a mountain and destroy that rakshasa, free the king, and the vanaras would rejoice. Or: Sugriva can free himself; he can fight gods and asuras and nagas, even captured. He has lost his senses from the blow, but he will soon come to himself and do what is best for the vanaras."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "mayā tu mokṣitasyāsya sugrīvasya mahātmanaḥ |",
+      "aprītiś ca bhavet kaṣṭā kīrtināśaś ca śāśvataḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "If I free him, great Sugriva would be deeply displeased, and his good name would be lost forever. So I will wait a while and watch his strength; meanwhile, I will rally the scattered army.\""
+    },
+    {
+     "type": "p",
+     "text": "Kumbhakarna carries Sugriva into Lanka. From the mansions, the rakshasas shower flowers, roasted grain and scented water on their hero. The cool water brings Sugriva back. He looks around, bewildered, at the royal road, and thinks: \"Caught like this, what can I do? I will do what is possible, and good for the vanaras.\" With his nails he tears off Kumbhakarna's ears; with his teeth he bites off his nose. Kumbhakarna, roaring with pain, dashes him to the ground, and Sugriva bounces up into the sky like a ball and flies back to Rama."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "mayā tu mokṣitasyāsya",
+     "ref": "Yuddha 67.80-82"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p5",
+   "heading": "I stand here, bow in hand",
+   "body": [
+    {
+     "type": "p",
+     "text": "Maddened by the loss of his ears and nose, Kumbhakarna no longer knows friend from foe. He devours vanaras and rakshasas alike."
+    },
+    {
+     "type": "p",
+     "text": "Lakshmana meets him and covers his golden armour with arrows. Kumbhakarna does not feel them, but he honours him: \"Indra on Airavata never stood before me as you have. Young as you are, I am pleased with your valour. Now let me go; it is Rama I want.\" Lakshmana laughs: \"Your strength is real; I have seen it. There stands Rama, unmoving as a mountain.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama's arrows pierce Kumbhakarna's chest, and fire flames from his mouth; the mace drops from his hand. He hurls a mountain peak, and Rama splits it with seven arrows before it reaches him. Lakshmana has an idea: \"Let the vanaras climb onto him and pin him down with their weight.\" They swarm up him, and he shakes them off like an elephant shaking off its rider."
+    },
+    {
+     "type": "p",
+     "text": "So Rama himself goes forward, the bow in his hand, giving the vanaras courage, and twangs his bowstring. Kumbhakarna rushes at him, and Rama says:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "āgaccha rakṣodhipa mā viṣādam avasthito 'haṃ pragṛhītacāpaḥ |"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Come, lord of the rakshasas. Do not lose heart. I stand here, bow in hand.\""
+    },
+    {
+     "type": "p",
+     "text": "Kumbhakarna laughs, a sound that breaks the vanaras' hearts. \"I am not Viradha, nor Kabandha, nor Vali, nor Maricha. I am Kumbhakarna. Do not look down on me because I have lost my ears and nose. Show me your strength, and then I will eat you.\""
+    },
+    {
+     "type": "p",
+     "text": "The arrows that pierced seven sal trees and Vali do not move him; he drinks them in. Rama cuts off his right arm with the weapon of Vayu; it falls on the army like a mountain peak. Kumbhakarna tears up a palm tree with the other, and Rama cuts that arm off with Indra's weapon. He comes on still, and Rama's crescent arrows cut away his feet; their fall echoes through the caves of Trikuta. With his mouth open like Rahu swallowing the moon, he rushes on, and Rama fills his mouth with arrows."
+    },
+    {
+     "type": "p",
+     "text": "Then Rama takes up an arrow bright as the sun's rays, like the rod of Brahma and of Time, charged with Indra's power, and lets it go."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "sa tan mahāparvatakūṭasannibhaṃ vivṛttadaṃṣṭraṃ calacārukuṇḍalam |",
+      "cakarta rakṣodhipateḥ śiras tadā yathaiva vṛtrasya purā purandaraḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "As Indra once cut off the head of Vritra, the arrow cuts off Kumbhakarna's head, huge as a mountain peak, with its great teeth and swinging earrings. The head crashes through the walls and towers of Lanka. The body falls into the ocean."
+    },
+    {
+     "type": "p",
+     "text": "The earth and the mountains rejoice; the gods, the sages and the gandharvas rejoice at Rama's valour. Ravana's kin, watching from Lanka, cry out in fear. And Rama shines like the sun freed from the mouth of Rahu."
+    },
+    {
+     "type": "p",
+     "text": "The vanaras, their faces like lotuses in full bloom, laugh with joy, and bow to Rama."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "āgaccha rakṣodhipa mā viṣādam avasthito ",
+     "ref": "Yuddha 67.146"
+    },
+    {
+     "start": "sa tan mahāparvatakūṭasannibhaṃ",
+     "ref": "Yuddha 67.170"
+    }
+   ],
+   "images": [
+    {
+     "id": "rejoice",
+     "file": "booklet14_rejoice.jpg",
+     "title": "The vanaras rejoice",
+     "refs": [
+      "Yuddha 67.170-178"
+     ],
+     "after": 11,
+     "beat": null,
+     "verse": [
+      "Rama's arrow cuts off Kumbhakarna's head, huge as a mountain peak (Yuddha 67.170).",
+      "The head smashes the walls, houses and building tops of Lanka (67.172). The body falls into the ocean, crushing crocodiles, fish and serpents (67.173).",
+      "The earth, the mountains and the gods rejoice (67.174); the sages, serpents, gods, Yakshas and Gandharvas rejoice at Rama's valour (67.175).",
+      "Ravana's kin, pained, cry out in fear of Rama (67.176).",
+      "Rama shines like the sun freed from the mouth of Rahu, dispelling darkness (67.177).",
+      "The vanaras, faces like full-blown lotuses, laugh with joy and worship Rama (67.178)."
+     ],
+     "added": [
+      "the light fanning out behind Rama (a picture of the Rahu simile, 67.177);",
+      "the poses: hugging, leaping, kneeling; Hanuman, Sugriva and Lakshmana named in the crowd (they are in the battle, but the verse names only \"the vanaras\");",
+      "the gods shown in the sky (the verse says they rejoice, not where);",
+      "the dust and the parting clouds;",
+      "the body \"like a mountain range\" in the sea, and the breach in the wall shown after the head has passed (the verse says the head demolished walls and houses; the head itself is not shown)."
+     ]
+    }
+   ]
+  }
+ ]
+}

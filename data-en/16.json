@@ -1,0 +1,442 @@
+{
+ "number": 16,
+ "title": "Rama–Ravana Battle",
+ "draft": false,
+ "poster": {
+  "depicts": "The two chariots facing each other, both armies frozen, Agastya and the rising sun between them.",
+  "refs": [
+   "Yuddha 109.2-5",
+   "Yuddha 110.7",
+   "Yuddha 107"
+  ]
+ },
+ "passages": [
+  {
+   "id": "p1",
+   "heading": "Keep your vow",
+   "body": [
+    {
+     "type": "p",
+     "text": "With Indrajit dead, Ravana comes out himself, and this time he does not go back. Weapon meets weapon. Ravana looses a weapon of Maya, and tridents, maces and thunderbolts pour from his bow; Rama turns it aside with the weapon of the gandharvas. Ravana looses discs blazing like the sun; Rama shatters them. Lakshmana, beside him, cuts down the banner on Ravana's chariot and kills his charioteer, and breaks his bow. Vibhishana kills his horses with his mace."
+    },
+    {
+     "type": "p",
+     "text": "Ravana, in a rage, hurls a flaming javelin at his brother Vibhishana. Lakshmana breaks it into three pieces before it reaches him, and the vanaras cheer."
+    },
+    {
+     "type": "p",
+     "text": "Then Ravana takes up a greater javelin, one that even Death would fear, made by Maya, hung with eight bells. Seeing Vibhishana's life in danger, Lakshmana steps in front of him and covers Ravana with arrows, so thick that Ravana cannot raise his arm to throw it."
+    },
+    {
+     "type": "p",
+     "text": "Ravana turns to him. \"You are proud of saving your brother. Then let it be you. This javelin will pierce your heart.\""
+    },
+    {
+     "type": "p",
+     "text": "He hurls it. Rama sees it coming and calls out:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "svasty astu lakṣmaṇāyeti moghā bhava hatodyamā |"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"May Lakshmana be safe! May you fail, and your force be spent!\""
+    },
+    {
+     "type": "p",
+     "text": "But the javelin strikes Lakshmana full in the chest, goes through him, and pins him to the earth. He falls."
+    },
+    {
+     "type": "p",
+     "text": "The vanaras cannot draw it out. Rama takes it in both hands, bends it, and pulls it out of his brother's body, while Ravana's arrows strike him all over, and he does not heed them. He holds Lakshmana, and says to Hanuman and Sugriva: \"Guard him. The time I have waited for, as the chataka waits for the clouds, has come.\""
+    },
+    {
+     "type": "p",
+     "text": "But looking at Lakshmana soaked in blood, Rama's strength leaves him. \"My bow slips from my hand. My arrows drop. My eyes are blind with tears. Even victory would bring me no joy. What use is the moon to one who has lost his sight? He followed me to the forest; I will follow him to death. What will I say to Sumitra?\""
+    },
+    {
+     "type": "p",
+     "text": "Sushena says: \"He is not dead. His face has not changed; his palms are like red lotuses; his heart still beats.\" And he turns to Hanuman: \"Go back to that mountain of herbs Jambavan told you of, and bring the herbs from its southern peak.\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman goes, and again he does not know which herbs they are. So he shakes the peak three times, tears it up with all its flowering plants, and brings it back through the air. \"I did not know the herbs, so I brought the mountain.\" Sushena picks out the herb, crushes it, and holds it to Lakshmana's nose. Lakshmana breathes it in, and rises, the wound gone, the pain gone."
+    },
+    {
+     "type": "p",
+     "text": "The vanaras cry \"Well done!\" Rama, tears of joy in his eyes, calls \"Come, come,\" and embraces him. \"By good fortune I see you back from death. Without you, what use would life be to me, or Sita?\""
+    },
+    {
+     "type": "p",
+     "text": "And Lakshmana, still weak, rebukes him:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "tāṃ pratijñāṃ pratijñāya purā satyaparākrama |",
+      "laghuḥ kaścid ivāsattvo naivaṃ vaktum ihārhasi ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"You made a vow, you whose strength is truth. You should not speak like this, like some weak, small man. Those who are true do not leave their vows unkept. Do not grieve over me. Kill Ravana and redeem your word, before the sun goes down today.\""
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "svasty astu lakṣmaṇāya",
+     "ref": "Yuddha 101.33"
+    },
+    {
+     "start": "tāṃ pratijñāṃ pratijñāya",
+     "ref": "Yuddha 102.43-48"
+    }
+   ],
+   "images": [
+    {
+     "id": "javelin_and_herb",
+     "file": "booklet16_javelin_and_herb.jpg",
+     "title": "The javelin drawn out; Lakshmana restored",
+     "refs": [
+      "Yuddha 101.40-45",
+      "Yuddha 102.18-38"
+     ],
+     "after": 8,
+     "beat": null,
+     "verse": [
+      "Lakshmana, pierced by the javelin, bathed in blood, \"like a mountain pierced by a serpent\" (Yuddha 101.40). The javelin, made by Maya, hung with eight bells (101.30), goes through his body and enters the earth (101.43).",
+      "The vanara chiefs cannot pull it out despite great effort (101.41–42).",
+      "Rama takes the javelin in both hands, bends it, and pulls it out (101.43), while Ravana strikes him all over with arrows (101.44). Not minding the arrows, he embraces Lakshmana and speaks to Hanuman and Sugriva (101.45).",
+      "Sushena: he is not dead (102.18–21); sends Hanuman to the mountain (102.22–23).",
+      "Hanuman, not knowing the herbs, shakes the peak three times and brings it with its flowering plants (102.26–34).",
+      "Sushena crushes the herb and holds it to Lakshmana's nose; Lakshmana breathes it in and rises, free of the wound and the pain (102.35–38)."
+     ],
+     "added": [
+      "the diptych layout (Srini's request);",
+      "Rama kneeling astride Lakshmana; the vanaras standing back helpless;",
+      "Lakshmana's head in Rama's lap in the right panel (Valmiki has Rama in grief beside him, 102.4–17, and the embrace after he rises, 102.39);",
+      "the glowing plants on the peak (the first mountain's herbs glowed, 74.62; this time the verses say only \"flowering plants\");",
+      "the light and the setting of the right panel;",
+      "the bells' placement along the shaft."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "heading": "The sky is like the sky",
+   "body": [
+    {
+     "type": "p",
+     "text": "Valmiki has a simile for everything. Rama is like the ocean in depth, like the Himalaya in steadiness. Hanuman's leap is like Garuda's flight; the bridge is like the parting in a woman's hair; a burning city is like the end of the world. For each thing he shows us, he finds another thing to hold beside it."
+    },
+    {
+     "type": "p",
+     "text": "But when Rama and Ravana at last stand face to face, and the seas churn and the earth shakes and the sun loses its light, the gandharvas and apsaras watching from the sky can find nothing to hold beside it:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "gandharvāpsarasāṃ saṅghā dṛṣṭvā yuddham anūpamam |",
+      "gaganaṃ gaganākāraṃ sāgaraḥ sāgaropamaḥ ||",
+      "rāmarāvaṇayor yuddhaṃ rāmarāvaṇayor iva |",
+      "evaṃ bruvanto dadṛśus tad yuddhaṃ rāmarāvaṇam ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Watching that battle beyond compare, they said: \"The sky is like the sky. The ocean is like the ocean. The battle of Rama and Ravana is like the battle of Rama and Ravana.\" And so saying, they watched."
+    },
+    {
+     "type": "p",
+     "text": "The sky has nothing beside it; it is the measure of everything else. So is the ocean. Valmiki, who compared everything, sets this battle with the sky and the ocean, among the few things that can only be compared with themselves."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "gaganaṃ gaganākāraṃ sāgaraḥ sāgaropamaḥ ",
+     "ref": "Yuddha 110.23-24"
+    },
+    {
+     "start": "yuddham anūpamam: a battle without compa",
+     "ref": "Yuddha 110.23"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p3",
+   "heading": "The charioteer's duty, and the Āditya Hṛdayam",
+   "body": [
+    {
+     "type": "p",
+     "text": "Arrows fly from both sides until the field is dark with them and the two cannot see each other. Ravana's arrows strike Rama's chest by the thousand; he stands like a mountain, covered in blood like a kimsuka tree in flower. Rama's strength and joy only grow; every weapon he knows comes to his hand. Under Rama's arrows and the vanaras' rocks, Ravana is bewildered. He cannot draw his bow, cannot fit an arrow, cannot answer."
+    },
+    {
+     "type": "p",
+     "text": "His charioteer sees it, and quietly, slowly, turns the chariot and drives it out of the battle."
+    },
+    {
+     "type": "p",
+     "text": "Ravana, coming to himself, is furious. \"Fool! You have treated me as a coward, as one without strength, before my enemy. The fame I earned over so long, you have wiped out. Either you have been bought by the enemy, or you have done the enemy's work for him. Turn back, now.\""
+    },
+    {
+     "type": "p",
+     "text": "The charioteer answers him gently. \"I was not afraid, nor careless, nor bought by the enemy, nor have I forgotten your kindness. I did it for your good and for your fame. You were worn out; no strength was showing in what you did. The horses are exhausted, like cattle beaten by rain. The omens are all against us."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "upayānāpayāne ca sthānaṃ pratyapasarpaṇam |",
+      "sarvam etad rathasthena jñeyaṃ rathakuṭumbinā ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "When to advance and when to withdraw, when to hold and when to fall back: all this the one who holds the chariot must know. I brought you away to give you and the horses rest. Command me now, and I will do it with all my heart.\""
+    },
+    {
+     "type": "p",
+     "text": "Ravana is satisfied. He praises him, gives him a bracelet from his own arm, and says: \"Drive to Rama. Ravana does not turn back until his enemy is dead.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama, meanwhile, stands on the field, tired from the battle, deep in thought, with Ravana before him ready to fight once more:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "tato yuddhapariśrāntaṃ samare cintayā sthitam |",
+      "rāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And the sage Agastya, who had come with the gods to watch, goes up to him."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "rāma rāma mahābāho śṛṇu guhyaṃ sanātanam |",
+      "yena sarvān arīn vatsa samare vijayiṣyasi ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Rama, Rama, mighty-armed, listen to this eternal secret, by which, my child, you will conquer all your enemies in battle.\" And he teaches him the Āditya Hṛdayam, the heart of the Sun: the Sun who is Brahma, Vishnu and Shiva, who sustains every being with his rays, who wakes in all that sleep, the witness of every act. \"Whoever praises him is never lost, in trouble, in the wilderness, in fear. Worship him with a gathered mind, and you will win.\""
+    },
+    {
+     "type": "p",
+     "text": "Agastya goes as he came. Rama's worry falls away. He looks at the Sun and repeats the hymn, sips water three times, made pure. Then he takes up his bow, looks at Ravana with a glad heart, and goes forward, every effort gathered for the end of Ravana."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "upayānāpayāne ca",
+     "ref": "Yuddha 106.20-23"
+    },
+    {
+     "start": "tato yuddhapariśrāntaṃ samare cintayā st",
+     "ref": "Yuddha 107.1"
+    },
+    {
+     "start": "Agastya comes with the gods; rāma rāma m",
+     "ref": "Yuddha 107.1-3"
+    }
+   ],
+   "images": [
+    {
+     "id": "aditya_hridayam",
+     "file": "booklet16_aditya_hridayam.jpg",
+     "title": "Agastya teaches the Āditya Hṛdayam",
+     "refs": [
+      "Yuddha 107"
+     ],
+     "after": 9,
+     "beat": null,
+     "verse": [
+      "tato yuddhapariśrāntaṃ samare cintayā sthitam / rāvaṇaṃ cāgrato dṛṣṭvā yuddhāya samupasthitam: Rama, tired from battle, standing deep in thought, Ravana before him ready to fight (Yuddha 107.1).",
+      "Agastya, who had come with the gods to watch the battle, approaches Rama (107.2).",
+      "rāma rāma mahābāho śṛṇu guhyaṃ sanātanam: \"listen to this eternal secret, my child, by which you will conquer all your enemies\" (107.3); the Āditya Hṛdayam (107.4–26).",
+      "Agastya leaves as he came; Rama's worry falls away; he looks at the Sun, sips water three times, chants, takes up his bow, and advances to destroy Ravana (107.27–30).",
+      "Matali and Indra's chariot have been with Rama since Yuddha 103."
+     ],
+     "added": [
+      "Agastya's appearance: beard, ochre cloth, rudraksha, water pot, and his short stature (from tradition, not this sarga);",
+      "his raised finger pointing to the Sun;",
+      "the bow resting on the ground; Rama's brightening face;",
+      "the Sun blazing at this moment (Rama looks at the Sun only after the teaching, 107.30);",
+      "Matali's bow to the sage;",
+      "Ravana shown with ten heads (traditional; Valmiki's epithet daśagrīva)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "heading": "The arrow returns to the quiver",
+   "body": [
+    {
+     "type": "p",
+     "text": "Rama goes forward in Indra's own chariot. It had come earlier, at the start of this last battle, when the gods watching saw Rama fighting on foot against Ravana in his chariot:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "bhūmau sthitasya rāmasya rathasthasya ca rakṣasaḥ |",
+      "na samaṃ yuddham ity āhur devagandharvakinnarāḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Rama standing on the ground, the rakshasa in a chariot: this is not an equal fight,\" said the gods, the gandharvas and the kinnaras. Indra sent his charioteer Matali with his chariot, golden-wheeled, hung with bells, yoked to green horses, and with it his bow, his armour, his arrows and his spear. Matali bowed to Rama with folded hands: \"Mount this chariot, with me to drive it, and kill Ravana as Indra killed the demons.\" He went round Rama, and Rama climbed in."
+    },
+    {
+     "type": "p",
+     "text": "Now the two chariots wheel and charge. Rama says to Matali: \"You drive Indra's own chariot; you need no telling. I will only remind you, now and then.\" Their arrows fill the sky. When Ravana's arrows strike Matali, Rama's anger rises for his charioteer, as it had for Hanuman."
+    },
+    {
+     "type": "p",
+     "text": "Then Rama cuts off Ravana's head, shining with its earrings, and the three worlds see it fall. Another head, just like it, rises in its place. He cuts that off, and another rises. A hundred times. Rama, who had brought down Maricha, Khara, Viradha and Kabandha, who had pierced the seven sal trees and Vali, stands and wonders why these arrows cannot end this one life. The fight goes on, in the sky, on the earth, on the mountain tops, through seven days and nights, without a moment's pause."
+    },
+    {
+     "type": "p",
+     "text": "Matali says: \"Why do you fight as if you did not know? The hour of his death has come. Use the weapon of Brahma.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama takes up the arrow that Brahma had made for Indra, that Agastya had given him: the wind in its feathers, fire and the sun in its point, the weight of the sky in it, the mass of Meru and Mandara. He charges it with the Vedic mantras, and the earth trembles and every being is afraid. He draws the bow to its full length and lets it go."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "sa vajra iva durdharṣo vajribāhuvisarjitaḥ |",
+      "kṛtānta iva cāvāryo nyapatad rāvaṇorasi ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Like a thunderbolt from Indra's hand, irresistible, unstoppable as death, it falls on Ravana's chest. It splits his heart, takes his life, and goes on into the earth. Then, its work done, it comes back, red with blood, and quietly enters Rama's quiver again."
+    },
+    {
+     "type": "p",
+     "text": "The bow and arrow fall from Ravana's hand as his breath leaves him, and the king of the rakshasas falls to the earth, like Vritra struck by the thunderbolt."
+    },
+    {
+     "type": "p",
+     "text": "His rakshasas flee weeping towards Lanka. The vanaras, trees in hand, roar with victory. The drums of the gods sound in the sky; a cool, fragrant wind blows; flowers fall on Rama's chariot from no one knows where; and from the heavens comes the cry, \"Well done! Well done!\" The sky clears, the earth stops shaking, the wind blows gently, and the sun stands steady and bright."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "bhūmau sthitasya rāmasya",
+     "ref": "Yuddha 103.5"
+    },
+    {
+     "start": "sa vajra iva durdharṣo",
+     "ref": "Yuddha 111.17"
+    }
+   ],
+   "images": [
+    {
+     "id": "arrow_returns",
+     "file": "booklet16_arrow_returns.jpg",
+     "title": "The arrow returns to the quiver",
+     "refs": [
+      "Yuddha 111.17-32"
+     ],
+     "after": 8,
+     "beat": null,
+     "verse": [
+      "Indra's chariot: golden wheels, bells, green horses; Matali its charioteer (Yuddha 103.6–16).",
+      "sa vajra iva durdharṣo vajribāhuvisarjitaḥ / kṛtānta iva cāvāryo nyapatad rāvaṇorasi: like a thunderbolt from Indra's hand, irresistible as death, the arrow falls on Ravana's chest (111.17). It splits his heart, takes his life, and enters the earth (111.18–19).",
+      "Its work done, it returns, red with blood, and enters Rama's quiver again (111.20).",
+      "The bow and arrow fall from Ravana's hand as his life leaves; he falls like Vritra struck by the thunderbolt (111.21–22).",
+      "The rakshasas flee weeping to Lanka; the vanaras, trees in hand, roar with victory (111.23–26).",
+      "The gods' drums sound; a cool, fragrant breeze; flowers rain on Rama's chariot; \"well done\" from the sky; the sky clears, the earth is steady, the sun bright (111.27–32)."
+     ],
+     "added": [
+      "the arrow and Ravana's fall shown in one moment (in the verse the arrow goes into the earth first, then returns; the fall is told after);",
+      "Ravana shown with ten heads (traditional; daśagrīva);",
+      "Rama's still face, Matali turning in awe, the rearing horses;",
+      "the gods drawn faintly with drums (the verse gives the drums' sound, not the gods' figures)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "heading": "Enmity ends with death",
+   "body": [
+    {
+     "type": "p",
+     "text": "Vibhishana sees his brother lying on the field, and weeps. \"The one who stood at the boundary of right conduct has gone. The fire that was Ravana, his valour its flame, his sighs its smoke, has been put out by the rain cloud that is Rama.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama says to him: \"He did not fall powerless. He fought with great courage and without fear, and fell. One who falls like that, in battle, is not to be mourned. No one wins every battle; a warrior kills or is killed. Put away your grief, and think of what must be done now.\""
+    },
+    {
+     "type": "p",
+     "text": "And Vibhishana asks for his brother: \"No one, not even the gods with Indra, ever broke him in battle, until he met you, as the ocean breaks on the shore. He gave to those who asked, cared for those who depended on him, filled his friends with wealth. He kept the sacred fires, practised austerities, knew the Vedas. Allow me to do for him what must be done for the dead.\""
+    },
+    {
+     "type": "p",
+     "text": "Then the women of Ravana's palace come out onto the field, and Mandodari weeps over him."
+    },
+    {
+     "type": "p",
+     "text": "When Rama says, \"Let his last rites be done, and the women comforted,\" Vibhishana hesitates. \"He gave up dharma. He was cruel and false, and laid hands on another's wife. He was an enemy in the form of a brother. I am not fit to do his rites. People will call me heartless if I do not; but hearing his faults, they will say I was right.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama, pleased, answers:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "maraṇāntāni vairāṇi nirvṛttaṃ naḥ prayojanam |",
+      "kriyatām asya saṃskāro mamāpy eṣa yathā tava ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Enmity ends with death. Our purpose is accomplished. Let his rites be done. He is mine, as much as he is yours."
+    },
+    {
+     "type": "p",
+     "text": "\"He was full of unrighteousness and falsehood, yes. But he was a hero, strong and full of fire in every battle; Indra himself could not defeat him. He deserves his rites from you, done properly, as dharma requires. And it will bring you honour.\""
+    },
+    {
+     "type": "p",
+     "text": "Vibhishana goes into Lanka and brings out Ravana's sacred fires, the priests, sandalwood and fragrant woods, gems and pearls. With Malyavan beside him, he carries his brother out on a golden bier, the bards singing his praises in tears. The rakshasas cover him with cloths and garlands and scatter parched grain. Vibhishana lights the pyre as the rites prescribe, bathes, and in wet clothes offers sesame and water to his brother, and bows down to him."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "maraṇāntāni vairāṇi nirvṛttaṃ naḥ prayojanam |",
+      "kriyatām asya saṃskāro mamāpy eṣa yathā tava ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Enmity ends with death. He is mine, as much as he is yours."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "maraṇāntāni vairāṇi",
+     "ref": "Yuddha 114.100"
+    },
+    {
+     "start": "Closing repetition of maraṇāntāni vairāṇ",
+     "ref": "Yuddha 114.100"
+    }
+   ],
+   "images": []
+  }
+ ]
+}

@@ -1,0 +1,783 @@
+{
+ "number": 12,
+ "title": "Building the bridge and crossing the ocean",
+ "draft": false,
+ "poster": {
+  "depicts": "The bridge being built and crossed, Lanka on a mountain, Rama on Hanuman's shoulder and Lakshmana on Angada's; gods overhead.",
+  "refs": []
+ },
+ "passages": [
+  {
+   "id": "p1",
+   "heading": "The crow and the jewel",
+   "body": [
+    {
+     "type": "p",
+     "text": "Hanuman asks Sita for a sign to take to Rama, something only Rama would know. Sita, choked with tears, tells him a story."
+    },
+    {
+     "type": "p",
+     "text": "\"Long ago, near Chitrakuta, Rama slept with his head in my lap. A crow, greedy for flesh, kept pecking at me. I drove it off with a clod of earth; it came back again and again. Rama woke and saw me, my face wet with tears, and the crow with its claws red with my blood. In anger he took a blade of darbha grass from his mat, charged it with the Brahma weapon, and threw it. The blade blazed and chased the crow. It was Indra's son. He fled through the three worlds; his own father would not shelter him, nor the gods, nor the sages. At last he came back and fell at Rama's feet. Rama, who shelters whoever seeks shelter, spared him, though he deserved to die:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "sa taṃ nipatitaṃ bhūmau śaraṇyaḥ śaraṇāgatam |",
+      "vadhārham api kākutsthaḥ kṛpayā paryapālayat ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "But the Brahma weapon could not go in vain. So the crow gave up his right eye, and saved his life."
+    },
+    {
+     "type": "p",
+     "text": "\"For a crow, he let loose the Brahma weapon, for my sake. Why then does he forgive the one who carried me away?\""
+    },
+    {
+     "type": "p",
+     "text": "Then from the end of her garment she unties the cūḍāmaṇi, the jewel she wore in her hair. \"Rama knows this jewel well. When he sees it, he will remember three of us: my mother, who gave it to me at my wedding, me, and King Dasaratha.\" Hanuman takes it, too small for his arm, and slips it on his finger. He walks around her in reverence and bows."
+    },
+    {
+     "type": "p",
+     "text": "\"Tell Rama I am alive. Let him come for me while I am alive.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Do not grieve,\" Hanuman tells her. \"Very soon you will see Rama and Lakshmana at the gates of Lanka, and the vanara armies like clouds on the mountains, roaring. They will come riding on my back, like the sun and moon rising together. Count the days. Your sorrow is near its end.\""
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "sa taṃ nipatitaṃ bhūmau śaraṇyaḥ śaraṇāg",
+     "ref": "Sundara 38.34"
+    }
+   ],
+   "images": [
+    {
+     "id": "cudamani",
+     "file": "booklet12_cudamani.jpg",
+     "title": "Hanuman walks around Sita with the cūḍāmaṇi",
+     "refs": [
+      "Sundara 38.69-72"
+     ],
+     "after": 5,
+     "beat": null,
+     "verse": [
+      "The Ashoka grove, fragrant and well tended like Indra's Nandana garden; Hanuman watches from the shimshupa tree (Sundara 15.1–8).",
+      "Sita: emaciated from fasting, pale, sighing, in soiled clothes (15.18–19); a single soiled yellow garment, no ornaments (15.21); one braid of unkempt hair (19.20).",
+      "She unties the cūḍāmaṇi from her garment and gives it to him for Rama (38.69). \"Rama knows this jewel; seeing it, he will recall my mother, me and King Dasaratha\" (39.1–2).",
+      "He puts it on his finger, as it does not fit his arm (38.70).",
+      "He walks around her (pradakṣiṇa), bows, and stands beside her (38.71). In body he is with her, gazing at her in joy; in mind he is with Rama (38.72)."
+     ],
+     "added": [
+      "the jewel's appearance (Valmiki calls it exquisite and auspicious, but does not describe it);",
+      "Hanuman's size here (he showed his huge form earlier in Sundara 37 and then took a small form again; \"no taller than a child\" is my choice);",
+      "Sita's expression and hand near the knot;",
+      "the trail of petals;",
+      "the sleeping rakshasis (they guard her throughout, but whether they were asleep at this moment is not stated)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "heading": "More than the task",
+   "body": [
+    {
+     "type": "p",
+     "text": "Hanuman takes leave of Sita. But he does not go."
+    },
+    {
+     "type": "p",
+     "text": "\"Finding Sita is not the whole task,\" he thinks. \"With rakshasas, talk is useless; they are rich, so gifts are useless; they are proud, so division is useless. Only strength remains. And if I go back now, all I can tell Rama is where she is. I must also know how strong they are. A good servant does the task he is given, and more, without spoiling the first. Let me meet Ravana's army in battle, and see his strength, his ministers, his mind.\""
+    },
+    {
+     "type": "p",
+     "text": "So he begins with Ravana's pleasure garden. He tears up its trees, breaks its pools, crushes its bowers, until the grove looks burnt by fire. Only one place is left untouched: the shimshupa tree where Sita sits."
+    },
+    {
+     "type": "p",
+     "text": "The guards run to Ravana. Ravana flares like a sacrificial fire. Tears of rage fall from his blazing eyes:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "tasya kruddhasya netrābhyāṃ prāpatann asrabindavaḥ |",
+      "dīptābhyām iva dīpābhyāṃ sārciṣaḥ snehabindavaḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"From his angry eyes fell drops of tears, as burning drops of oil fall from two lit lamps.\""
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "tasya kruddhasya netrābhyāṃ",
+     "ref": "Sundara 42.22-23"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p3",
+   "heading": "Victory to Rama",
+   "body": [
+    {
+     "type": "p",
+     "text": "Ravana sends eighty thousand kinkaras, his own guard, with hammers and clubs. Hanuman waits for them on the arch of the garden gate, grows huge, lashes his tail, and roars out:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "jayaty atibalo rāmo lakṣmaṇaś ca mahābalaḥ |",
+      "rājā jayati sugrīvo rāghaveṇābhipālitaḥ ||",
+      "dāso 'haṃ kosalendrasya rāmasyākliṣṭakarmaṇaḥ |",
+      "hanumān śatrusainyānāṃ nihantā mārutātmajaḥ ||",
+      "na rāvaṇasahasraṃ me yuddhe pratibalaṃ bhavet |",
+      "śilābhis tu praharataḥ pādapaiś ca sahasraśaḥ ||",
+      "ardayitvā purīṃ laṅkām abhivādya ca maithilīm |",
+      "samṛddhārtho gamiṣyāmi miṣatāṃ sarvarakṣasām ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Victory to Rama, the mighty, and to Lakshmana of great strength! Victory to King Sugriva, protected by Raghava! I am the servant of Rama, lord of Kosala, whose deeds are never wearied: Hanuman, son of the Wind, destroyer of enemy armies. Not a thousand Ravanas could stand against me in battle, when I strike with rocks and trees by the thousand. I will crush the city of Lanka, bow to Maithili, and go home with my purpose fulfilled, while all the rakshasas look on.\""
+    },
+    {
+     "type": "p",
+     "text": "He seizes an iron beam from the gateway and strikes them down. Then he goes back to the arch and waits."
+    },
+    {
+     "type": "p",
+     "text": "He climbs the temple-palace of the rakshasas, pats his arms till the guards faint at the sound, and proclaims it again: jayaty atibalo rāmaḥ… A hundred guards come at him; he tears out a golden pillar and kills them, and the palace burns. \"Thousands like me are coming,\" he tells them, \"some with the strength of ten elephants, some of a thousand. Neither Lanka, nor you, nor Ravana will remain.\""
+    },
+    {
+     "type": "p",
+     "text": "Then Ravana sends Jambumali, son of his commander Prahasta. Hanuman, on the arch, is struck with arrows in the face, the head, the arms; he whirls an iron beam, and Jambumali falls. Then the seven sons of Ravana's ministers, with their armies. They fall. Then five of Ravana's generals, with horses, chariots and elephants. Hanuman, wounded and bloody, shining like the rising sun, tears off a mountain peak, and they fall. Each time, he returns to the arch, and waits."
+    },
+    {
+     "type": "p",
+     "text": "Then, at one glance from Ravana, his young son Aksha springs up from the assembly like a flame from a fire, and goes out in a golden chariot. Hanuman watches him fight and admires him: \"He does great deeds, beyond his years. He is steady, patient, brave.\" \"But his valour is growing; a spreading fire cannot be neglected.\" He breaks the chariot with his palm; Aksha flies up into the sky with sword and bow; Hanuman catches him by the legs, whirls him round, and dashes him to the ground. Then he goes back to the arch, and waits."
+    },
+    {
+     "type": "p",
+     "text": "Ravana, hearing that his son is dead, steadies his mind, and calls Indrajit."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "Jaya mantra: jayaty atibalo rāmo",
+     "ref": "Sundara 42.33-36"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p4",
+   "heading": "Bound by choice",
+   "body": [
+    {
+     "type": "p",
+     "text": "Ravana calls his son Indrajit, who once defeated Indra himself. \"The kinkaras, Jambumali, the ministers' sons, five generals, your brother Aksha: all are dead. I do not trust anyone else as I trust you. Do not take a large army; it is useless against this one. Measure his strength, and yours.\""
+    },
+    {
+     "type": "p",
+     "text": "Indrajit rides out in the chariot he took from Indra. The two fight, both swift, both unhurt; his arrows find nothing. At last Indrajit binds Hanuman with the Brahma weapon, and Hanuman falls, unable to move."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman knows he could free himself; Brahma's boon protects him. But he thinks:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "grahaṇe cāpi rakṣobhir mahan me guṇadarśanam |",
+      "rākṣasendreṇa saṃvādas tasmād gṛhṇantu māṃ pare ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Even being captured by the rakshasas is a great gain for me: I will speak with their king. So let my enemies take me.\""
+    },
+    {
+     "type": "p",
+     "text": "He lies still. The rakshasas tie him with ropes of hemp and bark, and the Brahma weapon, which allows no other bond beside it, releases him at once. Indrajit sees it, and despairs: the rakshasas have wasted his weapon. Hanuman, free but still in ropes, lets them beat him and drag him to Ravana's court."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "grahaṇe cāpi rakṣobhir",
+     "ref": "Sundara 48.44"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p5",
+   "heading": "A vanara in Ravana's court",
+   "body": [
+    {
+     "type": "p",
+     "text": "Ravana sits on a crystal throne, crowned with gold and pearls, his ministers around him. Hanuman, looking at him, is filled with wonder:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "yady adharmo na balavān syād ayaṃ rākṣaseśvaraḥ |",
+      "syād ayaṃ suralokasya saśakrasyāpi rakṣitā ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"What splendour, what strength! If only his unrighteousness were not so strong, this lord of the rakshasas could have been the protector of the gods, Indra and all.\""
+    },
+    {
+     "type": "p",
+     "text": "Questioned, Hanuman answers plainly: \"I am not sent by Indra or Kubera. I am a vanara, a messenger of Rama. I broke your garden to see you. I let your weapon bind me so that I could see you.\""
+    },
+    {
+     "type": "p",
+     "text": "Then he speaks to Ravana as one would speak to a king who knows dharma. He tells him Rama's story; Vali's death by a single arrow; the search. \"You have earned great merit by long penance; do not throw it away. Sita is no ordinary woman. In your house she is a five-hooded serpent, poisoned food you cannot digest, the night of destruction for all Lanka. Give her back to Rama.\""
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "satyaṃ rākṣasarājendra śṛṇuṣva vacanaṃ mama |",
+      "rāmadāsasya dūtasya vānarasya viśeṣataḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Hear the truth, king of the rakshasas, from me: Rama's servant, his messenger, and a vanara at that.\" Alone, he says, he could destroy all Lanka, but he has no word from Rama to do it."
+    },
+    {
+     "type": "p",
+     "text": "Ravana, furious, orders him killed."
+    },
+    {
+     "type": "p",
+     "text": "Vibhishana, Ravana's younger brother, stands up. \"Calm your anger, king. Killing an envoy is against the dharma of kings. An envoy speaks for others; he is not to blame. Punish him another way, if you must: mutilation, a whipping, a shaven head. And if he dies, who will carry the news back across the sea and bring those two princes here to fight you?\""
+    },
+    {
+     "type": "p",
+     "text": "Ravana agrees. \"A vanara's tail is his pride. Set it on fire, and let him go so."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "yady adharmo na balavān",
+     "ref": "Sundara 49.17-18"
+    },
+    {
+     "start": "satyaṃ rākṣasarājendra",
+     "ref": "Sundara 51.38"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p6",
+   "heading": "The burning tail",
+   "body": [
+    {
+     "type": "p",
+     "text": "They wrap his tail in old cloth soaked in oil and set it alight. As they wrap it, he grows, like a fire fed with dry wood. Then, with drums and conches, they parade him through the streets of Lanka, crying out that this is the spy they have caught. Women, children and old people come out to see."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman lets them. \"I could break these bonds and kill them all. But I bear this for Rama. And I saw Lanka only by night; now I can see its fortifications by day.\""
+    },
+    {
+     "type": "p",
+     "text": "A rakshasi runs to Sita: \"That red-faced vanara who talked with you: they are parading him with his tail on fire.\" The news is as cruel to Sita as her own abduction. She turns to the fire god in her heart:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "yady asti patiśuśrūṣā yady asti caritaṃ tapaḥ |",
+      "yadi cāsty ekapatnītvaṃ śīto bhava hanūmataḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"If I have served my husband, if I have practised austerity, if I have been true to one husband, be cool to Hanuman.\""
+    },
+    {
+     "type": "p",
+     "text": "The flame bends toward her, steady and gentle, as if to say all is well, and the wind blows cool as snow."
+    },
+    {
+     "type": "p",
+     "text": "And Hanuman wonders: \"This great fire does not burn me. It is as if ice were tied to my tail. It must be Sita's truth, Rama's power, and my father's friendship with Fire.\""
+    },
+    {
+     "type": "p",
+     "text": "Now is the moment. He shrinks, slips his bonds, grows huge again, seizes an iron club at the gate and kills his guards. Then he looks at Lanka. \"The grove is broken, the warriors are dead. Only the city is left. Let this fire on my tail be fed with these mansions.\""
+    },
+    {
+     "type": "p",
+     "text": "He leaps from roof to roof: Prahasta's house, Indrajit's, Jambumali's, and on to Ravana's own palace, which blazes up like Meru. Only Vibhishana's house he passes by. The wind, his father, drives the flames. Gold and pearls melt and run down the walls. The rakshasas cry: \"Is this Indra? Yama? Is it Fire himself, come as a vanara?\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman stands on the peak of Trikuta, his tail blazing like the sun, and looks at the burning city. Then he goes down to the sea, and puts out the fire."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "yady asti patiśuśrūṣā",
+     "ref": "Sundara 53.28"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p7",
+   "heading": "Anger, and Sita's truth",
+   "body": [
+    {
+     "type": "p",
+     "text": "Looking back at Lanka in ashes, Hanuman is struck with fear."
+    },
+    {
+     "type": "p",
+     "text": "\"What have I done? Blessed are those who can put out their anger, as one puts out a fire with water."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "yaḥ samutpatitaṃ krodhaṃ kṣamayaiva nirasyati |",
+      "yathoragas tvacaṃ jīrṇāṃ sa vai puruṣa ucyate ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "He who casts off rising anger by patience, as a snake casts off its old skin, he alone is called a man. Fie on me. I set the whole city on fire and never thought of Sita. If Lanka is burnt, Janaki is burnt. The work is ruined, and by my own anger.\""
+    },
+    {
+     "type": "p",
+     "text": "He thinks of ending his life. Then, as before, good omens come to him, and he thinks again. \"The fire did not burn my tail. Fire, which never fails to burn, did not burn me, because of Rama's power and Sita's truth. How could it burn her? She is protected by her own purity. She could burn the fire.\""
+    },
+    {
+     "type": "p",
+     "text": "Just then he hears the charanas, the beings who move through the sky, speaking among themselves:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "dagdheyaṃ nagarī sarvā sāṭṭaprākāratoraṇā |",
+      "jānakī na ca dagdheti vismayo 'dbhuta eva naḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"The whole city is burnt, its towers, walls and gates. But Janaki is not burnt. What a wonder!\""
+    },
+    {
+     "type": "p",
+     "text": "Hanuman's heart is at rest."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "yaḥ samutpatitaṃ krodhaṃ kṣamayaiva nira",
+     "ref": "Sundara 55.6"
+    }
+   ],
+   "images": [
+    {
+     "id": "anger",
+     "file": "booklet12_anger.jpg",
+     "title": "Anger, and Sita's truth",
+     "refs": [
+      "Sundara 55"
+     ],
+     "after": 0,
+     "beat": null,
+     "verse": [
+      "Having burnt Lanka, he puts out the fire on his tail in the ocean; he sees the burning city, the destroyed gardens and the panicking rakshasas (Sundara 55.1).",
+      "Great fear and self-reproach: \"Lanka is burnt; what a terrible thing I have done\" (55.2). \"Blessed are those who put out their anger as one puts out fire with water\" (55.3).",
+      "yaḥ samutpatitaṃ krodhaṃ kṣamayaiva nirasyati / yathoragas tvacaṃ jīrṇāṃ: he who casts off rising anger by patience, as a snake casts off its old skin (55.6).",
+      "Good omens appear; \"fire has not burnt my tail, by Rama's power and Sita's merit; how will it burn her?\" (55.21–28).",
+      "The charanas: the women, children and old people running, the city wailing; \"the city with its markets, ramparts and gateways is burnt, but Janaki is not; a wonder\" (55.29–32)."
+     ],
+     "added": [
+      "the snake shedding its skin. In the verse it is only a simile. In the picture it is a symbol of the verse, not part of the scene;",
+      "the unburnt green grove. Valmiki says Sita is not burnt (55.32), but does not describe the Ashoka grove as standing; the green patch shows her safety;",
+      "the time of day, the falling ash and embers, the steam from his tail;",
+      "Hanuman's pose and expression."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "heading": "\"Seen: Sita\"",
+   "body": [
+    {
+     "type": "p",
+     "text": "Hanuman goes to Sita once more, under the shimshupa tree, and bows. \"I am glad to see you unharmed.\" Sita looks at him again and again. \"You alone could carry me away. But let Rama come, fill Lanka with his arrows, and take me back himself. That would be worthy of him.\" \"Rama will come soon,\" says Hanuman, \"with the best of the vanaras and bears.\" He bows to her, and goes."
+    },
+    {
+     "type": "p",
+     "text": "He climbs Mount Arishta and leaps. The mountain sinks under the force of his feet."
+    },
+    {
+     "type": "p",
+     "text": "On the northern shore, the vanaras have waited, dejected. Then they hear him: a roar like thunder filling the ten directions. \"He has done it,\" says Jambavan. \"He would not roar like this if he had not.\" They leap from treetop to treetop, waving branches like cloths to welcome him."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman lands on Mount Mahendra, bows to Jambavan and the elders, and to young Angada. And the first thing he says, in two words:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "dṛṣṭā sīteti vikrāntaḥ saṃkṣepeṇa nyavedayat |"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Seen: Sita.\" That is all."
+    },
+    {
+     "type": "p",
+     "text": "In Lanka, with Sita, he had gone slowly: first Rama's story, then who she was, then the message, then the test, and only at the end the ring. There, he had to earn her trust before he could say why he had come. Here, his friends have only one question, and he answers it first."
+    },
+    {
+     "type": "p",
+     "text": "Then, holding Angada's hand, he sits down and tells them everything, and the vanaras howl, leap, lash their tails, and hug him."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "dṛṣṭā sīteti",
+     "ref": "Sundara 57.35"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p9",
+   "heading": "As Rama has in mind",
+   "body": [
+    {
+     "type": "p",
+     "text": "Hanuman tells them all of it: the leap, Lanka, Sita, Ravana, the fire. And full of it, he says: \"I alone could destroy Lanka and Ravana. With heroes like you, Jambavan, Angada, Nila, Mainda and Dvivida, why go back to say only that we have seen her? Let us go and bring Vaidehi to the two princes.\""
+    },
+    {
+     "type": "p",
+     "text": "Angada, young and fired up, goes further. \"To go to Rama and say, 'We saw her, but did not bring her,' is not right. No one in heaven or below can match the vanaras. Hanuman has already killed their best warriors. What is left to do? Let us bring Sita.\""
+    },
+    {
+     "type": "p",
+     "text": "Jambavan, the old and wise one, listens, pleased with their courage, and answers:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "na tāvad eṣā matir akṣamā no yathā bhavān paśyati rājaputra |",
+      "yathā tu rāmasya matir niviṣṭā tathā bhavān paśyatu kāryasiddhim ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Prince, it is not that we cannot. But do the task as Rama has it in mind.\""
+    },
+    {
+     "type": "p",
+     "text": "They agree, and set out for Kishkindha."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "na tāvad eṣā matir akṣamā no",
+     "ref": "Sundara 60.6"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p10",
+   "heading": "Madhuvana",
+   "body": [
+    {
+     "type": "p",
+     "text": "On the way to Kishkindha lies Madhuvana, Sugriva's honey grove, guarded by his uncle Dadhimukha. No vanara was ever allowed in, not in Sugriva's time, not even in Vali's. Now the vanaras ask Angada for leave to drink its honey. Angada asks old Jambavan; Jambavan allows it. And Hanuman says: \"Drink without fear. I will hold off anyone who tries to stop you.\""
+    },
+    {
+     "type": "p",
+     "text": "The work is not finished; Sita is still in Lanka. But a great milestone has been reached, and they celebrate. They drink the honey and eat the fruit; they sing, dance, laugh, tumble out of trees, whisper secrets to each other. Valmiki says not one of them was sober. When Dadhimukha's guards try to stop them, they push them aside, and some even scratch and kick old Dadhimukha himself."
+    },
+    {
+     "type": "p",
+     "text": "Dadhimukha flies to Kishkindha and falls at Sugriva's feet: \"Your honey grove is laid waste!\" Sugriva hears it, and is glad. \"They would not dare to do this if they had failed. They have found her. And it must be Hanuman who found her; who else could?\" He turns to Rama: \"Trust me, Rama. They have seen her.\""
+    },
+    {
+     "type": "p",
+     "text": "Dadhimukha goes back and, all humility now, asks Angada's pardon. Angada, sober again, says: \"Rama must already have heard. We should not delay.\" And the whole host rises into the sky, roaring."
+    }
+   ],
+   "verse_refs": [],
+   "images": [
+    {
+     "id": "trust_me_rama",
+     "file": "booklet12_trust_me_rama.jpg",
+     "title": "\"Trust me, Rama. They have seen her.\"",
+     "refs": [
+      "Sundara 62.37-39",
+      "Sundara 63",
+      "Sundara 64.24-31"
+     ],
+     "after": 2,
+     "beat": null,
+     "verse": [
+      "Dadhimukha, after the vanaras beat him in Madhuvana, flies to Sugriva, sees Rama, Lakshmana and Sugriva from the sky, lands, and bows his forehead at Sugriva's feet (Sundara 62.30–39).",
+      "He complains that the grove, forbidden even in Vali's time, has been laid waste; the guards were beaten and dragged (63.4–10).",
+      "Lakshmana asks what is the matter (63.11–12). Sugriva: they would not have done this had they failed; \"Hanuman alone among them might have seen Sita; he alone has the ability\" (63.15–18, 63.22–23).",
+      "Rama and Lakshmana rejoice to hear it (63.24). Sugriva feels a thrill in his limbs (63.29).",
+      "To grief-stricken Rama: \"Trust me, Rama. The vanaras have seen the divine lady. There is no doubt… Hanuman is the one who has done it. Who else can?\" (64.24–31)."
+     ],
+     "added": [
+      "the terrace setting (Valmiki only says the place where Sugriva was with Rama and Lakshmana);",
+      "the poses: Sugriva's hand on his chest and arm to the south, Rama half rising, Rama's tears;",
+      "Dadhimukha's bruises, twigs and bewildered glance;",
+      "the distant host on the horizon. The vanaras arrive shortly after (Sundara 64), but they are not yet in sight when Sugriva speaks. This is a hint of what is coming; drop it if you want only the moment itself.",
+      "Telescoping: Valmiki has Sugriva's first inference spoken to Lakshmana (63.13–23) and the \"Trust me, Rama\" a little later (64.24–31). The picture combines them into one moment."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "heading": "Words like nectar",
+   "body": [
+    {
+     "type": "p",
+     "text": "They come down before Rama, Lakshmana and Sugriva on Mount Prasravana. Hanuman bows his head and says it first:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "hanumāṃś ca mahābāhuḥ praṇamya śirasā tataḥ |",
+      "niyatām akṣatāṃ devīṃ rāghavāya nyavedayat ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"The queen is unharmed, and true to you.\""
+    },
+    {
+     "type": "p",
+     "text": "Valmiki calls it amṛtopamam, words like nectar. Rama and Lakshmana are filled with joy."
+    },
+    {
+     "type": "p",
+     "text": "Then all the vanaras, in their eagerness, start telling Rama everything at once: the Ashoka grove, the rakshasis, the two months. Rama asks: \"But how is she? How is her heart toward me? Tell me everything.\" And the vanaras step aside, and ask Hanuman to speak, for he is the one who saw her."
+    },
+    {
+     "type": "p",
+     "text": "Hanuman turns toward the south, where Sita is, and bows to her. Then he tells Rama all of it: the city of Lanka, the grove, the single braid, the threats, her thoughts fixed only on him, her message. And he places in Rama's hands the cūḍāmaṇi."
+    },
+    {
+     "type": "p",
+     "text": "Rama holds it to his heart and weeps, with Lakshmana."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "yathaiva dhenuḥ sravati snehād vatsasya vatsalā |",
+      "tathā mamāpi hṛdayaṃ maṇiratnasya darśanāt ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"As a cow, loving her calf, lets her milk flow at the sight of it, so my heart melts at the sight of this jewel.\" Janaka gave it at the wedding; seeing it, Rama sees again his father, and the king of Videha."
+    },
+    {
+     "type": "p",
+     "text": "Then Rama turns to Hanuman. \"You have done what no one else could even think of. You did what was asked of you, and more: what was dear to your master. That is the best kind of servant. And I cannot repay you. All I have to give, I give: this embrace.\""
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "eṣa sarvasvabhūtas tu pariṣvaṅgo hanūmataḥ |",
+      "mayā kālam imaṃ prāpya dattas tasya mahātmanaḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And Rama, his whole body thrilling with love, takes Hanuman in his arms."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "dṛṣṭā devīti",
+     "ref": "Sundara 64.38"
+    },
+    {
+     "start": "yathaiva dhenuḥ sravati",
+     "ref": "Sundara 66.3"
+    },
+    {
+     "start": "Cannot repay; gives his embrace; eṣa sar",
+     "ref": "Yuddha 1.12-14"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p12",
+   "heading": "Unpleasant but good",
+   "body": [
+    {
+     "type": "p",
+     "text": "In Lanka, Ravana's younger brother Vibhishana goes to him early one morning, and speaks when only the ministers are present."
+    },
+    {
+     "type": "p",
+     "text": "\"Since Vaidehi came to this city, the omens have been bad. The sacrificial fires smoke and will not blaze. Snakes appear where offerings are made. The cows' milk has dried up; the elephants are not in their normal behaviour; the horses cry. Crows crowd on the towers. Return Vaidehi to Rama; that is the remedy. Everyone in Lanka knows this, even the women in the palace. Your ministers will not tell you, out of fear. As your brother, I must.\""
+    },
+    {
+     "type": "p",
+     "text": "Ravana sends him away. \"I fear no one. Rama will never get Maithili.\""
+    },
+    {
+     "type": "p",
+     "text": "Later, in the full council, when the others boast, Vibhishana speaks again. \"Give her back before the vanaras reach Lanka, before Rama's arrows fly. Not Kumbhakarna, not Indrajit, not Prahasta can stand against him. A minister should speak only after weighing the enemy's strength and his own.\""
+    },
+    {
+     "type": "p",
+     "text": "Indrajit mocks him: \"In our whole race, only my uncle has no courage.\" Vibhishana answers: \"You are young, child, and you do not know what you are saying. You call yourself his son, but you are his enemy.\""
+    },
+    {
+     "type": "p",
+     "text": "And Ravana turns on his brother. \"One can live with an open enemy, or with an angry snake, but never with a kinsman who pretends to be a friend. Kinsmen rejoice in each other's troubles. Had anyone else said this, he would not live another moment. Shame on you.\""
+    },
+    {
+     "type": "p",
+     "text": "Vibhishana rises into the sky with four companions, and speaks from there:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "sulabhāḥ puruṣā rājan satataṃ priyavādinaḥ |",
+      "apriyasya ca pathyasya vaktā śrotā ca durlabhaḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"People who always speak pleasantly are easy to find, king. One who speaks what is unpleasant but good for you, and one who will listen to it, are rare. I spoke for your good. Forgive me. Protect yourself and Lanka. I do not want to see you struck by Rama's arrows.\" And he leaves Lanka."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "sulabhāḥ puruṣā rājan",
+     "ref": "Yuddha 16.21"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p13",
+   "heading": "Sakṛd eva prapannāya",
+   "body": [
+    {
+     "type": "p",
+     "text": "Vibhishana flies over the sea and stays in the air above the vanara army. \"I am Vibhishana, Ravana's younger brother. I told him again and again to return Sita to Rama. He would not listen; he insulted me like a slave. I have left my wife and sons, and come to Rama for refuge.\""
+    },
+    {
+     "type": "p",
+     "text": "Sugriva goes to Rama. \"He is a rakshasa, and the enemy's brother. They change form at will. He may be a spy, come to divide us, to strike when we are off guard. Let us kill him.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama does not decide alone. He asks his counsellors, and each speaks his mind. Angada: \"He comes suddenly from the enemy's side; weigh his faults and virtues first.\" Sharabha: \"Set a spy on him.\" Jambavan: \"He hates Ravana, but he comes at a strange time; be careful.\" Mainda: \"Question him gently, at length.\""
+    },
+    {
+     "type": "p",
+     "text": "Then Hanuman. \"Forgive me; I do not speak to argue. A spy cannot test him; to question him suddenly would make even a friend look false. He has seen Ravana's wickedness and your strength, and has come at the right time. His face is open. One who comes with deceit does not come like this.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama is pleased. \"I cannot turn away one who comes in friendship, even if he has faults. Not all brothers are like Bharata.\" Sugriva still doubts. And Rama answers:"
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "sakṛd eva prapannāya tavāsmīti ca yācate |",
+      "abhayaṃ sarvabhūtebhyo dadāmy etad vrataṃ mama ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Whoever comes to me even once, saying 'I am yours', and asks for shelter, I give him freedom from fear of all beings. That is my vow. Bring him, Sugriva. I have given him shelter, whether it is Vibhishana, or Ravana himself.\""
+    },
+    {
+     "type": "p",
+     "text": "Sugriva bows: \"My heart too knows he is pure.\" Vibhishana comes down and falls at Rama's feet. He tells Rama all he knows of Lanka: Ravana's boon, Kumbhakarna, Prahasta, Indrajit who fights unseen. Rama embraces him, and there and then has Lakshmana bring sea water and crown him king of Lanka."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "sakṛd eva prapannāya",
+     "ref": "Yuddha 18.32"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p14",
+   "heading": "The ocean yields",
+   "body": [
+    {
+     "type": "p",
+     "text": "Now there is only the ocean."
+    },
+    {
+     "type": "p",
+     "text": "Rama faces east, spreads a mat of kusha grass on the shore, and lies on it, waiting on the ocean, the lord of rivers, with folded hands. One night passes, two, three. He keeps his vow; he shows the ocean every respect. The ocean does not appear."
+    },
+    {
+     "type": "p",
+     "text": "Rama's eyes turn red. \"Calm, patience, straightness, gentle speech: in this world they are taken for weakness. Bring my bow, Lakshmana.\" His arrows plunge into the sea like blazing serpents. The waves rise like mountains; the creatures of the deep are thrown up. Then he fits to his bow an arrow charged with Brahma's power. The earth and sky tremble; darkness falls."
+    },
+    {
+     "type": "p",
+     "text": "The ocean rises out of the water, shining like a gem, garlanded with flowers, and stands before Rama with folded hands. \"Earth, wind, sky, water and fire each keep to their own nature. It is my nature to be deep and impassable; I cannot make myself shallow, for desire or fear. But this I can do: Nala, son of Vishwakarma, is here. Let him build a bridge across me, and I will bear it.\""
+    },
+    {
+     "type": "p",
+     "text": "Rama's arrow, once raised, cannot return unused; at the ocean's word he lets it fall on a desert place in the north, which becomes green and fruitful."
+    },
+    {
+     "type": "p",
+     "text": "Nala steps forward. \"It is true. I have my father's skill.\" And the vanaras run into the forests and bring trees and rocks, whole mountains, and throw them into the sea. The water leaps to the sky. Others hold cords a hundred yojanas long to keep the line straight. Fourteen yojanas the first day; twenty the second; twenty-one, twenty-two, twenty-three. In five days the bridge reaches the other shore: ten yojanas wide, a hundred long. The gods come to see it."
+    },
+    {
+     "type": "p",
+     "text": "Rama crosses on Hanuman's shoulders, Lakshmana on Angada's, and the army of vanaras, roaring, drowns the sound of the sea."
+    },
+    {
+     "type": "p",
+     "text": "The ocean had to be humbled before it yielded. Vibhishana, the enemy's own brother, had only to come once."
+    },
+    {
+     "type": "verse",
+     "lines": [
+      "sakṛd eva prapannāya tavāsmīti ca yācate |",
+      "abhayaṃ sarvabhūtebhyo dadāmy etad vrataṃ mama ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "\"Whoever comes to me even once, saying 'I am yours', and asks for shelter, I give him freedom from fear of all beings. That is my vow.\""
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  }
+ ]
+}

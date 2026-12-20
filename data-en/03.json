@@ -1,0 +1,143 @@
+{
+ "number": 3,
+ "title": "Composing Ramayana in 24000 slokas",
+ "draft": false,
+ "poster": {
+  "depicts": null,
+  "refs": []
+ },
+ "passages": [
+  {
+   "id": "p1",
+   "heading": "Sītāyāś caritaṃ mahat",
+   "body": [
+    {
+     "type": "verse",
+     "lines": [
+      "kāvyaṃ rāmāyaṇaṃ kṛtsnaṃ sītāyāś caritaṃ mahat |",
+      "paulastya-vadham ity eva cakāra carita-vrataḥ ||"
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Valmiki, steadfast in his vows, composed the whole poem, the Ramayana: the great story of Sita, and the slaying of Ravana."
+    },
+    {
+     "type": "p",
+     "text": "The poem bears Rama's name, yet Valmiki calls it the great story of Sita."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p2",
+   "heading": "The story within",
+   "body": [
+    {
+     "type": "p",
+     "text": "Valmiki has heard the story from Narada, but he wants to know it more clearly. He sips water, sits on kuśa grass with folded hands, and turns inward through the power of his tapas. Then the whole of it plays out within him: Rama, Lakshmana, Sita, Dasaratha and his queens, the kingdom. He sees their laughter, their speech, the way they walked, all that they did, exactly as it was. He sees everything as clearly as an āmalaka fruit held in the palm of his hand."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "Wants to know more clearly; sips water, ",
+     "ref": "Bala 3.1-2"
+    },
+    {
+     "start": "Like an āmalaka in the palm",
+     "ref": "Bala 3.6"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p3",
+   "heading": "Choosing, in sequence",
+   "body": [
+    {
+     "type": "p",
+     "text": "Out of all he has seen, Valmiki chooses. He picks particular situations and sets them in a certain sequence: the birth, the bow, the exile, the forest, the search, the bridge, the war, the return. He composes, he himself says, yathākramam, in due order. The work he sets out to make is, in his own words, \"like an ocean full of gems, delightful to every ear.\""
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p4",
+   "heading": "To be recited, to be sung",
+   "body": [
+    {
+     "type": "p",
+     "text": "He composes twenty-four thousand verses, in five hundred sargas and six kandas, and the Uttara besides. It is sweet to recite and sweet to sing, set to rhythm and to the strings of the vīṇā. It holds every feeling: compassion, laughter, heroism, fear, fury, and more."
+    },
+    {
+     "type": "p",
+     "text": "When Kusha and Lava sing it, the sages listening are astonished, with tears of joy in their eyes: \"Excellent! Excellent!\" Though it all happened long ago, they say, it is told as if it is happening now. Wherever it is sung, the listeners rejoice in mind, heart and body."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p5",
+   "heading": "Similes",
+   "body": [
+    {
+     "type": "p",
+     "text": "Valmiki tells us what we have never seen through what we see every day. Rama is as deep as the ocean, as steadfast as the Himalaya, as patient as the earth. The good come to him as rivers come to the sea. The river water at the ford is as clear as the mind of a good person. A reader who has never seen Rama has still seen the ocean, the mountains and the earth, and from these builds a vivid picture of him."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p6",
+   "heading": "Pictures from the verses",
+   "body": [
+    {
+     "type": "p",
+     "text": "The illustrations in these booklets were made in just this way. We took the descriptions in Valmiki's verses and gave them to an image tool, ChatGPT, and the pictures came out of the words. The verses carry enough for an image to be drawn from them."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p7",
+   "heading": "The impression it leaves",
+   "body": [
+    {
+     "type": "p",
+     "text": "This way of telling leaves so deep an impression that those who take in the Ramayana begin to explain things the same way: through the familiar, in vivid images, in a careful sequence. Valmiki's own poem says it is the foundation for poets who come after him."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p8",
+   "heading": "Rama listens",
+   "body": [
+    {
+     "type": "p",
+     "text": "Kusha and Lava sing the poem in the streets and along the main roads, and all who hear it are delighted. One day Rama himself sees them. He invites them to the palace and receives them with honour."
+    },
+    {
+     "type": "p",
+     "text": "Seated on the golden throne among his ministers and his brothers, he turns to Bharata, Lakshmana and Shatrughna: \"Listen to this story they sing, rich in meaning and in words.\" The two tune their strings and sing, sweetly and clearly, and the song delights the listeners in mind, heart and body."
+    },
+    {
+     "type": "p",
+     "text": "\"Though they are ascetics, they bear the marks of kings,\" says Rama, \"and this story is for my wellbeing too. Listen.\""
+    },
+    {
+     "type": "p",
+     "text": "And Rama himself, seated in that assembly, settles his mind on the song: the story of his own life."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  }
+ ]
+}

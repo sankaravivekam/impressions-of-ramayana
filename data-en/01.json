@@ -1,0 +1,108 @@
+{
+ "number": 1,
+ "title": "Questions of Valmiki Maharshi, answers from Narada",
+ "draft": false,
+ "poster": {
+  "depicts": "Valmiki (hands folded) and Narada (with veena) seated facing each other by the river at sunrise; hut, deer, sacred fire.",
+  "refs": []
+ },
+ "passages": [
+  {
+   "id": "p1",
+   "heading": "The meeting of the sages",
+   "body": [
+    {
+     "type": "p",
+     "text": "Narada comes to the hermitage of Valmiki, where Valmiki lives with his disciples, not far from the Ganga, near the river Tamasa. One sage visits another, and between them passes one question and one answer. When it is over, Valmiki and his disciples honour Narada as is fitting; Narada takes his leave and departs through the sky."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p2",
+   "heading": "Introduction of the sages",
+   "body": [
+    {
+     "type": "p",
+     "text": "Valmiki is an ascetic, tapasvī. Later in the epic he describes himself as the tenth son of Prachetas, a sage who has performed penance for many thousands of years, and who says, \"I do not recall ever having spoken a word of untruth.\""
+    },
+    {
+     "type": "p",
+     "text": "Narada is devarṣi, a sage among the gods. He is ever absorbed in austerity and in study of the Vedas, the finest among those who speak well, and a knower of the three worlds."
+    }
+   ],
+   "verse_refs": [
+    {
+     "start": "Valmiki is tapasvī",
+     "ref": "Bala 1.1"
+    },
+    {
+     "start": "Narada is devarṣi",
+     "ref": "Bala 2.2"
+    }
+   ],
+   "images": []
+  },
+  {
+   "id": "p3",
+   "heading": "The question Valmiki asks",
+   "body": [
+    {
+     "type": "p",
+     "text": "Valmiki does not ask who was great in the past, nor who might be great someday. He asks who, in this world, now, is such a person. Then he names sixteen qualities and asks for one person in whom all of them are found. \"Great is my curiosity,\" he says, \"and you, great sage, are able to know such a man.\""
+    },
+    {
+     "type": "p",
+     "text": "Valmiki is asking for the one later generations would call Maryādā Puruṣottama: the best among men, who never crosses the bounds of dharma."
+    },
+    {
+     "type": "p",
+     "text": "We all know people with a few of these qualities: someone truthful, someone brave, someone free of envy. Over time we come to believe that this is the most anyone can be. We settle for \"nobody is perfect\", lower our standards, and do not actively contribute to building such people. Valmiki's question does not accept that compromise."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p4",
+   "heading": "The answer Narada gives",
+   "body": [
+    {
+     "type": "p",
+     "text": "If such a man exists anywhere, in any of the three worlds, Narada would know. He hears the question with delight. \"Many are the qualities you have named, and rare,\" he says. \"Yet having considered, I will tell you of a man who has them. Listen.\""
+    },
+    {
+     "type": "p",
+     "text": "The man is Rama, born in the line of Ikshvaku, and he is ruling now. Narada first describes him: steady, radiant, self-controlled, deep as the ocean, firm as the Himalaya, patient as the earth. Then, in about ninety verses, he tells Rama's life from the coronation that was halted to his return and reign. Here the Ramayana is first told, in a hundred verses. Valmiki will later sing it in twenty-four thousand."
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  },
+  {
+   "id": "p5",
+   "heading": "To the river",
+   "body": [
+    {
+     "type": "p",
+     "text": "Narada departs through the sky. A short while later, Valmiki walks to the bank of the Tamasa, not far from the Ganga, with his disciple Bharadvaja beside him."
+    },
+    {
+     "type": "p",
+     "text": "At the river he finds a place to step into the water, a ford free of mud. \"Look, Bharadvaja,\" he says. \"How lovely this ford is, free of mud. Its water is clear, like the mind of a good person.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Put down the water pot, my dear, and give me my bark garment. I will bathe right here, in this fine ford of the Tamasa.\""
+    },
+    {
+     "type": "p",
+     "text": "Bharadvaja, attentive to his teacher, hands him the garment. Valmiki takes it from his disciple's hand and, his senses calm and collected, walks on into the wide forest, looking all around him…"
+    }
+   ],
+   "verse_refs": [],
+   "images": []
+  }
+ ]
+}
